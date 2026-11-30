@@ -736,13 +736,13 @@
     "対象にスキル与ダメージUP【{[n1]} / 20秒】を付与 / 自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与 / <color=#6B8CFF>紋章：衝撃</color>を5消費し、対象に麻痺耐性【{[n2]} / 20秒】と魅了耐性【{[n3]} / 20秒】と喪失耐性【{[n4]} / 20秒】を付与": "Applies Skill Damage Dealt UP [{[n1]} / 20 seconds] to the target / Applies <color=#6B8CFF>Crest: Impact</color> [1] to self / Consumes 5 <color=#6B8CFF>Crest: Impact</color> and applies Paralysis Resistance [{[n2]} / 20 seconds], Charm Resistance [{[n3]} / 20 seconds], and Loss Resistance [{[n4]} / 20 seconds] to the target",
     "完全無欠の処方": "Flawless Prescription",
     "【発動条件】通常回復を3回行う\n【効果】次回の通常回復が通常回復の【{[n1]}】回復 / 対象に最大HPUP【{[n2]} / 15秒】を付与 / スキルを【3％】チャージ / 自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与に変化": "[Trigger] Perform normal healing 3 times\n[Effect] Changes the next normal healing to heal for [{[n1]}] of normal healing / Applies Max HP UP [{[n2]} / 15 seconds] to the target / Charges skill by [3%] / Changes applying <color=#6B8CFF>Crest: Impact</color> [1] to self",
-    "灯台守の使命": "Lighthouse Keeper's Duty",
+    "灯台守の使命": "<cspace=-0.1em>Lighthouse Keeper's Duty",
     "フォースチェイン参加時、参加した味方の<color=#FF5050>紋章：情熱</color>の合計が25以上のとき、参加した味方全体に攻撃力UP【{[n1]} / 15秒】を付与": "When joining a Force Chain, if the total <color=#FF5050>Crest: Zeal</color> of participating allies is 25 or higher, applies ATK Up [{[n1]} / 15 seconds] to all participating allies",
     "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃がランダムな敵1体に【1HIT / 合計{[n1]}】ダメージを与える攻撃を3回行う / 自身に<color=#FF5050>紋章：情熱</color>を【1】付与に変化": "[Trigger] Use normal attack 2 times\n[Effect] Changes the next normal attack to strike a random enemy 3 times, each dealing [1 hit / {[n1]} total] damage / Apply <color=#FF5050>Crest: Zeal</color> [1] to self",
-    "航路の導き": "Guidance of the Sea Route",
-    "導きの箱入り娘": "The Sheltered Daughter of Guidance",
+    "航路の導き": "<cspace=-0.1em>Guidance of the Sea Route",
+    "導きの箱入り娘": "<cspace=-0.1em><line-height=40%>The Sheltered Daughter of Guidance",
     "導きの灯火の矢": "Arrow of Guiding Lighthouse Flame",
     "最も近い敵1体に【1HIT / 合計{[n1]}】ダメージ / 自身に会心ダメージ倍率UP【{[n2]} / 会心が1回発動するまで継続】を付与": "Deals [1 hit / {[n1]} total] damage to the nearest enemy / Applies Critical Damage Multiplier Up [{[n2]} / Until Critical activates once] to self",
     "ダメージ倍率が【{[n1]}】に変化 / <color=#FF5050>紋章：情熱</color>が10以上のとき、HPが最も低い敵を中心とした範囲内にいる敵全体にダメージを与える攻撃に変化": "Damage Multiplier changes to [{[n1]}] / When <color=#FF5050>Crest: Zeal</color> is 10 or higher, changes to an attack that damages all enemies in the area centered on the enemy with the lowest HP",
-    "三連灯火": "Triple Lighthouse Flame"
+    "三連灯火": "<cspace=-0.1em>Triple Lighthouse Flame"
 }
