@@ -744,5 +744,15 @@
     "導きの灯火の矢": "Arrow of Guiding Lighthouse Flame",
     "最も近い敵1体に【1HIT / 合計{[n1]}】ダメージ / 自身に会心ダメージ倍率UP【{[n2]} / 会心が1回発動するまで継続】を付与": "Deals [1 hit / {[n1]} total] damage to the nearest enemy / Applies Critical Damage Multiplier Up [{[n2]} / Until Critical activates once] to self",
     "ダメージ倍率が【{[n1]}】に変化 / <color=#FF5050>紋章：情熱</color>が10以上のとき、HPが最も低い敵を中心とした範囲内にいる敵全体にダメージを与える攻撃に変化": "Damage Multiplier changes to [{[n1]}] / When <color=#FF5050>Crest: Zeal</color> is 10 or higher, changes to an attack that damages all enemies in the area centered on the enemy with the lowest HP",
-    "三連灯火": "<cspace=-0.1em>Triple Lighthouse Flame"
+    "三連灯火": "<cspace=-0.1em>Triple Lighthouse Flame",
+    "呑めば呑むほど強くなる": "<cspace=-0.05em><size=90%>The More She Drinks, the Stronger She Gets",
+    "呑めば呑むほど強くなる鬼娘": "<cspace=-0.1em><line-height=40%>Oni Girl Who Grows Stronger with Every Drink",
+    "鬼族の怪力": "<cspace-0.1em>Oni's Monstrous Strength",
+    "自身の最大HPが【{[n1]}】上昇 / 敵を倒したとき、【30%】の確率で光・闇・無属性の味方フロント全体に<color=#6B8CFF>紋章：衝撃</color>を【1】付与": "Increases self Max HP by [{[n1]}] / When defeating an enemy, has a [30%] chance to apply <color=#6B8CFF>Crest: Impact</color> [1] to all Light, Dark, and None allies in the front row",
+    "自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与 / 攻撃力UP【{[n1]}】を付与【累積 / 最大30%】 / 最も近い敵1体に【1HIT / 合計{[n2]}】ダメージ": "Applies <color=#6B8CFF>Crest: Impact</color> [1] to self / Applies ATK Up [{[n1]}] to self [Stacks / Max 30%] / Deals [1 hit / {[n2]} total] damage to the nearest enemy",
+    "ダメージ倍率が【{[n1]}】に変化 / 光・闇・無属性の味方全体に会心ダメージ倍率UP【{[n2]} / 15秒】を付与": "Damage Multiplier changes to [{[n1]}] / Applies Critical Damage Multiplier Up [{[n2]} / 15 seconds] to all Light, Dark, and None allies",
+    "鬼のような一撃": "Demonlike Strike",
+    "【発動条件】<color=#6B8CFF>紋章：衝撃</color>が5以上のとき\n【効果】<color=#6B8CFF>紋章：衝撃</color>を5消費し、通常攻撃が自身の前方範囲内にいる敵全体に【1HIT / 合計{[n1]}】ダメージ / 被ダメージUP【{[n2]} / 10秒】を付与に変化": "[Trigger] When <color=#6B8CFF>Crest: Impact</color> is 5 or higher\n[Effect] Consumes 5 <color=#6B8CFF>Crest: Impact</color> and changes normal attack to deal [1 hit / {[n1]} total] damage to all enemies in the area ahead of self / Applies Damage Taken Up [{[n2]} / 10 seconds]",
+    "<color=#6B8CFF>紋章：衝撃</color>を消費したとき、自身にスキル与ダメージUP【{[n1]} / 15秒】を付与 / ダメージを受けたとき、【25%】の確率で自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与": "When consuming <color=#6B8CFF>Crest: Impact</color>, applies Skill Damage Dealt Up [{[n1]} / 15 seconds] to self / When taking damage, has a [25%] chance to apply <color=#6B8CFF>Crest: Impact</color> [1] to self",
+    "酒豪の極み": "<cspace-0.1em>Ultimate Heavy Drinker"
 }
