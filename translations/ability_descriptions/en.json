@@ -746,7 +746,7 @@
     "ダメージ倍率が【{[n1]}】に変化 / <color=#FF5050>紋章：情熱</color>が10以上のとき、HPが最も低い敵を中心とした範囲内にいる敵全体にダメージを与える攻撃に変化": "Damage Multiplier changes to [{[n1]}] / When <color=#FF5050>Crest: Zeal</color> is 10 or higher, changes to an attack that damages all enemies in the area centered on the enemy with the lowest HP",
     "三連灯火": "<cspace=-0.1em>Triple Lighthouse Flame",
     "呑めば呑むほど強くなる": "<cspace=-0.05em><size=90%>The More She Drinks, the Stronger She Gets",
-    "呑めば呑むほど強くなる鬼娘": "<cspace=-0.05em>Oni Girl Who Grows Stronger with Every Drink",
+    "呑めば呑むほど強くなる鬼娘": "<cspace=-0.1em><line-height=40%>Oni Girl Who Grows Stronger with Every Drink",
     "鬼族の怪力": "<cspace=-0.1em>Oni's Monstrous Strength",
     "自身の最大HPが【{[n1]}】上昇 / 敵を倒したとき、【30%】の確率で光・闇・無属性の味方フロント全体に<color=#6B8CFF>紋章：衝撃</color>を【1】付与": "Increases self Max HP by [{[n1]}] / When defeating an enemy, has a [30%] chance to apply <color=#6B8CFF>Crest: Impact</color> [1] to all Light, Dark, and None allies in the front row",
     "自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与 / 攻撃力UP【{[n1]}】を付与【累積 / 最大30%】 / 最も近い敵1体に【1HIT / 合計{[n2]}】ダメージ": "Applies <color=#6B8CFF>Crest: Impact</color> [1] to self / Applies ATK Up [{[n1]}] to self [Stacks / Max 30%] / Deals [1 hit / {[n2]} total] damage to the nearest enemy",
