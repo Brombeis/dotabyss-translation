@@ -4,7 +4,7 @@
     "机には、先日探索した『滅んだ街』の調査資料が乱雑に散らばっている。<br>薄暗いランプの光が、紙の束に影を落とす。": "Survey materials from the Ruined City expedition are scattered<br>across the desk. The dim lamplight casts shadows over the stacks of paper.<br> ",
     "<user>は１人、<br>眉間に深い皺を刻み、報告書を睨みつけていた。": "The Commander sat alone, brows deeply furrowed as he glared at the<br>report.<br> ",
     "コンコン！": "*knock, knock!*<br> ",
-    "失礼します！": "Excuse me!<br>",
+    "失礼します！": "Excuse me!<br> ",
     "静寂を切り裂くようにドアが静かに開き、<br>アリシアが入室する。": "The door opened quietly, as if cutting through the silence, and Alicia<br>stepped into the room.<br> ",
     "司令官、お疲れ様です。<br>……こんな時間まで資料を見てたんですか？": "Commander, you've been working hard.<br>...Were you still reviewing documents at this hour?<br> ",
     "ああ。": "Yeah.<br> ",
@@ -12,7 +12,7 @@
     "そして……以前遭遇した盗賊のお頭が生きていたって、<br>本当ですか？": "And... is it true that the Bandit Leader we encountered before is<br>alive?<br> ",
     "ああ、俺たちが機械魔獣と戦闘している間に、<br>行方をくらましてしまったがな。": "Yeah. While we were fighting the mechanical beast, he gave us the<br>slip.<br> ",
     "確かに、あいつは生きていた。<br>いや、あの男の『体』だけが、と言うほうが正しいかもしれない。": "Yeah, he was definitely alive. No—more precisely, only that man's<br>'body' was.<br> ",
-    "体だけ……？": "Only his body...?<br>",
+    "体だけ……？": "Only his body...?<br> ",
     "報告書には、どう書けばいいか、分からなかったことがある。<br>……あの男の体は盗賊のお頭のものだった。だが、その中身は全然違った。": "There was something I couldn't put in the report. ...The body was the<br>Bandit Leader's, but what was inside was something else entirely.<br> ",
     "人格が変わっていたってことですか？<br>頭に大怪我をしていたって報告もありましたが……": "Are you saying his personality had changed? The report also<br>mentioned that he'd suffered a severe head injury, but...<br> ",
     "いや、頭を打ったとかそんなレベルな話じゃない。<br>まるで、人ではない別の存在になってしまったというか……": "No, this is way beyond a bump on the head. It was as if he'd become a<br>different being altogether—something that wasn't human at all...<br> ",
@@ -23,9 +23,9 @@
     "ああ。大穴探索中のことだがな。<br>ずっと背後から見られ続けられてたんだ……あの目に。": "Yeah. It happened while we were exploring the Abyss.<br>I felt those eyes on my back the whole time...<br> ",
     "（いや、それだけじゃない……<br>あの視線、あの気配、氷河や飢餓の厄災と対峙した時も……）": "(No, it's not just that... That gaze, that presence—I felt it when I<br>faced the Glacier Calamity and the Calamity of Famine, too...)<br> ",
     "（厄災の気配と同じ……！？<br>なんで、あの男からそれが……）": "(The same presence as a Calamity...?!<br>Why... why was it coming from that man...?)<br> ",
-    "司令官……？": "Commander...?<br>",
+    "司令官……？": "Commander...?<br> ",
     "（人型の厄災……？<br>存在するのだろうか？　そんなものが……）": "(A Humanoid Calamity...?<br>Could something like that really exist...?)<br> ",
-    "司令官っ！": "Commander!<br>",
+    "司令官っ！": "Commander!<br> ",
     "アリシアの声に、我に返る。": "Alicia's voice snapped him back to the present.<br> ",
     "ああ、すまん。<br>最近、色々と考えることが多すぎてな。": "Yeah, sorry.<br>I've just had too much on my mind lately.<br> ",
     "大丈夫ですか？　司令官。最近、お疲れの色が、濃いですよ。<br>今日は早めに、休んでください。": "Are you all right, Commander? You've been looking so tired lately.<br>Please rest early tonight.<br> ",
@@ -79,5 +79,5 @@
     "マリナも、もしロジーについての情報を耳にしたら教えて頂戴。<br>あの子見つけたら、３日間は橋から宙吊りにしてあげるんだから！": "Marina, if you happen to hear anything about Logy, do inform me.<br>When I find that girl, I shall hang her from a bridge for three days!<br> ",
     "は、はい～～～。<br>な、なにか分かりましたらすぐに連絡しますぅ～……": "Y-yes... I-if I learn anything, I will let you know right awaaay...<br> ",
     "（ど、どうしましょう……早く伝えないと、<br>あの子、宙吊りにされちゃうじゃないですかぁ～～～）": "(Wh-what do I dooo... I have to warn her soon, or she's going to end<br>up dangling from a bridge!)<br> ",
-    "えっ！？　ま、ままま、まさかっ！<br>わたしが見つけたのは、ただの綺麗な石っころですよぉ～♪": "Eek—! N-n-n-no way!<br>What I found was just a pretty pebble, that's all!♪"
+    "えっ！？　ま、ままま、まさかっ！<br>わたしが見つけたのは、ただの綺麗な石っころですよぉ～♪": "Eek—! N-n-n-no way!<br>What I found was just a pretty pebble, that's all!♪<br> "
 }
