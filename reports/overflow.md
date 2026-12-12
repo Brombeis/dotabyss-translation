@@ -1,6 +1,6 @@
 # Dialogue lines overflowing the box
 
-766 line(s). The second line of the dialogue box is wider than the 1530-unit budget, usually because the translation is longer than the Japanese or contains an unbreakable word.
+780 line(s). The second line of the dialogue box is wider than the 1530-unit budget, usually because the translation is longer than the Japanese or contains an unbreakable word.
 
 -  [evs_10200010101:ああ、今日の功労者は間違いなくウェンディだな。<] line 2 overflows by 13%: 'apart and flinging them away, over and over—now that was some serious power!'
 -  [evs_10200010101:なるほど。生まれた日を祝ってあげるんですね……。] line 2 overflows by 12%: 'birthdays—you hold parties on other special days to make that person happy...'
@@ -59,6 +59,18 @@
 -  [evs_10200030701:超激辛魔界ハバネロペーストの洗礼は、歌を武器にす] line 2 overflows by 13%: 'Super-Spicy Demon Realm Habanero Paste must be a terror it will never forget.'
 -  [evs_10200030701:ああ、えらいぞ。クルルの記憶力と五感の強さは役に] line 2 overflows by 5%: 'And we found this place because Himari never gave up sending her signal.'
 -  [evs_10200030701:ヒマリさんが射撃のコツを教えてくださったお陰です] line 2 overflows by 4%: 'shooting. I never imagined those lessons would bear fruit quite so soon...'
+-  [evs_10400010101:……はい。先日、報告のあったアイドルオタク化した] line 2 overflows by 6%: '"idol otaku" have crawled out of the Abyss and wandered around the base.'
+-  [evs_10400010101:ちょっと、フレちゃん！　マイクテストで急に大声出] line 2 overflows by 13%: "test? I've got headphones on, you know! I thought my ears were going to burst!"
+-  [evs_10400010101:あ～～もぉ～～！！　だから急に大声出さないでって] line 2 overflows by 17%: "already  this hyped up during the mic check... Flare-chan, you're just too dazzling!"
+-  [evs_10400010101:はい！　半年間、司令官がわたしたちを導いてくれた] line 2 overflows by 11%: "have this anniversary. Let's make this concert the best day ever, Commander!"
+-  [evs_10400010201:夜空を埋め尽くす光の華と、会場を埋め尽くす観客た] line 2 overflows by 5%: 'audience from the venue, reach all the way to the backstage like thunder.'
+-  [evs_10400010201:そうなんですよぉ～。最前列を争って暴れる巨大モン] line 2 overflows by 13%: 'row, and goblins waving glowing magic stones around, demanding fan services...'
+-  [evs_10400010201:あはは！　最前キープにファンサ強要！？　熱狂的す] line 2 overflows by 13%: 'That’s  some intense enthusiasm—I love it! Looks like we’re super popular, huh!'
+-  [evs_10400010201:（どうしよう……厄介モンスターの対応に追われすぎ] line 2 overflows by 10%: 'troublesome monsters that I might have completely forgotten to mention it...!'
+-  [evs_10400010201:ふふふっ、なんだかすっかり緊張が解けちゃったかも] line 2 overflows by 10%: "later and get the crowd going, so Producer, we're counting on you until then!"
+-  [evs_10400010201:はい。このまま放置すれば地上へ這い出し、ライブ会] line 2 overflows by 18%: 'massive damage to the venue. Please assemble a team and intercept it immediately!'
+-  [evs_10400010201:う、うん！　プロデューサーたちが戦ってくれてる間] line 2 overflows by 3%: 'no matter what! So please... promise to come back to watch our concert!'
+-  [evs_10400010201:ああ、約束だ。ライブが終わる前に必ず戻ってくる。] line 2 overflows by 11%: "we're heading back to the HQ to prepare for the interception of the Calamity!"
 -  [hmn_10020100001:三大国からの重要書類でご飯あっためようとするの、] line 2 overflows by 59%: "Three Great Nations... Even in this whole wide world, you're the only one who'd think of that, Big Bro. Teehee!♪"
 -  [hmn_10020100002:わからせられてないしぃ〜っ！　ちょっとだけ火加減] line 2 overflows by 30%: 'control! If we fought for real, magic would be a hundred times stronger than some science!'
 -  [hmn_10020100003:何を言うかと思えば、またくだらない願いだな。<b] line 2 overflows by 4%: "suppose it's true you followed my orders and worked until you collapsed."
@@ -737,6 +749,8 @@
 -  [mas_1001070901:しかし、奥にいた教団幹部と複数の信者は、襲われた] line 2 overflows by 8%: 'being attacked, then clutched the glowing magic stones and headed deeper.'
 -  [mas_1001071001:さっすがアイシャちん！ 　アタシの『ズッ友』だね] line 2 overflows by 7%: "If we can change how demons and humans relate, that'd be awesome, right!"
 -  [mas_1001071001:去っていった者、残った者、そして新しく加わった者] line 2 overflows by 11%: 'bearing their feelings swept the Frontline Base, heralding the next upheaval—'
+-  [mas_1001090101:この中和する魔力を送り込むには直接歌を届ける方が] line 2 overflows by 5%: 'directly. If we could hold a live performance for the whole town to hear...'
+-  [mas_1001090101:街の人々を可能な限り外に引っ張り出して、直接歌を] line 2 overflows by 13%: 'directly. Set up a stage, put out stalls, and hold a large outdoor music festival.'
 -  [men_10010100001:店主殿！　もしやこれは、つぶあんとこしあんを混ぜ] line 2 overflows by 7%: "paste? Just as I thought! Fufu, I'm good at identifying sweets' ingredients!"
 -  [men_10050100001:ご安心ください。以前アーデルハイトさんに行い大変] line 2 overflows by 4%: 'previously, and it was well-received. Now then, I shall begin. 3, 2, 1. Fire.'
 -  [men_10070100003:マジ卍で、ガチ恋！　アゲアゲで、ギガントかわちい] line 2 overflows by 7%: "Honestly, it's super good—we're more than friends—I feel a trendy destiny!"
