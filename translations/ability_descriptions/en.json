@@ -791,5 +791,15 @@
     "最もHPが高い敵1体を対象にダメージ【2HIT / 合計{[n1]}】 / 自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与 / 光・闇・無属性の味方バックに攻撃力UP【{[n2]} / 15秒】を付与": "Deals [2 hit / {[n1]} total] damage to 1 enemy with the highest HP / Applies <color=#6B8CFF>Crest: Impact</color> [1] to self / Applies ATK UP [{[n2]} / 15 seconds] to all Light, Dark, and None back allies",
     "ダメージ倍率が【{[n1]}】に変化 / <color=#6B8CFF>紋章：衝撃</color>を5消費し、光・闇・無属性の味方全体のスキルチャージ効率UP【{[n2]} / 15秒】を付与": "Damage Multiplier changes to [{[n1]}] / Consumes 5 <color=#6B8CFF>Crest: Impact</color> and applies Skill Charge Efficiency UP [{[n2]} / 15 seconds] to all Light, Dark, and None allies",
     "バトル開始時、マナを【{[n1]}】チャージ（クエスト中1回まで）\n【発動条件】15秒に1回\n【効果】光・闇・無属性の味方バック全体にスキル与ダメージUP【{[n2]} / 10秒】を付与 / 自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与": "At battle start, charges Mana by [{[n1]}] (once per quest)\n[Trigger] Once every 15 sec\n[Effect] Applies Skill Damage Dealt UP [{[n2]} / 10 seconds] to all Light, Dark, and None back allies / Applies <color=#6B8CFF>Crest: Impact</color> [1] to self",
-    "導く声援": "Guiding Cheers"
+    "導く声援": "Guiding Cheers",
+    "ビビッド・タッチアップ": "Vivid Touch-Up",
+    "コスメ・チャージ": "Cosmetic Charge",
+    "キラキラメイクアップ": "Sparkling Makeup",
+    "自身と、自身を除く攻撃力が最も高い光・闇・無属性の味方フロント・バックの1体に弱点属性特攻UP【{[n1]}/ 15秒】と会心率UP【5% / 15秒】を付与 / 自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与 / 敵1体に【1HIT / 合計{[n2]}】ダメージ": "Applies Weakness Damage UP [{[n1]} / 15 seconds] and Critical Rate UP [5% / 15 seconds] to self and 1 other Light, Dark, or None frontline or backline ally with the highest ATK / Applies <color=#6B8CFF>Crest: Impact</color> [1] to self / Deals [1 hit / {[n2]} total] damage to 1 enemy",
+    "ダメージ倍率が【{[n1]}】に変化 / <color=#6B8CFF>紋章：衝撃</color>を5消費し、弱点属性特攻UPと会心率UPの対象が光・闇・無属性の味方全体に変化": "Damage Multiplier changes to [{[n1]}] / Consumes 5 <color=#6B8CFF>Crest: Impact</color>, and the targets of Weakness Damage UP and Critical Rate UP change to all Light, Dark, and None allies",
+    "キラキラ・フルメイク": "Sparkling Full Makeup",
+    "化粧師の極彩": "Makeup Artist's Vivid Colors",
+    "【条件】味方の<color=#6B8CFF>紋章：衝撃</color>が消費されたとき\n【効果】次の通常攻撃が自身と、自身を除く無属性のスキルチャージ率が最も低い味方1体のスキルを【{[n1]}】チャージ / <color=#6B8CFF>紋章：衝撃</color>を【1】付与に変化": "[Condition] When an ally consumes <color=#6B8CFF>Crest: Impact</color>\n[Effect] The next normal attack changes to charge the skills of self and 1 other None ally with the lowest skill charge rate by [{[n1]}] / apply <color=#6B8CFF>Crest: Impact</color> [1]",
+    "味方が<color=#6B8CFF>紋章：衝撃</color>を消費したとき、無属性の味方全体に攻撃力UP【{[n1]} / 10秒】を付与": "When an ally consumes <color=#6B8CFF>Crest: Impact</color>, applies ATK UP [{[n1]} / 10 sec] to all None allies",
+    "自身に<color=#6B8CFF>紋章：衝撃</color>が付与されたとき、光・闇・無属性の味方フロント・バックからランダム1体に会心ダメージ倍率UP【20% / {[n1]}秒】を付与": "When <color=#6B8CFF>Crest: Impact</color> is applied to self, applies Critical Damage Multiplier UP [20% / {[n1]} seconds] to 1 random Light, Dark, or None frontline or backline ally"
 }
