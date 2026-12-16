@@ -781,5 +781,15 @@
     "このアビリティの攻撃力UPと防御力UPの効果量がさらに【{[n1]}】上昇 / 累積の最大値が【{[n2]}】に変化": "This ability's ATK UP and DEF UP effect amounts further increase by [{[n1]}] / Maximum stacks change to [{[n2]}]",
     "このアビリティの効果以外で、自身に<color=#FF5050>紋章：情熱</color>が付与されたとき自身に<color=#FF5050>紋章：情熱</color>を【{[n1]}】付与/ <color=#FF5050>紋章：情熱</color>が5以上のとき、自身の攻撃力が【{[n2]}】上昇": "When <color=#FF5050>Crest: Zeal</color> is applied to self by an effect other than this ability, apply <color=#FF5050>Crest: Zeal</color> [{[n1]}] to self / When <color=#FF5050>Crest: Zeal</color> is 5 or higher, self ATK increases by [{[n2]}]",
     "さらに自身のスキルを【{[n1]}】チャージ / このアビリティの30秒に1回が【{[n2]}】秒に1回に変化": "Further charges self skill by [{[n1]}] / This ability's once every 30 sec changes to once every {[n2]} seconds",
-    "味方バック全体にスキル与ダメージUP【{[n1]}  / 30秒】を付与 / 光・闇・無属性の味方バック全体と自身に<color=#6B8CFF>紋章：衝撃</color>を【3】付与": "Applies Skill Damage Dealt UP [{[n1]} / 30 seconds] to all back allies / Applies <color=#6B8CFF>Crest: Impact</color> [3] to all Light, Dark, and None back allies and self"
+    "味方バック全体にスキル与ダメージUP【{[n1]}  / 30秒】を付与 / 光・闇・無属性の味方バック全体と自身に<color=#6B8CFF>紋章：衝撃</color>を【3】付与": "Applies Skill Damage Dealt UP [{[n1]} / 30 seconds] to all back allies / Applies <color=#6B8CFF>Crest: Impact</color> [3] to all Light, Dark, and None back allies and self",
+    "バトル開始時、光・闇・無属性の味方全体のスキルを【90%】チャージ（クエスト中1回まで） / 光・闇・無属性の味方全体の防御力が【{[n1]}】上昇": "At battle start, charges the skills of all Light, Dark, and None allies by [90%] (once per quest) / DEF of all Light, Dark, and None allies increases by [{[n1]}]",
+    "順風満鎌": "Fair Winds, Full Scythes",
+    "泣き虫カマイタチ": "Crybaby Kamaitachi",
+    "真空カマイタチ": "Vacuum Kamaitachi",
+    "イタチ祭": "Weasel Festival",
+    "スキル発動時、光・闇・無属性の味方フロントからランダム2体に<color=#6B8CFF>紋章：衝撃</color>を【1】付与 / 自身の攻撃力が【{[n1]}】上昇": "When activating a skill, applies <color=#6B8CFF>Crest: Impact</color> [1] to 2 random Light, Dark, and None front allies / Self ATK increases by [{[n1]}]",
+    "最もHPが高い敵1体を対象にダメージ【2HIT / 合計{[n1]}】 / 自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与 / 光・闇・無属性の味方バックに攻撃力UP【{[n2]} / 15秒】を付与": "Deals [2 hit / {[n1]} total] damage to 1 enemy with the highest HP / Applies <color=#6B8CFF>Crest: Impact</color> [1] to self / Applies ATK UP [{[n2]} / 15 seconds] to all Light, Dark, and None back allies",
+    "ダメージ倍率が【{[n1]}】に変化 / <color=#6B8CFF>紋章：衝撃</color>を5消費し、光・闇・無属性の味方全体のスキルチャージ効率UP【{[n2]} / 15秒】を付与": "Damage Multiplier changes to [{[n1]}] / Consumes 5 <color=#6B8CFF>Crest: Impact</color> and applies Skill Charge Efficiency UP [{[n2]} / 15 seconds] to all Light, Dark, and None allies",
+    "バトル開始時、マナを【{[n1]}】チャージ（クエスト中1回まで）\n【発動条件】15秒に1回\n【効果】光・闇・無属性の味方バック全体にスキル与ダメージUP【{[n2]} / 10秒】を付与 / 自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与": "At battle start, charges Mana by [{[n1]}] (once per quest)\n[Trigger] Once every 15 sec\n[Effect] Applies Skill Damage Dealt UP [{[n2]} / 10 seconds] to all Light, Dark, and None back allies / Applies <color=#6B8CFF>Crest: Impact</color> [1] to self",
+    "導く声援": "Guiding Cheers"
 }
