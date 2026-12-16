@@ -783,7 +783,7 @@
     "さらに自身のスキルを【{[n1]}】チャージ / このアビリティの30秒に1回が【{[n2]}】秒に1回に変化": "Further charges self skill by [{[n1]}] / This ability's once every 30 sec changes to once every {[n2]} seconds",
     "味方バック全体にスキル与ダメージUP【{[n1]}  / 30秒】を付与 / 光・闇・無属性の味方バック全体と自身に<color=#6B8CFF>紋章：衝撃</color>を【3】付与": "Applies Skill Damage Dealt UP [{[n1]} / 30 seconds] to all back allies / Applies <color=#6B8CFF>Crest: Impact</color> [3] to all Light, Dark, and None back allies and self",
     "バトル開始時、光・闇・無属性の味方全体のスキルを【90%】チャージ（クエスト中1回まで） / 光・闇・無属性の味方全体の防御力が【{[n1]}】上昇": "At battle start, charges the skills of all Light, Dark, and None allies by [90%] (once per quest) / DEF of all Light, Dark, and None allies increases by [{[n1]}]",
-    "順風満鎌": "Fair Winds, Full Scythes",
+    "順風満鎌": "<cspace=-0.1em>Fair Winds, Full Scythes",
     "泣き虫カマイタチ": "Crybaby Kamaitachi",
     "真空カマイタチ": "Vacuum Kamaitachi",
     "イタチ祭": "Weasel Festival",
