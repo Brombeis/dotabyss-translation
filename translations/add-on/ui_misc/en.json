@@ -5916,5 +5916,9 @@
     "ペルディオン出身のヘアメイクアーティスト。\nとても気さくなボクっ子ギャルで、\n誰とでもすぐに打ち解けられる反面、距離感が\n近すぎて周囲をドキドキさせてしまうことも。\n精密な魔力操作で魔道具を操る技術は一流で、\n戦う女性兵士たちを綺麗にするため奮闘中。": "A hair and makeup artist from Perdion.\nAn easygoing, tomboyish gal who quickly warms up to anyone, though her lack of personal space can sometimes make those around her flustered.\nHer precise control of magic and mastery of magical tools are first-rate, and she works tirelessly to make female soldiers on the battlefield look beautiful.",
     "雨": "Rain",
     "カテル基本コスチューム": "Katel Basic Costume",
-    "カテルの基本コスチュームです": "Katel's basic costume."
+    "カテルの基本コスチュームです": "Katel's basic costume.",
+    "カテル ピックアップガチャを累計{0}回引く": "Pull Katel Pickup Gacha {0} times",
+    "いずれかのガチャを{0}回引く": "Pull from any gacha {0} times",
+    "ショップで商品を{0}つ購入する（無料でも達成可能）": "Purchase item from shop {0} times (Free items eligible)",
+    "いずれかのランク{0}装備を{1}個獲得する": "Obtain any Rank {0} equipment {1} times"
 }
