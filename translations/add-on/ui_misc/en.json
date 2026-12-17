@@ -4971,7 +4971,6 @@
     "状態異常付与の成功率が4%%上昇する状態": "Increase inflict status effect rate by 4%",
     "エロージョン": "Erosion",
     "その他のエネミー": "Other enemies",
-    "ショップで商品を1つ購入する（無料でも達成可能）": "Purchase an item from shop (applicable to free items)",
     "スキルによる被ダメージが{[n1]}減少する状態": "Damage taken from skills reduced by {[n1]}",
     "1秒ごとに1Lvにつき最大HP3%分のダメージを受ける状態\\n（回復を受けるとLvが減少する）": "<size=90%>Take damage equal to 3% of your Max HP per second for each Lv\\n(Lv reduced by receiving heals)",
     "凍結状態の敵に対して与ダメージが{[n1]}上昇する状態": "Damage dealt to frozen enemies increased by {[n1]}",
