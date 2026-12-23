@@ -1,6 +1,6 @@
 # Dialogue lines overflowing the box
 
-780 line(s). The second line of the dialogue box is wider than the 1530-unit budget, usually because the translation is longer than the Japanese or contains an unbreakable word.
+779 line(s). The second line of the dialogue box is wider than the 1530-unit budget, usually because the translation is longer than the Japanese or contains an unbreakable word.
 
 -  [evs_10200010101:ああ、今日の功労者は間違いなくウェンディだな。<] line 2 overflows by 13%: 'apart and flinging them away, over and over—now that was some serious power!'
 -  [evs_10200010101:なるほど。生まれた日を祝ってあげるんですね……。] line 2 overflows by 12%: 'birthdays—you hold parties on other special days to make that person happy...'
@@ -777,7 +777,6 @@
 -  [men_10700100002:いま丁度、あなたを癒すグッズを開発している最中な] line 2 overflows by 6%: 'now.  Portable hot springs, slime beds... and all sorts of other things, too.'
 -  [men_10700100002:やっぱり大穴から発見された技術は革新的ね。莫大な] line 2 overflows by 7%: "They cost a lot, but for the Commander, I won't hold back on the spending."
 -  [men_10700100002:なぜって……だってあなた、ただお金を渡しても受け] line 2 overflows by 10%: 'Even though I’d \u200b\u200bgladly give any amount to a commander worth investing in.'
--  [men_10720100001:具体的に言うと、仕上げた書類にインクをぶちまけ、] line 2 overflows by 60%: "little finger on a corner, bite your tongue while eating... and then after a series of other misfortunes, you'll die."
 -  [men_11080100003:これだけの最新技術と未知の素材に触れ放題だなんて] line 2 overflows by 10%: "materials is a researcher's dream. I'm truly glad I came to the forward base..."
 -  [men_11360100002:わ、我が左目の封印を解きし時……鏡を見て我は言葉] line 2 overflows by 13%: 'speechless... An evil god’s curse has etched a white brand on my browned skin!'
 -  [men_11360100002:ぐぬぬぬ！　こ、これも闇に染まった我に課せられた] line 2 overflows by 16%: 'darkness...?! To suffer the humiliation of never removing the eyepatch in public...'
