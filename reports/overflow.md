@@ -1,6 +1,6 @@
 # Dialogue lines overflowing the box
 
-779 line(s). The second line of the dialogue box is wider than the 1530-unit budget, usually because the translation is longer than the Japanese or contains an unbreakable word.
+834 line(s). The second line of the dialogue box is wider than the 1530-unit budget, usually because the translation is longer than the Japanese or contains an unbreakable word.
 
 -  [evs_10200010101:ああ、今日の功労者は間違いなくウェンディだな。<] line 2 overflows by 13%: 'apart and flinging them away, over and over—now that was some serious power!'
 -  [evs_10200010101:なるほど。生まれた日を祝ってあげるんですね……。] line 2 overflows by 12%: 'birthdays—you hold parties on other special days to make that person happy...'
@@ -59,6 +59,45 @@
 -  [evs_10200030701:超激辛魔界ハバネロペーストの洗礼は、歌を武器にす] line 2 overflows by 13%: 'Super-Spicy Demon Realm Habanero Paste must be a terror it will never forget.'
 -  [evs_10200030701:ああ、えらいぞ。クルルの記憶力と五感の強さは役に] line 2 overflows by 5%: 'And we found this place because Himari never gave up sending her signal.'
 -  [evs_10200030701:ヒマリさんが射撃のコツを教えてくださったお陰です] line 2 overflows by 4%: 'shooting. I never imagined those lessons would bear fruit quite so soon...'
+-  [evs_10200080101:は、はい……探索者に冒険者、門を守る兵士、酒場の] line 2 overflows by 21%: "traveling merchants who supply our provisions...It's like a bargain sale of complaints."
+-  [evs_10200080101:フンッ。ただでさえ汚くて臭いというのに、おまけに] line 2 overflows by 10%: "that. I should've left the inspection of this forward base to my subordinates!"
+-  [evs_10200080201:えっとぉ……お客さんとのトーク終わったから……<] line 2 overflows by 4%: "music... Oh, but first, I need to adjust the lights... It's this button, right?"
+-  [evs_10200080201:あわわ！　だから止めようって言ったのにぃ～！　ご] line 2 overflows by 19%: "turn me into a test subject! There's nothing to learn from a lowly specimen like me!"
+-  [evs_10200080201:まあ、お説教はあとにしておきましょう。<br>そ] line 2 overflows by 3%: "base's Commander and Deputy Commander. Go on, introduce yourselves."
+-  [evs_10200080201:――題して、前線基地の魅力大アップ大作戦！！<b] line 2 overflows by 8%: "With your special live concert, we'll turn this base's bad reputation around!"
+-  [evs_10200080201:はい！　先程のライブの盛り上がりは司令官も見たじ] line 2 overflows by 20%: "Commander! If we make a bigger event, it'll definitely improve forward base's image!"
+-  [evs_10200080301:そういえば今日はアーデルハイトにカメラを借りてな] line 2 overflows by 9%: 'Adelheid to do something today. Maybe I should go see how things are going.'
+-  [evs_10200080301:２人のかけ声とともに、大量の魔石がドロドロの風呂] line 2 overflows by 15%: 'bath. The next moment, with a deafening roar, sticky slime erupted like a geyser.'
+-  [evs_10200080301:ちょちょっ！　２人とも勝手に盛り上がらないでって] line 2 overflows by 10%: "meeting people in person...! Can't we just do an online meeting or something?"
+-  [evs_10200080301:前にほしいと言ってた映像通信機のことですか？<b] line 2 overflows by 6%: "I'm working hard on a similar device, but unfortunately, it's not ready yet."
+-  [evs_10200080301:あははっ、おじさんマジ顔こわっ。それに超強そう♪] line 2 overflows by 20%: "strong!♪ Those muscles're so huge and cool! Can I feel them before we shake hand?"
+-  [evs_10200080301:ひぇぇぇ！　ごめんなさいぃぃぃ！　食べないで！！] line 2 overflows by 16%: "in my room and never even see sunlight! I'm less nutritious than a bean sprouuut!"
+-  [evs_10200080301:（ふおぉぉぉ……っ！　なにこれ……これが、噂のバ] line 2 overflows by 8%: 'about? She looks my age, maybe even younger, yet this warmth...! I love it!)'
+-  [evs_10200080301:……というか、あの子はこのままここで働いてほしい] line 2 overflows by 7%: "customers. We've been getting busier lately, and we're still short-staffed..."
+-  [evs_10200080301:（ふわぁ～、なにあの可愛い生き物……！　竜人族、] line 2 overflows by 4%: 'They look like a real mother and daughter...! Love knows no boundaries!)'
+-  [evs_10200080301:（アバババ……ヤバい……てぇてぇ……尊死する……] line 2 overflows by 25%: 'cuteness...! I need my favorite doujin circle back home to make three books about this!)'
+-  [evs_10200080301:突然の悲鳴に一同が驚いて振り向くと、<br>ナイ] line 2 overflows by 7%: 'fallen, knocking over a vase on the table and ending up completely soaked.'
+-  [evs_10200080301:こうして順調にアイドルの認知を広めていきながら、] line 2 overflows by 4%: 'Flare continued their journey throughout the region surrounding Treslia.'
+-  [evs_10200080401:そんなこと言われてもぉ……しし、司令官。いつまで] line 2 overflows by 10%: 'the entrance? C-Can we go somewhere quieter already? Let me leave, please!'
+-  [evs_10200080401:私はこの遊園地の偉大なる主パウリーナ！<br>遠] line 2 overflows by 9%: "loyal servants! You've come a long way! Allow me to give you a grand welco—"
+-  [evs_10200080401:いつも同じアトラクションじゃ客も飽きるし、新しい] line 2 overflows by 8%: 'what we needed. Besides, the hero show I held recently was a huge success.'
+-  [evs_10200080401:今チラッと客席見たけど、すごい人だったよぉ……<] line 2 overflows by 15%: 'people...! T-Talking in front of all those real people... N-No way, no way, no way!'
+-  [evs_10200080401:大丈夫だよ♪　動画企画の時は喋れてたじゃん。<b] line 2 overflows by 8%: 'challenge, remember? Once you flip that switch, I know you can do it, Aqua!'
+-  [evs_10200080401:が、画面越しだったらいくらでもファンと殴り合える] line 2 overflows by 6%: "can already picture myself causing a live broadcast disaster! I can't do it!"
+-  [evs_10200080401:アハッ♪　見たことある人も何人かいるね♪　嬉し♪] line 2 overflows by 8%: "bet there are still lots of people here who don't know what idols are, right?"
+-  [evs_10200080401:そういう時は当たって砕けろ！　気になった人にガン] line 2 overflows by 7%: "and you'll find your destined companions! Good luck! I'm rooting for you!♪"
+-  [evs_10200080401:さ・て・と――じゃあ最後だし、とびきりエモいお題] line 2 overflows by 9%: "that gets me super hyped: 'The World's Most Precious, Next-level Treasure'!"
+-  [evs_10200080401:こうして最後はフレアと冒険者たちの大撮影会となっ] line 2 overflows by 17%: 'photos together. Her first talk event was a huge success... except for one person.'
+-  [evs_10200080501:目的は前線基地がいいとこって知ってもらうことなん] line 2 overflows by 5%: 'So I thought we should all work together to make the concert a success!♪'
+-  [evs_10200080501:あっ、司令官さん。聞いてくださいよ～。 <br>] line 2 overflows by 8%: "'Twin Star Omelet Rice' that'll only be sold on the day of the concert, but..."
+-  [evs_10200080501:以前話した『フレアク特製アクリル魔石スタンド』の] line 2 overflows by 9%: 'before? I want to get your approval to sell them as exclusive concert merch.'
+-  [evs_10200080501:（オーレリナもサイン入りブロマイドを売るとか言っ] line 2 overflows by 6%: 'We should add more security to keep the merchandise area under control.)'
+-  [evs_10200080501:騎士様のエグい運動神経ならすぐ覚えられるって～～] line 2 overflows by 4%: "time!♪ Wouldn't it be cool if you mastered the dance from here on out?♪"
+-  [evs_10200080501:アーデルハイトがスタッフに合図を送り、演出装置が] line 2 overflows by 13%: 'operating. Images of the sky, sea, and holograms of monsters, filled the space. '
+-  [evs_10200080501:フレアが嬉しそうに笑ってアクアを後ろから抱き締め] line 2 overflows by 10%: "little overwhelmed by her enthusiasm, but she couldn't help smiling bashfully."
+-  [evs_10200080501:でもでも、もしぼくがみんなの前で失敗したらそれこ] line 2 overflows by 5%: "sure... I'll ruin the whole concert... I'm scared... I just want to disappear..."
+-  [evs_10200080601:ソフィアはホログラム相手に基礎から応用まで、様々] line 2 overflows by 13%: 'holograms, from basic to advanced. Her elegant moves left the audience in awe.'
+-  [evs_10200080701:でも大きくなる頃にはトレンドが変わってた。世間が] line 2 overflows by 9%: 'were down-to-earth idols who shared both the good and bad with their fans.'
 -  [evs_10400010101:……はい。先日、報告のあったアイドルオタク化した] line 2 overflows by 6%: '"idol otaku" have crawled out of the Abyss and wandered around the base.'
 -  [evs_10400010101:ちょっと、フレちゃん！　マイクテストで急に大声出] line 2 overflows by 13%: "test? I've got headphones on, you know! I thought my ears were going to burst!"
 -  [evs_10400010101:あ～～もぉ～～！！　だから急に大声出さないでって] line 2 overflows by 17%: "already  this hyped up during the mic check... Flare-chan, you're just too dazzling!"
@@ -71,6 +110,8 @@
 -  [evs_10400010201:はい。このまま放置すれば地上へ這い出し、ライブ会] line 2 overflows by 18%: 'massive damage to the venue. Please assemble a team and intercept it immediately!'
 -  [evs_10400010201:う、うん！　プロデューサーたちが戦ってくれてる間] line 2 overflows by 3%: 'no matter what! So please... promise to come back to watch our concert!'
 -  [evs_10400010201:ああ、約束だ。ライブが終わる前に必ず戻ってくる。] line 2 overflows by 11%: "we're heading back to the HQ to prepare for the interception of the Calamity!"
+-  [evs_10400010202:最近この前線基地に来たばっかのヘアメイクさんがい] line 2 overflows by 6%: 'asked  for her help at the last minute. Best decision ever!♪ Right, Aqua?♪'
+-  [evs_10400010202:ふぇぇええええっ！？　び、びび、美少女からほっぺ] line 2 overflows by 4%: 'What did I do in my past life to deserve this!? Am I gonna die tomorrow!?'
 -  [hmn_10020100001:三大国からの重要書類でご飯あっためようとするの、] line 2 overflows by 59%: "Three Great Nations... Even in this whole wide world, you're the only one who'd think of that, Big Bro. Teehee!♪"
 -  [hmn_10020100002:わからせられてないしぃ〜っ！　ちょっとだけ火加減] line 2 overflows by 30%: 'control! If we fought for real, magic would be a hundred times stronger than some science!'
 -  [hmn_10020100003:何を言うかと思えば、またくだらない願いだな。<b] line 2 overflows by 4%: "suppose it's true you followed my orders and worked until you collapsed."
@@ -751,6 +792,20 @@
 -  [mas_1001071001:去っていった者、残った者、そして新しく加わった者] line 2 overflows by 11%: 'bearing their feelings swept the Frontline Base, heralding the next upheaval—'
 -  [mas_1001090101:この中和する魔力を送り込むには直接歌を届ける方が] line 2 overflows by 5%: 'directly. If we could hold a live performance for the whole town to hear...'
 -  [mas_1001090101:街の人々を可能な限り外に引っ張り出して、直接歌を] line 2 overflows by 13%: 'directly. Set up a stage, put out stalls, and hold a large outdoor music festival.'
+-  [mas_1001090401:うむ。扱えた者など歴史を遡っても極わずかの秘術じ] line 2 overflows by 3%: "few. Yet someone at the base seems to have recreated it as a 'system'..."
+-  [mas_1001090401:お嬢様は幼い頃から、こうして、床に臥せっていた。] line 2 overflows by 10%: 'to bed. Doctors examined her, but the cause of the illness was never found...'
+-  [mas_1001090601:溢れ出る魔力に行き場がなく、体内で荒れ狂っている] line 2 overflows by 3%: "Symptom treatment can prolong life, but... it won't solve the root cause."
+-  [mas_1001090601:仮に魔力を奪うような、禁忌の術を使ったところで、] line 2 overflows by 8%: 'temporary. I will search for a treatment, but... with the time you have left...'
+-  [mas_1001090601:……わたしの域ですら、まだ魔術の理の一部でしかな] line 2 overflows by 9%: 'a technique to change the magic structure from within... no, that is a dream.'
+-  [mas_1001090601:その声が聞こえた瞬間、部屋中が光に包まれる。<b] line 2 overflows by 13%: 'light. A distorted angelic laugh rang out, and after a few moments silence fell...'
+-  [mas_1001090801:ワシも長きに渡り人の生を見届けてきたが……悲しみ] line 2 overflows by 4%: 'despair nearly broke them, they desperately lived believing in the future.'
+-  [mas_1001090801:はい、大穴の外にも洗脳の歌が届き始めていて危険な] line 2 overflows by 7%: "dangerous. I will transfer to the coordinates of Flare and Aqua's terminals."
+-  [mas_1001090801:まるで世界中から魔力が集まっておるようじゃな。<] line 2 overflows by 13%: "this is the power of idols... Yet the Calamity's power is swelling further as well."
+-  [mas_1001090801:支配の綻びなのか、フィリアの叫びと共に、<br>] line 2 overflows by 4%: 'dazzling light and powerful shockwave were unleashed toward the stage—'
+-  [mas_1001090803:やっと本音が出たな……残念ながらお前は永久出禁だ] line 2 overflows by 11%: 'banned. Burn the image of our coolest members into your eyes as you leave—!'
+-  [mas_1001090902:それより、あなたが一番気になっているのは彼女の処] line 2 overflows by 8%: 'Unfortunately, under normal circumstances it would be capital punishment—'
+-  [mas_1001090902:それに、あの子の体には大厄災の因子と呼べるような] line 2 overflows by 3%: 'material for my research, so forced labor at the forward base, perhaps?'
+-  [mas_1001090902:小娘は、ちょっと走っただけでひぃひぃしておったろ] line 2 overflows by 12%: 'Powerful magic dwells in a healthy body! Think of this as training and carry it!'
 -  [men_10010100001:店主殿！　もしやこれは、つぶあんとこしあんを混ぜ] line 2 overflows by 7%: "paste? Just as I thought! Fufu, I'm good at identifying sweets' ingredients!"
 -  [men_10050100001:ご安心ください。以前アーデルハイトさんに行い大変] line 2 overflows by 4%: 'previously, and it was well-received. Now then, I shall begin. 3, 2, 1. Fire.'
 -  [men_10070100003:マジ卍で、ガチ恋！　アゲアゲで、ギガントかわちい] line 2 overflows by 7%: "Honestly, it's super good—we're more than friends—I feel a trendy destiny!"
