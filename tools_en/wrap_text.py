@@ -18,6 +18,13 @@ DOTMESSAGE_FONT_SIZE = 24
 # so budget = 44 * M's width, minus a small safety margin for rounding.
 MESSAGE_WIDTH_BUDGET = 1530
 
+# The game only draws two rows; the third one is added by BrombeisAbyssMod
+# (DialogueThirdLinePatch). Without it, the third line lands on top of the second.
+MAX_LINES = 3
+
+# Overflow up to this much is within measurement/rounding slack.
+OVERFLOW_TOLERANCE_PCT = 2
+
 # useProportional renders spaces at nearly zero width; repeat them to compensate.
 PROPORTIONAL_MODE = True
 PROPORTIONAL_SPACE = " " * 1
@@ -71,50 +78,52 @@ def format_dotmessage_text(en):
 def format_message_text(en, context=""):
     """Wrap and size-tag a message text field.
 
-    Passes through unchanged if already tagged. If the translation contains a
-    <br> and both halves fit within the budget, the manual split is respected.
-    Otherwise the text is re-wrapped.
+    Passes through unchanged if already tagged. If the translation is already
+    broken into at most MAX_LINES lines that all fit within the budget, the
+    manual split is respected. Otherwise the text is re-wrapped.
     """
     if re.search(r"<size=", en, re.IGNORECASE):
         return en
 
-    fs = MESSAGE_FONT_SIZE
-    budget = MESSAGE_WIDTH_BUDGET
+    # A doubled <br> would otherwise waste one of the available rows.
+    lines = [line for line in BR_RE.split(en) if line.strip()] or [""]
+    if len(lines) > MAX_LINES or any(display_width(line) > MESSAGE_WIDTH_BUDGET for line in lines):
+        lines = _wrap_lines(" ".join(lines))
 
-    br_match = re.search(r"<br>", en, re.IGNORECASE)
-    if br_match:
-        half1 = en[:br_match.start()]
-        half2 = en[br_match.end():]
-        if display_width(half1) <= budget and display_width(half2) <= budget:
-            line1, line2 = half1, half2
-        else:
-            stripped = half1 + " " + half2
-            line1, line2 = word_wrap_at(stripped, budget)
-    else:
-        line1, line2 = word_wrap_at(en, budget)
-
-    # word_wrap_at only guarantees line1 fits; line2 gets whatever's left
-    # over (the box only renders 2 lines), so it's the one that can silently
-    # overflow when the translation is too long or has an unbreakable word.
-    # Overflow <=2% is tolerated (within measurement/rounding slack).
-    if line2:
-        over_pct = (display_width(line2) / budget - 1) * 100
-        if over_pct > 2:
-            OVERFLOW_WARNINGS.append(
-                f"  [{context}] line 2 overflows by {over_pct:.0f}%: {line2!r}"
-            )
+    # Every line but the last is guaranteed to fit; the last gets whatever is
+    # left over, so it's the one that can silently overflow when the translation
+    # is too long or has an unbreakable word.
+    over_pct = _overflow_pct(lines[-1])
+    if over_pct > OVERFLOW_TOLERANCE_PCT:
+        OVERFLOW_WARNINGS.append(
+            f"  [{context}] line {len(lines)} overflows by {over_pct:.0f}%: {lines[-1]!r}"
+        )
 
     if PROPORTIONAL_MODE:
-        line1 = _expand_spaces(line1)
-        line2 = _expand_spaces(line2) if line2 else ""
-        if line2:
-            return f"{line1}<br>{line2}<br> "
-        return f"{line1}<br> "
+        return "<br>".join(_expand_spaces(line) for line in lines) + "<br> "
 
-    if line2:
-        line1_padded = pad_to(line1, budget)
-        return f"<size={fs}>{line1_padded}<br><size={fs}>{line2}<br> "
-    return f"<size={fs}>{line1}<br> "
+    size_tag = f"<size={MESSAGE_FONT_SIZE}>"
+    padded = [pad_to(line, MESSAGE_WIDTH_BUDGET) for line in lines[:-1]]
+    return "<br>".join(size_tag + line for line in padded + lines[-1:]) + "<br> "
+
+
+def _wrap_lines(text):
+    """Greedily break text into as few lines as possible, at most MAX_LINES."""
+    lines = []
+    rest = text
+    while rest:
+        # From the second line on, a line within the tolerance is left alone
+        # rather than pushing a single word onto a line of its own.
+        if len(lines) == MAX_LINES - 1 or (lines and _overflow_pct(rest) <= OVERFLOW_TOLERANCE_PCT):
+            lines.append(rest)
+            break
+        line, rest = word_wrap_at(rest, MESSAGE_WIDTH_BUDGET)
+        lines.append(line)
+    return lines
+
+
+def _overflow_pct(line):
+    return (display_width(line) / MESSAGE_WIDTH_BUDGET - 1) * 100
 
 
 def _expand_spaces(text):

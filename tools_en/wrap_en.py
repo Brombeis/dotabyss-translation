@@ -20,7 +20,7 @@ REPORT_PATH = os.path.join(paths.REPO_ROOT, "reports", "overflow.md")
 # What a line is assumed to be when data/wrap_exceptions.json doesn't mention it.
 DEFAULT_COMMAND = "message"
 
-# Commands whose text is rendered somewhere other than the two-line dialogue
+# Commands whose text is rendered somewhere other than the main dialogue
 # box; they get the shared substitutions but no wrapping.
 NO_WRAP_COMMANDS = frozenset({"messageTextCenter", "messageTextUnder", "title"})
 
@@ -39,15 +39,9 @@ def format_value(value, cmd, context):
     if cmd == "dotmessage":
         return wrap_text.format_dotmessage_text(text)
     if cmd in wrap_text.MESSAGE_COMMANDS:
-        # The box renders two lines, so a value carrying more than one break is
-        # already broken. Drop the manual breaks and let the wrapper re-decide;
-        # a single <br> is left in place, since format_message_text honours it
-        # when both halves fit.
-        if len(wrap_text.BR_RE.findall(text)) > 1:
-            text = wrap_text.BR_RE.sub(" ", text)
         return wrap_text.format_message_text(text, context=context)
     if cmd in NO_WRAP_COMMANDS:
-        # Rendered outside the two-line box; substitutions only, keep the
+        # Rendered outside the main dialogue box; substitutions only, keep the
         # translator's own line breaks.
         return wrap_text.normalize(value)
     return value
@@ -63,7 +57,7 @@ def process_scene(scene_id, exceptions, write):
     changed = 0
     out = {}
     for jp, value in en.items():
-        # Absent from the exception list means plain two-line dialogue, which
+        # Absent from the exception list means plain dialogue, which
         # is 97.5% of lines.
         cmd = exceptions.get(jp, DEFAULT_COMMAND)
         new_value = format_value(value, cmd, context=f"{scene_id}:{jp[:24]}")
@@ -138,10 +132,10 @@ def write_report():
     os.makedirs(os.path.dirname(REPORT_PATH), exist_ok=True)
     with open(REPORT_PATH, "w", encoding="utf-8") as fh:
         fh.write("# Dialogue lines overflowing the box\n\n")
-        fh.write(f"{len(wrap_text.OVERFLOW_WARNINGS)} line(s). The second line of the "
+        fh.write(f"{len(wrap_text.OVERFLOW_WARNINGS)} line(s). The last line of the "
                  f"dialogue box is wider than the {wrap_text.MESSAGE_WIDTH_BUDGET}-unit "
-                 f"budget, usually because the translation is longer than the Japanese "
-                 f"or contains an unbreakable word.\n\n")
+                 f"budget even when using all {wrap_text.MAX_LINES} lines, usually because the "
+                 f"translation is longer than the Japanese or contains an unbreakable word.\n\n")
         for w in wrap_text.OVERFLOW_WARNINGS:
             fh.write(f"-{w}\n")
 
