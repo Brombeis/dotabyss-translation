@@ -820,5 +820,15 @@
     "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{[n1]}/15秒】を付与 / 自身に<color=#FF5050>紋章：情熱</color>を【1】付与": "[Trigger] Once every 20 sec\n[Effect] Applies Critical Damage Multiplier Up [{[n1]} / 15 seconds] to all Fire-, Water-, and Soil-element frontline and back allies / Applies <color=#FF5050>Crest: Zeal</color> [1] to self",
     "祓い清め": "Purification",
     "<color=#FF5050>紋章：情熱</color>が5以上になったとき、火・水・土属性の味方全体の連撃率が【{[n1]} / 永続】上昇（クエスト中1回まで）": "When <color=#FF5050>Crest: Zeal</color> reaches 5 or higher, increases the Extra Hit Rate of all Fire-, Water-, and Soil-element allies by [{[n1]} / Permanent] (once per quest)",
-    "見習い巫女の祈り": "<cspace=-0.1em>Apprentice Shrine Maiden's Prayer"
+    "見習い巫女の祈り": "<cspace=-0.1em>Apprentice Shrine Maiden's Prayer",
+    "千年幼狐": "Thousand-Year Fox Cub",
+    "九尾の寝覚め": "Awakening of the Nine Tails",
+    "HPが最も高い敵1体に【5HIT / 合計{[n1]}】ダメージ / 自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与                                                                        ": "Deals [5 hits / {[n1]} total] damage to the enemy with the highest HP / Applies <color=#6B8CFF>Crest: Impact</color> [1] to self                                                                        ",
+    "さらに敵に付与された九尾の霊威1ごとに追加で【1HIT / 合計{[n1]}】ダメージ / <color=#6B8CFF>紋章：衝撃</color>を5消費し、自身に連撃率UP【{[n2]} / 15秒】と攻撃力UP【{[n3]} / 15秒】を付与": "Additionally deals [1 hit / {[n1]} total] damage for each Nine-Tailed Spirit Might applied to the enemy / Consumes 5 <color=#6B8CFF>Crest: Impact</color> and applies Extra Hit Rate Up [{[n2]} / 15 seconds] and ATK Up [{[n3]} / 15 seconds] to self",
+    "妖狐の征矢": "Fox Spirit's Conquering Arrow",
+    "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{[n1]}】ダメージを与える攻撃を3回行う / 自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与に変化": "[Trigger] Use normal attack 2 times\n[Effect] Changes the next normal attack to strike enemies in order of highest HP 3 times, each dealing [1 hit / {[n1]} total] damage / Apply <color=#6B8CFF>Crest: Impact</color> [1] to self",
+    "狐尾の射": "Fox Tail Shot",
+    "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{[n1]}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{[n2]}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ": "For each Light- and Dark-element back ally (up to 3), increases self Critical Damage Multiplier by [{[n1]}] / When dealing damage with a normal attack or ability, has a [{[n2]}] chance to apply Nine-Tailed Spirit Might [1] to the target (up to 9 Nine-Tailed Spirit Might) ",
+    "千歳の霊気": "Spirit Aura of a Thousand Years",
+    "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{[n1]}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）": "For each Light- and Dark-element back ally (up to 3), increases self Critical Rate by [{[n1]}] / Once every 30 sec, applies Paralysis [3 seconds / success rate: 100%] to all enemies (once per quest)"
 }
