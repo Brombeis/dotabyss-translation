@@ -840,5 +840,18 @@
     "祝砲の余韻": "Echoes of the Celebratory Cannon",
     "スキル発動時、光・闇属性の味方全体に自分の最大HP【{[n1]}】分の回復 / 自身に<color=#6B8CFF>紋章：衝撃</color>を【1】付与": "When using a skill, heals all Light- and Dark-element allies for [{[n1]}] of own Max HP / Applies <color=#6B8CFF>Crest: Impact</color> [1] to self",
     "商姫の大盤振る舞い": "Merchant Princess's Grand Giveaway",
-    "<color=#6B8CFF>紋章：衝撃</color>を消費したとき、味方バック全体に攻撃力UP【{[n1]} / 永続】を付与（クエスト中1回まで）": "When <color=#6B8CFF>Crest: Impact</color> is consumed, applies ATK Up [{[n1]} / Permanent] to all back allies (once per quest)"
+    "<color=#6B8CFF>紋章：衝撃</color>を消費したとき、味方バック全体に攻撃力UP【{[n1]} / 永続】を付与（クエスト中1回まで）": "When <color=#6B8CFF>Crest: Impact</color> is consumed, applies ATK Up [{[n1]} / Permanent] to all back allies (once per quest)",
+    "暴食の黒炎": "<cspace=-0.05em>Black Flame of Gluttony",
+    "ヴォイドフレイム": "Void Flame",
+    "敵1体を中心とした範囲内にいる敵全体に【1HIT / 合計{[n1]}】分散ダメージ / 自身にトランスを【2】付与（トランスは最大3まで）": "Deals [1 hit / {[n1]} total] split damage to all enemies in an area centered on 1 enemy / Applies Trans [2] to self (up to 3 Trans)",
+    "<color=#6B8CFF>紋章：衝撃</color>を10消費し、光・闇・無属性の味方全体に与えたダメージの【1%】分の回復 / ダメージ倍率が【{[n1]}】に変化": "Consumes 10 <color=#6B8CFF>Crest: Impact</color> and heals all Light-, Dark-, and None-element allies for [1%] of damage dealt / Damage Multiplier changes to [{[n1]}]",
+    "プリデーションγ": "Predation γ",
+    "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{[n1]}】ダメージ / 自身の最大HP【{[n2]}】分の回復に変化": "[Trigger] When Trans is applied\n[Effect] Changes normal attacks to consume 1 Trans, deal [1 hit / {[n1]} total] damage to 1 enemy / Heal self for [{[n2]}] of Max HP",
+    "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{[n1]}】上昇": "The higher self's current HP percentage, the more self ATK, DEF, and Skill Charge Efficiency increase, up to [{[n1]}]",
+    "捕食者の矜持": "Pride of the Predator",
+    "自身の現在HP割合が高いほど自身が与えるダメージが最大【{[n1]}】上昇 / HP回復を受けたとき、自身に<color=#6B8CFF>紋章：衝撃</color>を【1】と攻撃力UP【{[n2]} / 7.5秒】付与": "The higher self's current HP percentage, the more self Damage Dealt increases, up to [{[n1]}] / When receiving HP healing, applies <color=#6B8CFF>Crest: Impact</color> [1] and ATK Up [{[n2]} / 7.5 seconds] to self",
+    "バトル開始時、自身にトランスを【{[n1]}】付与（トランスは最大3まで）（クエスト中1回まで）": "At battle start, applies Trans [{[n1]}] to self (up to 3 Trans) (once per quest)",
+    "貪食の黒炎": "Devouring Black Flame",
+    "自身のHPが90%以上のとき、自身の会心率が【{[n1]}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）": "When self HP is 90% or higher, increases self Critical Rate by [{[n1]}] / When defeating an enemy, applies Satiety [1] to self\n(Satiety: A state where ATK and DEF increase by [5%] and action interval decreases by [5%] based on stack count / Stack count decreases every [5 seconds])",
+    "光・闇属性の味方が合計7人以上でバトル開始時、自身に<color=#6B8CFF>紋章：衝撃</color>を【{[n1]}】付与（クエスト中1回まで） / 自身が<color=#6B8CFF>紋章：衝撃</color>を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）": "If there are 7 or more Light- and Dark-element allies total, at battle start applies <color=#6B8CFF>Crest: Impact</color> [{[n1]}] to self (once per quest) / When self consumes <color=#6B8CFF>Crest: Impact</color>, applies Activation Mana -3 to the back Mana Crystal [Lasts until activated once] (once per quest)"
 }
