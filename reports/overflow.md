@@ -1,5 +1,838 @@
 # Dialogue lines overflowing the box
 
-1 line(s). The last line of the dialogue box is wider than the 1530-unit budget even when using all 3 lines, usually because the translation is longer than the Japanese or contains an unbreakable word.
+834 line(s). The last line of the dialogue box is wider than the 1530-unit budget even when using all 2 lines, usually because the translation is longer than the Japanese or contains an unbreakable word.
 
--  [hmr_10490100022:口内で柔らかく肉棒を包みながら、同時に亀頭を舌で] line 3 overflows by 7%: 'traced the ridge and sensitive underside, and ran her tongue along the slit.'
+-  [evs_10200010101:ああ、今日の功労者は間違いなくウェンディだな。<] line 2 overflows by 13%: 'apart and flinging them away, over and over—now that was some serious power!'
+-  [evs_10200010101:なるほど。生まれた日を祝ってあげるんですね……。] line 2 overflows by 12%: 'birthdays—you hold parties on other special days to make that person happy...'
+-  [evs_10200010201:宿舎――大穴探索に挑む者たちにあてがわれた宿泊施] line 2 overflows by 16%: 'that space of respite within the forward base, three girls sat facing one another.'
+-  [evs_10200010201:ウェンディの言葉に頷いたのは、ペルディオンの魔法] line 2 overflows by 5%: 'Perdion—— the ice mage Veera, and her elder sister, the fire mage Verisa.'
+-  [evs_10200010201:レアな鉱石を探す姉妹の案内人を務めて以来、<br] line 2 overflows by 19%: 'ores, the sisters had become some of the few friends Wendy truly felt at ease with.'
+-  [evs_10200010201:まあ、お姉ちゃんとの再会パーティーは後日考えると] line 2 overflows by 14%: "think the idea of making Commander-sama's celebration a surprise is wonderful."
+-  [evs_10200010201:わたしも負けてられません！　とりあえず、尊敬と感] line 2 overflows by 16%: 'thinking the party should last three days and nights——no, a whole week straight!'
+-  [evs_10200010201:お姉ちゃんがくれたものなら、わたしはなんだってう] line 2 overflows by 15%: 'treasure these crackers and carry them every day, even take them into the bath.'
+-  [evs_10200010201:魔法の杖に、魔力を増幅させる指輪、それに魔力回復] line 2 overflows by 9%: "potion...? The quality all looks great~. I'd almost want them for myself... hm?"
+-  [evs_10200010201:あっ、そ、その――お、お姉ちゃんの採ったタケノコ] line 2 overflows by 16%: "beautiful color and luster~. The shape is really nice too, they're... artistic, right?"
+-  [evs_10200010201:はりきってるじゃん、ウェンディ。あたしたちが寝た] line 2 overflows by 19%: "the night even after we've gone to bed. You really want Onii-san to be happy, huh~."
+-  [evs_10200010401:……鍛冶場は金属音がうるさいから、ネコ語を気にし] line 2 overflows by 15%: 'cat-speak," huh... I get the logic, but couldn\'t we have gone with something else?'
+-  [evs_10200010501:大穴の深層にある高純度の魔力結晶……その魔力を注] line 2 overflows by 3%: "channel its power into her, her reactor's self-repair should restore her."
+-  [evs_10200010601:大穴の中を、荷車にウェンディを乗せたベリサとヴィ] line 2 overflows by 2%: 'the cart. The path is treacherous, sweat beads on both their foreheads.'
+-  [evs_10200010601:これは大穴の影響で変容した植物ですね。<br>デ] line 2 overflows by 3%: 'to my data, they have a habit of capturing prey and draining their mana.'
+-  [evs_10200010601:ウェンディの指さす先を見たベリサとヴィーラが、ぎ] line 2 overflows by 8%: 'There--over a hundred thorned vines rear up like serpents poised to strike.'
+-  [evs_10200010601:茨はベリサの魔法で片っ端から焼き払われるが、あま] line 2 overflows by 2%: "there are simply too many. Exhaustion gradually shows on Verisa's face."
+-  [evs_10200010601:ウェンディの願いに、凛とした声が応える。直後、疾] line 2 overflows by 9%: 'someone charges in like a gale and mows down a mass of vines in one sweep.'
+-  [evs_10200010601:ホノカが改造した荷車の仕掛けを発動する。直後、荷] line 2 overflows by 6%: 'erupts in flame, and the cart rockets into the side passage at full speed--!'
+-  [evs_10200010701:ろくに言うことをきかなかった体が、ウェンディの気] line 2 overflows by 11%: "response to Wendy's feelings. But this was no miracle—nothing so convenient."
+-  [evs_10200010701:腕の力で這いずりながら、魔力結晶へと向かっていく] line 2 overflows by 14%: 'Covering fire from Verisa and the others mowed down the monsters at her back.'
+-  [evs_10200010701:――その日、大穴深層で膨れ上がった魔力は穴の外で] line 2 overflows by 7%: 'sensed outside. Alicia, fearing an emergency, nearly sent the Survey Team.'
+-  [evs_10200010801:ウェンディが俺を祝おうとしてくれたのが何より嬉し] line 2 overflows by 4%: "celebrate me. And you've learned a lot—your face is more grown-up, too."
+-  [evs_10200010801:はぁ～～？　何それ～～。<br>おにーさんの着任] line 2 overflows by 6%: "party celebrating Mister's appointment, and Mister's the one preparing it?"
+-  [evs_10200010801:いいだろう、別に。本人が準備しちゃだめなんて法は] line 2 overflows by 5%: "prepare. If it's late anyway, let's make it a welcome party for Wendy, too!"
+-  [evs_10200010801:飾りがぶわわわわぁ～で、ぴかぴかのじゃじゃーん！] line 2 overflows by 10%: 'festival! Oh, right—later, I wanna hear what you think of my tricked-out cart!'
+-  [evs_10200020201:そうです！　せっかくですから、鬼ヶ島で盛大な式を] line 2 overflows by 9%: 'Island! Blessed by everyone, the two of us exchange our vows... kyaa~~~~~♡'
+-  [evs_10200020301:アンタたち、ここがどこかわかってんのかい！？<b] line 2 overflows by 3%: 'human villages! Just how much hardship did you go through to get here?'
+-  [evs_10200020301:はい、ご紹介しますね。前線基地の司令官を務める、] line 2 overflows by 5%: 'my lord husband—<user>!♡ Next to him is the matchmaker, Lady Shiraes!♡'
+-  [evs_10200020301:旦那様！？　それに仲人！？　それってつまり祝言を] line 2 overflows by 5%: "wedding ceremony? Oh my, oh my! Lady Kureha's first love has come true!"
+-  [evs_10200020301:となると、盗賊が無事かどうかもわからないな。盗賊] line 2 overflows by 29%: "would have been perfect, but at least we secured the crystal, so we'll count our blessings."
+-  [evs_10200020301:はい。せっかくですから、父上と母上にも旦那様を紹] line 2 overflows by 6%: "and mother and proceed straight to the betrothal gifts, but... it's a shame."
+-  [evs_10200020301:そのモンスターが人間の村を襲わないよう、あたいら] line 2 overflows by 10%: 'human villages. It felt like we were helping humans, and that made us happy...'
+-  [evs_10200020301:……仲良く？　鬼族は人間に怖がられて、自分たちか] line 2 overflows by 35%: "Onigashima of your own accord. Don't you hold a grudge against the humans who rejected you?"
+-  [evs_10200020301:恨むぅ？　とんでもねぇよ！　おれたちゃ、人間を恨] line 2 overflows by 3%: "humans! Look at the way we are. It's no wonder people are scared of us!"
+-  [evs_10200020301:仲良くする方法ですか……う～ん、まずは誤解を解く] line 2 overflows by 6%: "misunderstandings, but how do we change Onigashima's image... Hmm, hmm."
+-  [evs_10200020301:……そうです！　私たちで、鬼ヶ島をプロデュースす] line 2 overflows by 6%: "people here and let them learn about oni culture and everyone's kindness!"
+-  [evs_10200020401:さて……俺の方は順調だが、シラエスはうまくやって] line 2 overflows by 10%: 'is doing. She knows more than anyone about getting along with humans, but...'
+-  [evs_10200020501:本日は、この鬼ヶ島の魅力を余すところなくみなさま] line 2 overflows by 9%: "has to offer. Please don't be nervous, and feel free to relax at your leisure."
+-  [evs_10200020501:（よしよし、湯加減の調整はもちろん、『灼熱地獄温] line 2 overflows by 3%: "from 'Scorching Hell Hot Spring' was the right call. Now, for the next—!)"
+-  [evs_10200020501:ご安心ください。そちらはフグの卵巣を３年間、塩と] line 2 overflows by 5%: 'salt and malt for three years to remove the poison. It goes well with sake.'
+-  [evs_10200020501:（鬼族だって本音をまっすぐにぶつければ、その本心] line 2 overflows by 6%: "Humans may be cowardly, but they're not too foolish to sense enthusiasm.)"
+-  [evs_10200020701:必死に戦う鬼族たちの姿に、村人たちは困惑する。<] line 2 overflows by 28%: "desperately, as if they were throwing themselves into harm's way to protect the humans..."
+-  [evs_10200020701:鬼族の声にハッとする。鬼族たちの包囲網を突破した] line 2 overflows by 10%: 'the encirclement. Its bloodshot eyes were fixed on... the frightened villagers.'
+-  [evs_10200020801:鬼族と人間――２つの種族はモンスターとの死闘の中] line 2 overflows by 6%: 'battle against monsters. Watching them share sake, Kureha smiled joyfully.'
+-  [evs_10200020801:他の連中にもそう言われたよ。もとはと言えばこっち] line 2 overflows by 4%: 'caused this mess, so we should pay Onigashima some compensation, but...'
+-  [evs_10200020801:それに、クレハ君。君は人間を守るため、誰よりも体] line 2 overflows by 9%: "for the humans. A child who worked so hard deserves a reward, doesn't she?"
+-  [evs_10200030101:未踏の階層の情報を聞きに一緒について来ていた、<] line 2 overflows by 4%: 'to hear about the unexplored stratum, started bouncing with excitement.'
+-  [evs_10200030201:もぉ～、クルルさん！　御主人様が席を外した途端、] line 2 overflows by 13%: 'leaves the room! This is still an expedition into a floor of the Abyss, you know?'
+-  [evs_10200030201:異形の咆哮が響く中、探索隊は一糸乱れぬ連携で<b] line 2 overflows by 4%: 'mowed down the monsters blocking their path with flawless coordination.'
+-  [evs_10200030201:洞窟を抜けた先には、眩い陽光が降り注いでいた。<] line 2 overflows by 6%: 'Before them lay a breathtaking view: an azure sea and a white-sand beach.'
+-  [evs_10200030601:クルルの鋭い視線に導かれ、イカダは白波を越えて海] line 2 overflows by 10%: "racing on. It wasn't long before the ominous skull-shaped rock loomed ahead."
+-  [evs_10200030601:壁を這うレゾナンス・ケルプが、一行の足音に反応し] line 2 overflows by 10%: "phosphorescence made them feel like they'd entered a giant creature's belly."
+-  [evs_10200030601:いくら倒しても、海藻は無限に再生を繰り返す。<b] line 2 overflows by 3%: 'Against that bottomless supply, the two were forced onto the defensive.'
+-  [evs_10200030701:超激辛魔界ハバネロペーストの洗礼は、歌を武器にす] line 2 overflows by 13%: 'Super-Spicy Demon Realm Habanero Paste must be a terror it will never forget.'
+-  [evs_10200030701:ああ、えらいぞ。クルルの記憶力と五感の強さは役に] line 2 overflows by 5%: 'And we found this place because Himari never gave up sending her signal.'
+-  [evs_10200030701:ヒマリさんが射撃のコツを教えてくださったお陰です] line 2 overflows by 4%: 'shooting. I never imagined those lessons would bear fruit quite so soon...'
+-  [evs_10200080101:は、はい……探索者に冒険者、門を守る兵士、酒場の] line 2 overflows by 21%: "traveling merchants who supply our provisions...It's like a bargain sale of complaints."
+-  [evs_10200080101:フンッ。ただでさえ汚くて臭いというのに、おまけに] line 2 overflows by 10%: "that. I should've left the inspection of this forward base to my subordinates!"
+-  [evs_10200080201:えっとぉ……お客さんとのトーク終わったから……<] line 2 overflows by 4%: "music... Oh, but first, I need to adjust the lights... It's this button, right?"
+-  [evs_10200080201:あわわ！　だから止めようって言ったのにぃ～！　ご] line 2 overflows by 19%: "turn me into a test subject! There's nothing to learn from a lowly specimen like me!"
+-  [evs_10200080201:まあ、お説教はあとにしておきましょう。<br>そ] line 2 overflows by 3%: "base's Commander and Deputy Commander. Go on, introduce yourselves."
+-  [evs_10200080201:――題して、前線基地の魅力大アップ大作戦！！<b] line 2 overflows by 8%: "With your special live concert, we'll turn this base's bad reputation around!"
+-  [evs_10200080201:はい！　先程のライブの盛り上がりは司令官も見たじ] line 2 overflows by 20%: "Commander! If we make a bigger event, it'll definitely improve forward base's image!"
+-  [evs_10200080301:そういえば今日はアーデルハイトにカメラを借りてな] line 2 overflows by 9%: 'Adelheid to do something today. Maybe I should go see how things are going.'
+-  [evs_10200080301:２人のかけ声とともに、大量の魔石がドロドロの風呂] line 2 overflows by 15%: 'bath. The next moment, with a deafening roar, sticky slime erupted like a geyser.'
+-  [evs_10200080301:ちょちょっ！　２人とも勝手に盛り上がらないでって] line 2 overflows by 10%: "meeting people in person...! Can't we just do an online meeting or something?"
+-  [evs_10200080301:前にほしいと言ってた映像通信機のことですか？<b] line 2 overflows by 6%: "I'm working hard on a similar device, but unfortunately, it's not ready yet."
+-  [evs_10200080301:あははっ、おじさんマジ顔こわっ。それに超強そう♪] line 2 overflows by 20%: "strong!♪ Those muscles're so huge and cool! Can I feel them before we shake hand?"
+-  [evs_10200080301:ひぇぇぇ！　ごめんなさいぃぃぃ！　食べないで！！] line 2 overflows by 16%: "in my room and never even see sunlight! I'm less nutritious than a bean sprouuut!"
+-  [evs_10200080301:（ふおぉぉぉ……っ！　なにこれ……これが、噂のバ] line 2 overflows by 8%: 'about? She looks my age, maybe even younger, yet this warmth...! I love it!)'
+-  [evs_10200080301:……というか、あの子はこのままここで働いてほしい] line 2 overflows by 7%: "customers. We've been getting busier lately, and we're still short-staffed..."
+-  [evs_10200080301:（ふわぁ～、なにあの可愛い生き物……！　竜人族、] line 2 overflows by 4%: 'They look like a real mother and daughter...! Love knows no boundaries!)'
+-  [evs_10200080301:（アバババ……ヤバい……てぇてぇ……尊死する……] line 2 overflows by 25%: 'cuteness...! I need my favorite doujin circle back home to make three books about this!)'
+-  [evs_10200080301:突然の悲鳴に一同が驚いて振り向くと、<br>ナイ] line 2 overflows by 7%: 'fallen, knocking over a vase on the table and ending up completely soaked.'
+-  [evs_10200080301:こうして順調にアイドルの認知を広めていきながら、] line 2 overflows by 4%: 'Flare continued their journey throughout the region surrounding Treslia.'
+-  [evs_10200080401:そんなこと言われてもぉ……しし、司令官。いつまで] line 2 overflows by 10%: 'the entrance? C-Can we go somewhere quieter already? Let me leave, please!'
+-  [evs_10200080401:私はこの遊園地の偉大なる主パウリーナ！<br>遠] line 2 overflows by 9%: "loyal servants! You've come a long way! Allow me to give you a grand welco—"
+-  [evs_10200080401:いつも同じアトラクションじゃ客も飽きるし、新しい] line 2 overflows by 8%: 'what we needed. Besides, the hero show I held recently was a huge success.'
+-  [evs_10200080401:今チラッと客席見たけど、すごい人だったよぉ……<] line 2 overflows by 15%: 'people...! T-Talking in front of all those real people... N-No way, no way, no way!'
+-  [evs_10200080401:大丈夫だよ♪　動画企画の時は喋れてたじゃん。<b] line 2 overflows by 8%: 'challenge, remember? Once you flip that switch, I know you can do it, Aqua!'
+-  [evs_10200080401:が、画面越しだったらいくらでもファンと殴り合える] line 2 overflows by 6%: "can already picture myself causing a live broadcast disaster! I can't do it!"
+-  [evs_10200080401:アハッ♪　見たことある人も何人かいるね♪　嬉し♪] line 2 overflows by 8%: "bet there are still lots of people here who don't know what idols are, right?"
+-  [evs_10200080401:そういう時は当たって砕けろ！　気になった人にガン] line 2 overflows by 7%: "and you'll find your destined companions! Good luck! I'm rooting for you!♪"
+-  [evs_10200080401:さ・て・と――じゃあ最後だし、とびきりエモいお題] line 2 overflows by 9%: "that gets me super hyped: 'The World's Most Precious, Next-level Treasure'!"
+-  [evs_10200080401:こうして最後はフレアと冒険者たちの大撮影会となっ] line 2 overflows by 17%: 'photos together. Her first talk event was a huge success... except for one person.'
+-  [evs_10200080501:目的は前線基地がいいとこって知ってもらうことなん] line 2 overflows by 5%: 'So I thought we should all work together to make the concert a success!♪'
+-  [evs_10200080501:あっ、司令官さん。聞いてくださいよ～。 <br>] line 2 overflows by 8%: "'Twin Star Omelet Rice' that'll only be sold on the day of the concert, but..."
+-  [evs_10200080501:以前話した『フレアク特製アクリル魔石スタンド』の] line 2 overflows by 9%: 'before? I want to get your approval to sell them as exclusive concert merch.'
+-  [evs_10200080501:（オーレリナもサイン入りブロマイドを売るとか言っ] line 2 overflows by 6%: 'We should add more security to keep the merchandise area under control.)'
+-  [evs_10200080501:騎士様のエグい運動神経ならすぐ覚えられるって～～] line 2 overflows by 4%: "time!♪ Wouldn't it be cool if you mastered the dance from here on out?♪"
+-  [evs_10200080501:アーデルハイトがスタッフに合図を送り、演出装置が] line 2 overflows by 13%: 'operating. Images of the sky, sea, and holograms of monsters, filled the space. '
+-  [evs_10200080501:フレアが嬉しそうに笑ってアクアを後ろから抱き締め] line 2 overflows by 10%: "little overwhelmed by her enthusiasm, but she couldn't help smiling bashfully."
+-  [evs_10200080501:でもでも、もしぼくがみんなの前で失敗したらそれこ] line 2 overflows by 5%: "sure... I'll ruin the whole concert... I'm scared... I just want to disappear..."
+-  [evs_10200080601:ソフィアはホログラム相手に基礎から応用まで、様々] line 2 overflows by 13%: 'holograms, from basic to advanced. Her elegant moves left the audience in awe.'
+-  [evs_10200080701:でも大きくなる頃にはトレンドが変わってた。世間が] line 2 overflows by 9%: 'were down-to-earth idols who shared both the good and bad with their fans.'
+-  [evs_10400010101:……はい。先日、報告のあったアイドルオタク化した] line 2 overflows by 6%: '"idol otaku" have crawled out of the Abyss and wandered around the base.'
+-  [evs_10400010101:ちょっと、フレちゃん！　マイクテストで急に大声出] line 2 overflows by 13%: "test? I've got headphones on, you know! I thought my ears were going to burst!"
+-  [evs_10400010101:あ～～もぉ～～！！　だから急に大声出さないでって] line 2 overflows by 17%: "already  this hyped up during the mic check... Flare-chan, you're just too dazzling!"
+-  [evs_10400010101:はい！　半年間、司令官がわたしたちを導いてくれた] line 2 overflows by 11%: "have this anniversary. Let's make this concert the best day ever, Commander!"
+-  [evs_10400010201:夜空を埋め尽くす光の華と、会場を埋め尽くす観客た] line 2 overflows by 5%: 'audience from the venue, reach all the way to the backstage like thunder.'
+-  [evs_10400010201:そうなんですよぉ～。最前列を争って暴れる巨大モン] line 2 overflows by 13%: 'row, and goblins waving glowing magic stones around, demanding fan services...'
+-  [evs_10400010201:あはは！　最前キープにファンサ強要！？　熱狂的す] line 2 overflows by 13%: 'That’s  some intense enthusiasm—I love it! Looks like we’re super popular, huh!'
+-  [evs_10400010201:（どうしよう……厄介モンスターの対応に追われすぎ] line 2 overflows by 10%: 'troublesome monsters that I might have completely forgotten to mention it...!'
+-  [evs_10400010201:ふふふっ、なんだかすっかり緊張が解けちゃったかも] line 2 overflows by 10%: "later and get the crowd going, so Producer, we're counting on you until then!"
+-  [evs_10400010201:はい。このまま放置すれば地上へ這い出し、ライブ会] line 2 overflows by 18%: 'massive damage to the venue. Please assemble a team and intercept it immediately!'
+-  [evs_10400010201:う、うん！　プロデューサーたちが戦ってくれてる間] line 2 overflows by 3%: 'no matter what! So please... promise to come back to watch our concert!'
+-  [evs_10400010201:ああ、約束だ。ライブが終わる前に必ず戻ってくる。] line 2 overflows by 11%: "we're heading back to the HQ to prepare for the interception of the Calamity!"
+-  [evs_10400010202:最近この前線基地に来たばっかのヘアメイクさんがい] line 2 overflows by 6%: 'asked  for her help at the last minute. Best decision ever!♪ Right, Aqua?♪'
+-  [evs_10400010202:ふぇぇええええっ！？　び、びび、美少女からほっぺ] line 2 overflows by 4%: 'What did I do in my past life to deserve this!? Am I gonna die tomorrow!?'
+-  [hmn_10020100001:三大国からの重要書類でご飯あっためようとするの、] line 2 overflows by 59%: "Three Great Nations... Even in this whole wide world, you're the only one who'd think of that, Big Bro. Teehee!♪"
+-  [hmn_10020100002:わからせられてないしぃ〜っ！　ちょっとだけ火加減] line 2 overflows by 30%: 'control! If we fought for real, magic would be a hundred times stronger than some science!'
+-  [hmn_10020100003:何を言うかと思えば、またくだらない願いだな。<b] line 2 overflows by 4%: "suppose it's true you followed my orders and worked until you collapsed."
+-  [hmn_10030100002:大爆発を起こす危険な道具だぞ。<br>この基地で] line 2 overflows by 13%: "off at this base, that'd be a problem. I'd like to have the unit use it if possible."
+-  [hmn_10030100003:止まることなく魔法の武器や道具を投げ続けるマリナ] line 2 overflows by 15%: 'darkness, wind, fire, flash magic detonated, and the monster, agonized, stopped.'
+-  [hmn_10040100001:しかし暇そうだからって、司令官に毒キノコ集めやら] line 2 overflows by 7%: 'because I look free. I mean, more poison for monsters is always good, but...'
+-  [hmn_10040100001:うむ！　真の強さには、力と技――そして、知が必要] line 2 overflows by 2%: 'can only teach you power and technique! Honestly, I am not very bright.'
+-  [hmn_10040100001:そこで我が孫よ！　外の世界へ出て多くを学び、経験] line 2 overflows by 3%: 'become wise! Then you will grow stronger! Explanation over! Off you go!'
+-  [hmn_10040100002:仕方ないだろ？　あんな怪力につかまれたら逃げられ] line 2 overflows by 56%: "freakish strength, I couldn't get away. And besides, she's promising as a combat asset for the Frontline Base."
+-  [hmn_10050100002:その一方で、下腹部では男の指が的確に急所を弄んで] line 2 overflows by 4%: 'abdomen. With gentle touch unimaginable from those rough fingers, she—'
+-  [hmn_10050100003:薬を持ってきます。食事も解熱作用があるモノに<b] line 2 overflows by 4%: 'antipyretic effects as well. I will have it ready right away, so please rest.'
+-  [hmn_10050100003:……エレクトラが命令違反の罰を受けるかも、という] line 2 overflows by 16%: 'punished for insubordination, they submitted a petition asking me to forgive you.'
+-  [hmn_10050100003:ただし、命令違反を許していたら今後の指揮に影響が] line 2 overflows by 8%: "command. I couldn't do away with the punishment, so this is what happened."
+-  [hmn_10060100001:モンスターの圧力を受け止めきれず、１人また１人と] line 2 overflows by 32%: 'another fell severely wounded. The tragic sight spread fear among the surrounding soldiers.'
+-  [hmn_10060100001:詠唱を間違えたノエミが大慌てで治療を再開する。<] line 2 overflows by 11%: 'treatment. The soldiers who heard her were shaking with suppressed laughter.'
+-  [hmn_10060100002:もっと皆さんの、そして司令官さまのお役に立つため] line 2 overflows by 5%: 'Commander, I need to gain plenty of experience through daily treatments!'
+-  [hmn_10080100002:ヴィーラは初めての大穴だったな。<br>今回はあ] line 2 overflows by 4%: "this is an escort mission. Don't get worked up, stay calm and do your job."
+-  [hmn_10080100002:うん、大穴のモンスターは見た目が似ていても<br] line 2 overflows by 5%: "different attributes or special abilities, so you can't let your guard down."
+-  [hmn_10090100001:レヴィエーヌは額に汗を浮かべ、高難度のステップを] line 2 overflows by 9%: 'elegantly, her fluid motions hard to follow, her immense talent unmistakable.'
+-  [hmn_10090100001:（揺れる胸には期待できないが、あいつの魅力は体の] line 2 overflows by 8%: "what's really appealing. Especially her waist—it's slender yet nicely curved.)"
+-  [hmn_10100100001:また違う方向へ視線を向けると男女コンビのハンター] line 2 overflows by 8%: 'woman—carrying a Grass Deer, a deer with enormous, moss-covered antlers.'
+-  [hmn_10100100002:ウシトリブタは大穴の瘴気で突然変異した動物って言] line 2 overflows by 7%: "miasma, with a cow's body, pig's legs and snout, and bird's wings and beak."
+-  [hmn_10100100002:再び放たれた矢は、やはり妙な動きで避けられてしま] line 2 overflows by 18%: 'movement. Leading the hunters in pursuit, the Cowbirdpig vanished into the forest.'
+-  [hmn_10100100002:森の奥から飛び出してきた<user>は<br>胸] line 2 overflows by 3%: 'pile of mushrooms against his chest, leading the Cowbirdpig behind him—'
+-  [hmn_10100100003:狩猟コンテスト、狩りの部が終了。<br>ハンター] line 2 overflows by 4%: 'returned to the Frontline Base one after another, carrying their catches.'
+-  [hmn_10110100003:危険と隣り合わせの環境だからこそ儲け話に事欠かな] line 2 overflows by 14%: 'shortage of lucrative opportunities, so I decided to come to this Frontline Base.'
+-  [hmn_10110100003:（ホウライの剣士か。おもしろいやつが仲間になった] line 2 overflows by 8%: 'a comrade. ...Though I never expected someone would pledge loyalty to me.)'
+-  [hmn_10120100001:おう。平時は猟師、有事は傭兵の腕きき連中だ。<b] line 2 overflows by 12%: "emergencies. They're great at butchering too, the freshness is perfect, right?"
+-  [hmn_10120100001:食料調達と安全確保を同時におこなっているわけか。] line 2 overflows by 7%: "they're both hunters and mercenaries, they could also do reconnaissance..."
+-  [hmn_10120100002:エティア、狩猟隊はただの猟師が集まってるだけじゃ] line 2 overflows by 5%: "comes to shove, they can fight—they're a skilled mercenary group. Right?"
+-  [hmn_10120100003:その調子だ！　距離をとって半包囲を維持しろ！<b] line 2 overflows by 49%: "semi-encirclement! When you fall back, coordinate and pull back together—don't let anyone get isolated!"
+-  [hmn_10120100003:（みんなの命を背負う覚悟と自信が伝わってくる。<] line 2 overflows by 37%: "burden of everyone's lives. If I fight alongside the Commander, I feel like we can definitely win!)"
+-  [hmn_10120100003:（銃弾にすら耐える装甲、急所のわからない敵に、勇] line 2 overflows by 38%: 'point, and an oppressive pressure that crushes courage—monsters are already tough opponents.)'
+-  [hmn_10130100002:一定距離ごとに特定の薬品を地面に垂らし、認識阻害] line 2 overflows by 71%: 'to temporarily disable the perception-blocking barrier before the place even shows up... huh. Really is a secret hideout.'
+-  [hmn_10140100001:おーけーおーけー！　ゲーム実況あらため異世界バト] line 2 overflows by 9%: "Commander, hold my smartphone. Capture Pico-nyan's glorious performance!"
+-  [hmn_10140100001:『異世界実況動画』は初回にして、初探索、初バトル] line 2 overflows by 6%: "exploration, first battle—it's packed with highlights! I can't wait to edit it!"
+-  [hmn_10160100001:微かな呼気とともに莫大な力の籠もった矢が放たれる] line 2 overflows by 44%: 'released. The moment the soaring arrow vanished into the sky, a rain of blazing arrows poured down.'
+-  [hmn_10160100003:わざわざここまで来たのは半分意地だな。<br>部] line 2 overflows by 11%: "can't even find one of his own subordinates would look pretty pathetic, right?"
+-  [hmn_10190100003:そういう環境だと、頑丈なものとか単純なもののほう] line 2 overflows by 5%: 'thought mass-produced goods would be better for the Frontline Base too.'
+-  [hmn_10200100003:ああ、かわいかったぞ。<br>大好きなものに目を] line 2 overflows by 5%: 'the things you love, and the way you got flustered after talking too much.'
+-  [hmn_10210100001:この水槽って見た目は小さいけど、実は中はとっても] line 2 overflows by 9%: "spacious inside—Oh, no, no, that's not it! I've got to introduce Upachan now!"
+-  [hmn_10210100002:実は、それを聞いたみんなが水の精霊――<br>ウ] line 2 overflows by 4%: 'they could become strong with the blessing of the water spirit, Upachan!'
+-  [hmn_10210100002:水槽にはウパちゃん以外も住んでるからね。<br>] line 2 overflows by 2%: "the church's secret arts, this aquarium is actually a very spacious area."
+-  [hmn_10210100003:相手はあの瓦１００枚割り、水の精霊の加護があるヒ] line 2 overflows by 31%: "water spirit's blessing, right? No offense to the Commander, but there's no way he can win."
+-  [hmn_10210100003:……しかしここまで災厄とやりあってきた、あの司令] line 2 overflows by 29%: "before. Even against the water spirit's power, I don't think he'd get beaten without a plan."
+-  [hmn_10210100003:……ウパちゃんに力がないって分かってから、<br] line 2 overflows by 15%: "been looking at her like she's something to eat. That's a bit of a problem. Ahaha."
+-  [hmn_10220100002:はい。下着も全部です。すぐに乾いている予備と着替] line 2 overflows by 10%: 'away. In the mountains, wet clothing is the greatest danger, it can be deadly.'
+-  [hmn_10220100002:（雪と寒さでみんな気持ちがすり減っていたが、だい] line 2 overflows by 14%: "well. Yuuri's calm, gentle voice seems to soothe and ease their troubled hearts.)"
+-  [hmn_10220100003:テントから出ると、昨夜の吹雪が嘘のように止み、雲] line 2 overflows by 5%: 'trace. Sunlight through the clouds bathed the endless fresh snow in gold.'
+-  [hmn_10220100003:<ruby=せっぴ>雪庇</>と言って、崖の上に] line 2 overflows by 11%: "edge. If you break through it, there's nothing below. You'd fall straight down."
+-  [hmn_10220100003:凄まじい風切り音と共に、女兵士の体が雪の中から強] line 2 overflows by 9%: 'snow. It was truly "one-man fishing", courtesy of Yuuri\'s incredible strength.'
+-  [hmn_10240100001:何度も何度も言葉を交わしながら、共に笑い、共に泣] line 2 overflows by 4%: "our worries... and eventually, me and Magnolia's old man became buddies."
+-  [hmn_10250100003:ウェンディは大剣を振るい、工房の壁を破壊した。<] line 2 overflows by 8%: 'massive hole burst open, and the flames surged outward, carried by the air.'
+-  [hmn_10260100001:気を遣ってほしかったら、まずは迷惑行為を止めろ。] line 2 overflows by 9%: 'The dormitory has become freezing, and everyone is suffering because of it.'
+-  [hmn_10260100001:寒さの原因はそれか……創作活動をするなとは言わな] line 2 overflows by 33%: "creating, but can't you at least use a different material? At this rate, we'll freeze to death..."
+-  [hmn_10260100001:美しいでしょう？　芸術に乏しい世界に生まれ、審美] line 2 overflows by 18%: 'that you never cultivated an eye for beauty—you can appreciate this, can you not?'
+-  [hmn_10260100002:わたくしの場合、大半が氷像ですわね。氷魔法が得意] line 2 overflows by 8%: "sculptures are deep and enjoyable... but I suppose you wouldn't understand."
+-  [hmn_10260100002:当たり前の日常が突然消え去って、ある日突然誰も知] line 2 overflows by 17%: 'suddenly vanish, and to be thrown all alone into a world where no one knows you?!'
+-  [hmn_10280100001:暇でいいじゃないか、大人になったら腐るほど仕事す] line 2 overflows by 9%: 'more work than you know what to do with, so enjoy being free while you can.'
+-  [hmn_10280100002:店長が財宝を求めて大穴に行ったきり閉店状態になっ] line 2 overflows by 8%: 'has been closed since the manager went to the Abyss in search of treasure.'
+-  [hmn_10280100002:マーケットは大きく店舗を構えた店から、商品を地面] line 2 overflows by 14%: "stalls with goods just laid out on the ground, so it's quite a challenge to search."
+-  [hmn_10280100003:モンスターを倒す力なんて無いから、せめて大穴の浅] line 2 overflows by 46%: 'go for the treasure in the shallows of the Abyss... but there were plenty of others with the same idea.'
+-  [hmn_10280100003:目当ての財宝はすでに荒らされていて、なーんにもで] line 2 overflows by 33%: 'with nothing... Now I just scavenge junk around the Abyss, barely scraping by, as you can see.'
+-  [hmn_10280100003:……財宝に目がくらんで、いきなり店を閉めて大穴に] line 2 overflows by 15%: "head to the Abyss. I thought I couldn't return to Eldorana until I made a fortune."
+-  [hmn_10280100003:エルドラーナでは海鮮の一本勝負だったけど……この] line 2 overflows by 4%: "ingredients and spices. I'm tasting depths I've never experienced before."
+-  [hmn_10280100003:妙な意地で人生を台無しにするくらいなら、恥を晒し] line 2 overflows by 3%: 'right by her even if you bear shame. Never make Emily sad again. Got it?'
+-  [hmn_10310100001:突然の強襲に、部隊は混乱に陥って散り散りに……。] line 2 overflows by 5%: 'confirmed the number of those who made it back to the base safely, but...'
+-  [hmn_10310100001:数か月前、若殿は武者修行だと言って、<br>領主] line 2 overflows by 2%: "journey despite the Lord's objections and headed to the Frontline Base."
+-  [hmn_10330100001:『権力を利用した卑劣な暴挙は断じて許されない。<] line 2 overflows by 19%: "reporter will continue investigating this trash Commander. Wait for the next issue!'"
+-  [hmn_10330100001:ただのゴシップではないんです！　あたしの記事は情] line 2 overflows by 7%: "information! Exquisite cuisine! In other words, they're pure entertainment!"
+-  [hmn_10330100001:オシャレなカフェでラテをテイクアウトして、ブラン] line 2 overflows by 33%: 'doing a dessert crawl with a smoothie in hand, and refreshing with yoga and spa treatments...'
+-  [hmn_10330100002:――弓を取り出したエメルダは慣れた手つきで矢をつ] line 2 overflows by 36%: "and drew it back. The released arrow flew with force and accurately pierced the monster's eye."
+-  [hmn_10330100002:そうだな。……総員！　エメルダの攻撃で片眼が塞が] line 2 overflows by 16%: "around to its blind spot and wear it down without rushing! Don't push yourselves!"
+-  [hmn_10330100002:――それから数日間、エメルダは前線基地の皆と行動] line 2 overflows by 18%: 'Frontline Base. They hunted monsters in the Abyss, shared meals, and chatted idly.'
+-  [hmn_10340100003:大穴に隣接された前線基地も、常に死と隣り合わせだ] line 2 overflows by 7%: "Maybe it's survival instinct, but some guys can't control their sexual urges."
+-  [hmn_10360100002:困難な任務であればこそ、我々の真価が見せられると] line 2 overflows by 11%: "true worth. You'd do well to witness the strength of the knights you selected."
+-  [hmn_10360100002:――そして予測通りに現れた大型モンスターは、<b] line 2 overflows by 10%: 'defeated by the Milesgard Knights, who were fully prepared and lying in wait.'
+-  [hmn_10360100003:上官が相手でも言うべきことは言う胆力も、<br>] line 2 overflows by 4%: "ability to take command as a deputy when needed—that's all outstanding."
+-  [hmn_10390100001:司令官様。お仕事柄、正道ではない考えも必要な立場] line 2 overflows by 13%: 'unorthodox ideas. But that alone can lead to times of stress, as it did just now.'
+-  [hmn_10390100002:変化の有無は重要ではなく、大事なのは、自分の在り] line 2 overflows by 2%: "one's own being and striving—that is the nobility God seeks in a person."
+-  [hmn_10390100002:罪を悔いて、これから善行を重ねる――それさえでき] line 2 overflows by 3%: 'even your past misdeeds become part of the path that led you to virtue.'
+-  [hmn_10400100002:ふふん、あたしは自分の夢に嘘はつかないもん！<b] line 2 overflows by 12%: 'become the strongest at the Frontline Base, and then number one in the world!'
+-  [hmn_10400100002:落とし穴は無理やり出られないようにピッタリはまる] line 2 overflows by 3%: "can't catch someone midair, he grabbed me after I broke the scarecrow."
+-  [hmn_10410100002:他にも司令官様の挨拶を無視した兵士さん、<br>] line 2 overflows by 4%: 'the nearby town who clicked his tongue when his shoulder bumped yours.'
+-  [hmn_10420100001:周囲に敬遠されつつも、再び娘がモンスターの頭上へ] line 2 overflows by 16%: 'monster again. The battle turned in their favor, and the Commander felt relieved.'
+-  [hmn_10420100001:フフッ、承知した。我がマスター。いや、其方たちの] line 2 overflows by 3%: 'Commander now. Tonight, I will become your sword...until we meet again.'
+-  [hmn_10420100002:そうか――どうしてそんなことになった？　みんなも] line 2 overflows by 2%: 'probably finding it hard yourself. Why did you change the way you talk?'
+-  [hmn_10420100002:正反対の属性が同居しているという、狂ったバランス] line 2 overflows by 7%: "balance... You can't help but admire it, not logically, but with pure longing!"
+-  [hmn_10420100002:だとしたら、なおさら解せないぞ。<br>どうして] line 2 overflows by 5%: 'speaking normally? What did your former attendant say to you yesterday?'
+-  [hmn_10420100003:前列の部隊が壁を作って不意打ちを防ぎました！　で] line 2 overflows by 8%: 'overwhelmed by numbers! We need to regroup and support the front soon...'
+-  [hmn_10420100003:暗黒の力を持ちながら、光の心を持った英雄。小説や] line 2 overflows by 8%: 'embodying that ideal figure from novels and heroic tales, you gained power!'
+-  [hmn_10420100003:……さすがは我が司令官。翻訳魔法は万能過ぎて、<] line 2 overflows by 4%: "omnipotent it works despite Fixer's future-tech freeze—guidance indeed."
+-  [hmn_10430100002:野心があるだけで実力不足の商人か。<br>他の街] line 2 overflows by 6%: "smooth-talking swindlers who've washed up from other towns mixed in too."
+-  [hmn_10430100003:静かな夜の街を、ジェンマを背負って歩く。<br>] line 2 overflows by 5%: 'Distant cheers from the entertainment district drowned out my footsteps.'
+-  [hmn_10440100001:龍神さまはドラゴンとは全然違います！　身体はすら] line 2 overflows by 8%: 'slender and long, and he looks cool! His beard flows in the wind, so elegant!'
+-  [hmn_10440100001:小さい頃からつらいときも楽しいときも、<br>心] line 2 overflows by 6%: 'always been together in my heart, and I have been on good terms with him.'
+-  [hmn_10440100001:精度の高い天気予報が農業、災害防止、戦いの助けに] line 2 overflows by 3%: "warfare. Yachiyo's power is invaluable and beyond human understanding."
+-  [hmn_10440100002:山中を進めば早く用事が済むけど、悪天候は避けたい] line 2 overflows by 11%: "avoid bad weather... If it rains, we'll take a detour. Will it be sunny tomorrow?"
+-  [hmn_10440100003:（私、天気予報が外れるのは龍神さまが気まぐれなの] line 2 overflows by 4%: 'whimsical or angry at my lack of training and had given up on me... but—)'
+-  [hmn_10440100003:――瞬間、ヤチヨは体内に宿している龍神が、気まず] line 2 overflows by 2%: 'eyes, looking uncomfortable, and past scenes flashed through her mind.'
+-  [hmn_10440100003:（良かった――勇気を出して、戻ってきて。天気予報] line 2 overflows by 5%: 'accurate now, and the people who were kind to me are all welcoming me—)'
+-  [hmn_10450100001:おかげでプロの格闘家も認めるパンチを打てるように] line 2 overflows by 6%: "acknowledge! They say it's on par with a champion! Pretty amazing, right?"
+-  [hmn_10450100002:魔法使いなんだから魔法で、なんてこだわるな。<b] line 2 overflows by 8%: "your martial arts or whatever you've got and make sure you survive. Got it?"
+-  [hmn_10450100003:前線での実践経験はないイオラだが、格闘家である父] line 2 overflows by 3%: 'her martial artist father—who went all-out—sharpened her danger sense.'
+-  [hmn_10450100003:飛び掛かってきたモンスターの攻撃を格闘術の動きで] line 2 overflows by 4%: 'monster attacked again and again, but she somehow managed to hold out.'
+-  [hmn_10460100001:エルミアが働いていた倉庫は平和だったんだろ？<b] line 2 overflows by 5%: 'guarding the excavated goods at the Frontline Base is a constant danger.'
+-  [hmn_10460100003:『星々の輝きを模した、まるで宇宙を切り裂くかのよ] line 2 overflows by 7%: "blade mirroring starlight and tearing through space with galaxy's radiance!"
+-  [hmn_10460100003:冒険に憧れて用心棒になったはいいが、毎日毎日護衛] line 2 overflows by 2%: "it's just guard duty and appraisals. Same as being a warehouse keeper..."
+-  [hmn_10470100002:運命の中心になりそうな司令官を見つけたのに、<b] line 2 overflows by 2%: 'of fate, when I came with you, all my divination tools became unusable...'
+-  [hmn_10470100003:初対面なのにアリシアとの関係を見破ってみせただろ] line 2 overflows by 4%: 'right? I thought you were trying to show off that you knew the situation.'
+-  [hmn_10470100003:短期間で変わるもんじゃないだろうが、不変ってこと] line 2 overflows by 6%: "either. You can read my immediate future from my palm, can't you, Merem?"
+-  [hmn_10480100001:あーはいはい分かった分かった。昼間っから強盗する] line 2 overflows by 8%: 'daylight? Save your excuses and sob story for the station and come quietly.'
+-  [hmn_10490100001:女性騎士の皆さんが不安がっているのは改善しなけれ] line 2 overflows by 6%: "hearing the Commander's orders in the last battle is also a major problem!"
+-  [hmn_10490100002:好みの騎士を愛でて応援するファン活動って感じでぇ] line 2 overflows by 7%: 'knights—from shadow to open, careful not to intrude but cheering them on.'
+-  [hmn_10490100002:推し箱があるからといって他箱を悪く言うのは反対派] line 2 overflows by 4%: "groups—I'm opposed to that. I understand each group has its own merits."
+-  [hmn_10510100001:油断させて、わたしたちを食べる気か！？<br>く] line 2 overflows by 13%: "*Tch*, if it's come to this, we have no choice but to strike before being struck!"
+-  [hmn_10520100003:参考までに、どうしてバレていたか教えてもらえます] line 2 overflows by 7%: 'because I helped you get away from the Commander? Did that give it away?'
+-  [hmn_10520100003:無造作に連射したかに思われた銃弾は、しかし正確な] line 2 overflows by 5%: 'precision. One shot per man—magic bullets sent them flying spectacularly.'
+-  [hmn_10530100003:そうそう。大穴探索がうまく進み始めたのは今の司令] line 2 overflows by 7%: 'Commander arrived, and he gives bonuses to the soldiers when it goes well.'
+-  [hmn_10530100003:罪滅ぼしのためにな。私のせいであんたが司令官を降] line 2 overflows by 5%: 'because of me, you could have handled this sooner. I owe them that much.'
+-  [hmn_10530100003:（商人はエルドラーナに働きかけて逮捕してもらった] line 2 overflows by 3%: 'Commander lied to hire Shannon. It makes me a little jealous, you know?)'
+-  [hmn_10540100001:――前線基地近くの森の中を、数台の馬車が歩いてい] line 2 overflows by 3%: 'Frontline Base. Inside one carriage, a female knight was writing a letter.'
+-  [hmn_10550100001:戦場にはまだモンスターと戦い、苦戦している兵士た] line 2 overflows by 15%: "struggling badly. Among them was a female soldier who adored the Commander...'"
+-  [hmn_10550100002:前線基地へ来ることを反対したリタの父は言っていた] line 2 overflows by 4%: "said, 'The Frontline Base attracts interests and various people target it.'"
+-  [hmn_10550100003:お前の実力は今回の件で十分わかった。花の深い知識] line 2 overflows by 8%: 'knowledge and magic swordsmanship—both are assets to the Frontline Base.'
+-  [hmn_10560100002:お前たちと一緒に遊んでいた子どもたちは瘴気の影響] line 2 overflows by 7%: "miasma. And we all felt better after coming into contact with Popa's water."
+-  [hmn_10560100002:それもなんですけど、精霊は、環境の変化にとても弱] line 2 overflows by 6%: "changes. Popapapopa doesn't usually stay where miasma's this strong so..."
+-  [hmn_10560100003:長い間、この土地を守り続けていたけれど、厄災が出] line 2 overflows by 6%: 'appeared, the environment was thrown into disarray, and I lost my power...'
+-  [hmn_10560100003:心優しき少女を支える勇士よ。承知いたしました。人] line 2 overflows by 3%: 'Humans harm nature—but I will not forget that there are people like you.'
+-  [hmn_10580100003:剣術を学び、力の使いかたに慣れ、この体を使いこな] line 2 overflows by 8%: "body. I believe I've become a swordsman worthy of being your wife, Darling."
+-  [hmn_10590100001:失礼シマシタ。司令官様ニツイテ語ッテル、スティー] line 2 overflows by 2%: 'COMMANDER, YOUR VOICE SOUNDED SO HAPPY, I COULD NOT HELP IT...'
+-  [hmn_10600100001:目の前で倒れるテルーを助けようと飛び込んだ<us] line 2 overflows by 4%: "couldn't support her, and both of them ended up tumbling to the ground."
+-  [hmn_10600100003:明日は遠征に出てた兵士さんが帰ってくるでしょ？<] line 2 overflows by 4%: 'right? They said they were looking forward to my street show, you know.'
+-  [hmn_10610100002:ニナの言葉通り、ゴブリンが隊列の隙間を走り抜けて] line 2 overflows by 11%: 'formation. But Nina intercepted every one of them, allowing no breakthrough.'
+-  [hmn_10620100003:しかし、期待していたことは何も起こらず、この日は] line 2 overflows by 8%: 'wholesomely, and she collapsed in her room, sleeping soundly until morning.'
+-  [hmn_10640100001:音の出所を探して周囲を見渡す……と、足元に小さな] line 2 overflows by 5%: 'feet—a small snake, hidden under a rock, stuck out its tongue and hissed.'
+-  [hmn_10640100001:はぁぁぁ……こんなことで怯えて腰を抜かしてしまう] line 2 overflows by 20%: "out... it's pathetic... I'm nowhere near ready for the Abyss exploration at this rate..."
+-  [hmn_10640100002:それに、お前は自分の弱さに向き合える人間だ。<b] line 2 overflows by 6%: "who can admit their weaknesses can also be there for others' weaknesses."
+-  [hmn_10650100001:騎士養成学校で首席かつ生徒会長を務めるその非凡さ] line 2 overflows by 7%: 'president at the Knight Training Academy—is evident at the Frontline Base.'
+-  [hmn_10660100002:さて、わざわざ来てもらったことだし、本題に入ろう] line 2 overflows by 22%: "found in the Abyss... it seems to be the same as the ones from your world, doesn't it?"
+-  [hmn_10660100003:それは自室のモニターの前で、コントローラーを握り] line 2 overflows by 17%: 'controller in hand, she had aimed at the Final Boss and landed a perfect headshot.'
+-  [hmn_10670100003:司令官。前線基地の壁の復旧は進んではいるのですが] line 2 overflows by 6%: "progressing, but since it was a rush job, I'm worried about the durability..."
+-  [hmn_10670100003:ハチミツが岩陰に飛び出していく。 <br>それに] line 2 overflows by 4%: 'responding, a large dog that looked very similar to Hachimitsu appeared.'
+-  [hmn_10680100001:シラエスは穏やかなエルフの瞳で、ゆるりと周囲を見] line 2 overflows by 12%: 'forward, observing the damp soil under the big tree and gaps between bushes.'
+-  [hmn_10680100001:（見た目は小さいけど、すごい余裕と安心感だ。<b] line 2 overflows by 13%: "incredible. She treats me like a child, but I can't get mad... it's embarrassing...)"
+-  [hmn_10680100002:シラエスは本当に何も苦情を聞かないんだよな。<b] line 2 overflows by 18%: "she's at the tavern socializing and giving advice—she's building a great reputation."
+-  [hmn_10680100002:宿舎の一角で、シラエスが分厚い本を読みふけってい] line 2 overflows by 12%: 'Her figure was so majestic that everyone felt they could only watch from afar.'
+-  [hmn_10680100003:曖昧な作業だから体感時間に頼ってしまうんだ。<b] line 2 overflows by 22%: "of time. Let's do a task with clear time specifications down to the minute and second!"
+-  [hmn_10680100003:当時の私はずっと読書をして過ごしていた。エルフの] line 2 overflows by 14%: 'and ask merchants, who came and went over the generations, to bring me books.'
+-  [hmn_10680100003:手強いモンスターに囲まれたが、仲間と共に切り抜け] line 2 overflows by 19%: 'with her comrades. About a feast so joyful she could recall it perfectly at any time.'
+-  [hmn_10680100003:短い生だからこそ、一瞬一瞬を無駄にせず、必死に生] line 2 overflows by 12%: 'might, never wasting a single instant. I was captivated by that radiant sparkle.'
+-  [hmn_10690100002:訓練所の備品補充に、工房の設備増強、街道の見回り] line 2 overflows by 26%: "equipment, people for patrol on the main road... Ahh, damn. Money's needed everywhere."
+-  [hmn_10690100002:マジメなだけじゃダメダメ。いくら、しごできなしー] line 2 overflows by 4%: "Commie, in that 'beyond crying, devastated' state, things won't work out."
+-  [hmn_10690100002:んー。ちょーっと、しーちゃん、アーちゃんのテンシ] line 2 overflows by 10%: "speed yet. But I think you've got good instincts! Don't give up, you can do it!"
+-  [hmn_10690100002:ギャル男ファッションに、ギャル男メイク。ギャルピ] line 2 overflows by 23%: "With the lipstick, your lips are nice and plump. You're a proper gal boy now, Commie!☆"
+-  [hmn_10690100003:――よし、マーケットからの要望はさばき終えたな。] line 2 overflows by 17%: "The budget's secured, and the materials I ordered should arrive next week... yeah."
+-  [hmn_10690100003:そうではないのですが……いつまで、その服装とメイ] line 2 overflows by 8%: 'and makeup? Are you really that into that gyaru-o style Liera taught you...?'
+-  [hmn_10690100003:謙遜するな。これはリエラの得難い才能だ。<br>] line 2 overflows by 4%: 'stay at the Frontline Base permanently, not just during your sightseeing.'
+-  [hmn_10700100001:もちろん新たな投資先を探すための視察よ。 <br] line 2 overflows by 4%: "plenty of new technologies and goods from the Great Hole, aren't there?"
+-  [hmn_10700100001:べ、別に普通よ。これもすごく味が濃いし……。 <] line 2 overflows by 10%: "strong,  too... Don't they want you to enjoy the natural taste of the chicken?"
+-  [hmn_10700100001:まあ、お嬢さんの口に合わないのは仕方ない。<br] line 2 overflows by 15%: 'willing  to pay, there are places where you can get a more fancier meal, though...'
+-  [hmn_10700100001:……工房で魔導機関を見た時もここまで前のめりじゃ] line 2 overflows by 9%: 'the  workshop. Do you really like the local B-grade gourmet food that much?'
+-  [hmn_10700100002:お前たち、よく来てくれたな。 <br>ここに集っ] line 2 overflows by 5%: 'defeated— men who harbor ambition but lack the right to challenge for it.'
+-  [hmn_10700100002:ただのお遊びではないのよ？ <br>私が投資する] line 2 overflows by 12%: 'see  the kind of spirit that allows someone to boldly state their case in public.'
+-  [hmn_10700100002:――オレは本国の闘技場で無敗を誇ったチャンピオン] line 2 overflows by 14%: 'the  funds to procure my gear, I guarantee I’ll deliver results on the battlefield!'
+-  [hmn_10700100002:どこまでの条件なら許容するの？　そのための経費は] line 2 overflows by 11%: 'keep  going? Did you estimate how much an extermination would cost instead?'
+-  [hmn_10700100002:ぼ、ぼくの開発した魔導石を量産したいんです！<b] line 2 overflows by 7%: "feature  where a cute girl's voice cheers you on, making every day happy..."
+-  [hmn_10700100002:ふう……面白い応募がたくさんあったわね。 <br] line 2 overflows by 19%: "one's own  pre-need grave, or selling pillows printed with photos of female knights."
+-  [hmn_10700100002:謙遜ね。最前線で司令官をしているだけのことはある] line 2 overflows by 2%: 'frontline commander. You might actually be worth investing in, though...'
+-  [hmn_10700100002:なら、性能も開発状況も、本当だと信じましょう。 ] line 2 overflows by 6%: 'status  are genuine. So... why are you conducting operations at this base?'
+-  [hmn_10700100002:この基地で負傷兵を見て人助けがしたくなったのね。] line 2 overflows by 16%: "people,  didn't it? It’s a noble sentiment, but as a business venture, it’s a failure."
+-  [hmn_10700100002:……私が却下したプランに、あなたを信じて金貨を出] line 2 overflows by 12%: 'because  I should trust you? You are being incredibly rude to Aurelina Morant.'
+-  [hmn_10700100002:（やっぱり高性能魔導義肢には収益性を感じないわ。] line 2 overflows by 22%: 'prosthetics.  It is an interesting technology, but as a business venture, it’s a failure.)'
+-  [hmn_10700100003:それが……新しい商売を見つければ金貨がもらえると] line 2 overflows by 20%: 'that led  many to venture out in search of ideas, but the base became understaffed.'
+-  [hmn_10700100003:オーレリナが疑問を口にした、その瞬間。<br>猛] line 2 overflows by 11%: 'soldiers  surged forward with ferocious intensity and charged at the monster.'
+-  [hmn_10700100003:温存していたわけじゃない。こいつらはいないはずの] line 2 overflows by 7%: 'here.  ...They’re wounded veterans who lost their limbs in previous battles.'
+-  [hmn_10700100003:負傷してもなお基地に残ろうっていう戦意の塊みたい] line 2 overflows by 6%: 'even  after being wounded. Give them prostethic limbs, and they will fight.'
+-  [hmn_10700100003:……高性能な魔導義肢を必要とするような精鋭は、 ] line 2 overflows by 14%: 'prosthetics  that doesnt want to live safe in their country, but in the frontlines.'
+-  [hmn_10700100003:屋外でも食べやすく、兵士がすぐに栄養補給できるこ] line 2 overflows by 7%: 'can  quickly replenish energy. That’s how I came up with the \u200b\u200bbread rolls.'
+-  [hmn_10710100001:ははは。だが、アイシャ。俺や前線基地の兵士たちを] line 2 overflows by 5%: 'your homeland instead of making me and the base soldiers your subjects?'
+-  [hmn_10710100001:鞭で叩きながら、朝から晩まで臣下に大石を運ばせて] line 2 overflows by 11%: 'while the king sits on his throne up high, laughing his head off as he watches!'
+-  [hmn_10710100001:そうなると王墓の建設も進まない。いちいち鎮圧する] line 2 overflows by 3%: 'rebellions is a hassle. But if you beat me, everyone should be convinced.'
+-  [hmn_10710100002:宝石細工師のジェンマ、魔法石細工師のスティーラ、] line 2 overflows by 11%: "Honoka the blacksmith. They're all top-notch. They had it finished by morning."
+-  [hmn_10720100001:これは占星術には避けられないことなのですが、 <] line 2 overflows by 27%: "such great power, it's difficult to divine small personal matters like an individual's fate..."
+-  [hmn_10720100003:突如、草原一帯を覆うように、強烈な瘴気が発生した] line 2 overflows by 17%: 'corroding them both and dropping them to their knees from the intense headache.'
+-  [hmn_10760100001:リコリットが魔導書に魔力を込めると、クーの力が強] line 2 overflows by 13%: 'strongly. Healing phoenix flames wrap around the wounded, closing the injuries.'
+-  [hmn_10770100001:そりゃ楽しいよ～。冒険はロマン！　宝探しもロマン] line 2 overflows by 2%: 'romance! And if we sell it for a good price, that makes me super happy!'
+-  [hmn_10920100003:ベリサ。以前ヴィーラを助けたいと思った時の気持ち] line 2 overflows by 3%: 'Channel that heartfelt wish to protect someone precious into the magic.'
+-  [hmn_10920100003:ベリサが両手で杖を構え、大岩を睨み据える。<br] line 2 overflows by 5%: 'Explosive mana rises into pure white flame, warping the air like heat haze.'
+-  [hmn_11080100001:数日後、調査によって噂の回復薬の製作者は判明した] line 2 overflows by 9%: 'The person answered the summons and soon appeared in the command room.'
+-  [hmn_11080100002:まぁ、俺としてはステミアにはまだ前線基地にいてほ] line 2 overflows by 9%: 'longer. The recovery potions from that sapling are too valuable to let go of.'
+-  [hmn_11080100002:ここまで、かぁ……はぁ……せっかく研究者になった] line 2 overflows by 3%: 'at the Academy it was just endless chores under the name of assistant...'
+-  [hmn_11080100002:まぁ、あのモンスターの群れは最初から俺たちを襲お] line 2 overflows by 10%: "start. And we could defeat that big one thanks to Stemia's recovery potion..."
+-  [hmn_11080100003:ええと、『大穴で発見した未知の植物についての経過] line 2 overflows by 8%: 'Hole"... Newly confirmed points since the last report are the following two...'
+-  [hmn_11080100003:そうだな。だから論文の発見者の欄には君の名を記載] line 2 overflows by 9%: 'paper. That should be enough, right? Good experience for someone like you.'
+-  [hmn_11080100003:俺が思うに、『神樹』の管理にステミア以上の適任は] line 2 overflows by 11%: "Stemia. She's without doubt the one who knows it best in this world right now."
+-  [hmn_11090100003:突然のナマコ爆撃から彼氏が彼女を庇う！<br>と] line 2 overflows by 10%: "girlfriend from the barrage! Anyway, Organizer, isn't that against the rules?!"
+-  [hmn_111700100001:ファリスから何度、家族や仲間、故郷を奪えば気が済] line 2 overflows by 5%: "you're satisfied?! Why always get in my way when I try, is what I'm saying!"
+-  [hmn_111700100002:なんかそこまで言われると、からかわれてる気がする] line 2 overflows by 2%: "don't mind, but we're outside and there are people watching, you know?"
+-  [hmn_111700100003:他にも家の庭で燻製を作っていたら、煙の匂いを嗅い] line 2 overflows by 19%: 'the smoke and came right away! She soaked all the snacks I was looking forward to!'
+-  [hmn_111700100003:（これは相当まずいな。炎の威力がどんどん増してい] line 2 overflows by 3%: 'only a matter of time before the training grounds are reduced to ashes.)'
+-  [hmn_11200100003:（確かに思い返せば、敵意があるなら別のやり方があ] line 2 overflows by 9%: "could've attacked. ...Kururu caught on to that... Just like a wild child, huh...)"
+-  [hmn_11360100001:（新たに発見された"水の階層"のモンスターの駆逐] line 2 overflows by 5%: 'Safety is secured, but few people are volunteering for the mining team...)'
+-  [hmn_11360100002:大穴の階層を降りた先に広がっていたのは、見渡す限] line 2 overflows by 17%: 'blue. The sound of waves, the scent of the tide, and soft light through the rocks—'
+-  [hmn_11360100002:ヘイリーの漆黒のピッケルの先端は激しく明滅してお] line 2 overflows by 9%: 'light shoots from it, piercing the waves and stretching straight into the sea.'
+-  [hmn_11360100002:（消えた<ruby=にえ>贄</>……代金か。こ] line 2 overflows by 4%: 'decorations plus these optional features, it must have been expensive...)'
+-  [hmn_11360100003:……これを指輪に加工し、互いに薬指に嵌めることで] line 2 overflows by 14%: 'fingers, it forever binds the bodies of the giver and the receiver with a curse...'
+-  [hmn_11360100003:全力で拒否する<user>。素で必死に食い下がる] line 2 overflows by 4%: 'Our back-and-forth echoes for a while through the fantastical airspace—'
+-  [hmn_11360100003:採掘任務を終え、前線基地へと帰還した一行。夜の帳] line 2 overflows by 4%: 'Night has fallen, pale moonlight casting long shadows on the stone floor.'
+-  [hmn_11360100003:ハハハハハ！　その通りだったな！　我と我が<ru] line 2 overflows by 2%: 'bond across time and space! Our soul connection needs no magic stone!'
+-  [hmr_10010100011:い……いえ！　忠誠を捧げた主君を助けることが、騎] line 2 overflows by 55%: 'loyalty! To retreat now would be a disgrace to knighthood! Please, allow me to be of use to you, Commander!'
+-  [hmr_10010100012:胸の感触はというと、極上の柔らかさだった。力を入] line 2 overflows by 6%: 'squeezed. I meant to get her used to it, but got lost in how good they felt.'
+-  [hmr_10010100012:お言葉に甘えて、ローザの乳房を思う存分に揉みしだ] line 2 overflows by 9%: 'content. Under my palms, her soft breasts changed shape in an amusing way.'
+-  [hmr_10010100012:膣内は心地良く、ずっとこうしていたいという気持ち] line 2 overflows by 7%: 'instincts craved more pleasure, so I told her to move her hips up and down.'
+-  [hmr_10010100022:乳房の形状、大きさ、感触はまさしく極上そのものだ] line 2 overflows by 6%: 'was so taut and lustrous that a drop of water would seem to bounce off it.'
+-  [hmr_10010100022:桃色の乳輪は大きめで、サクランボのような乳首は何] line 2 overflows by 2%: 'But she seemed extremely nervous. The client asked if she was all right.'
+-  [hmr_10010100022:ローザは気合いを入れつつ乳房を持ち上げた。<br] line 2 overflows by 23%: 'secure his manhood, which was trying to slip away, and began stroking it up and down.'
+-  [hmr_10010100022:柔らかな胸が肉棒に密着して激しくこすり上げる。<] line 2 overflows by 4%: 'vigorously, and the arousing sight made clear fluid overflow from the tip.'
+-  [hmr_10010100022:乳首をいじることによってローザの興奮が高まり、自] line 2 overflows by 7%: "bosom pleasuring; the client's manhood throbbed thickly in her soft bosom."
+-  [hmr_10010100022:ローザの汗と我慢汁が混ざったぬちゅぬちゅとした粘] line 2 overflows by 3%: 'heightened his pleasure. It was only natural that his testicles tightened.'
+-  [hmr_10010100022:ローザの乳首にジンッとした快感が走ると同時に、客] line 2 overflows by 19%: 'reached his peak. White semen splattered thickly across her pretty face and bosom.'
+-  [hmr_10010100023:最近、ローザさんを指名したいお客様がすごい増えて] line 2 overflows by 22%: "dramatically. I didn't expect you to grow so quickly. Was there some kind of catalyst?"
+-  [hmr_10010100023:司令官殿に気持ち良くなって、身も心もリフレッシュ] line 2 overflows by 5%: 'when I served with that intention, the customers became satisfied as well!'
+-  [hmr_10020100011:飢餓の厄災を退けたその深夜――。<br>寝床につ] line 2 overflows by 10%: 'gone to bed but was struggling to fall asleep when a knock came at the door.'
+-  [hmr_10020100011:あっ――も、もしかして、緊張して眠れなさそうとか] line 2 overflows by 3%: "nervousness? Or are you thinking something pervy? That's sooo gross!♡"
+-  [hmr_10020100011:ていうか、女の子にこんな迫られてるのに何もしない] line 2 overflows by 21%: "nothing—you're way too dense, big bro... Nyah, you insensitive guy!♡ Dense, dense!♡"
+-  [hmr_10020100012:分かりやすく煽られてしまうが、怒りよりも欲望が刺] line 2 overflows by 3%: "There was no way I didn't want to sink into Verisa's beautiful, wet body."
+-  [hmr_10020100021:前線基地に新しく出来た、謎の美女が営む酒場。<b] line 2 overflows by 14%: 'recently opened. Having heard the rumors, Verisa peered in, sizing up the place.'
+-  [hmr_10020100021:娼館衣装に着替えたベリサが、楽しそうにクルクルと] line 2 overflows by 28%: 'looked cute, of course, but what really caught my eye was her defenselessly exposed skin.'
+-  [hmr_10020100022:工夫を凝らした丁寧な手コキで奉仕を行っていく。<] line 2 overflows by 5%: 'handjob. Then, the already hard meat rod became even harder, rock-solid.'
+-  [hmr_10020100032:触れられてすらいないのに、濡れているとは思わなか] line 2 overflows by 4%: "Verisa's face reddened in surprise, and tears even welled up in her eyes."
+-  [hmr_10020100032:あれほど調子に乗っていたというのに、どんどん弱々] line 2 overflows by 4%: 'That sight stirred my sadistic side, and my lower abdomen burned hotter.'
+-  [hmr_10020100032:膣奥に亀頭を押し付けて、全力で精を放つ。ベリサも] line 2 overflows by 5%: 'Verisa climaxed with me, her tight pussy milking every last drop of sperm.'
+-  [hmr_10030100011:娼館にやって来たのは商人のマリナ。 <br>その] line 2 overflows by 28%: 'voluptuous body and gentle features made the two exchange glances—she was a real find!'
+-  [hmr_10030100022:（うわわ～～まさかこんなリクエストくるとは驚いち] line 2 overflows by 13%: 'Showing myself like that in front of someone is, well, really embarrassing, but...'
+-  [hmr_10030100022:マリナは緊張気味に細い指を秘所へ這わせていく。<] line 2 overflows by 5%: 'masturbated before, this was her first time doing so in front of someone.'
+-  [hmr_10030100022:次第に見られている恥ずかしさよりも、快感の方が脳] line 2 overflows by 10%: 'embarrassment, and she kept fingering herself, body trembling and twitching.'
+-  [hmr_10030100022:同意を得ることもなく、男が亀頭先を膣口に挿し込ん] line 2 overflows by 22%: 'manhood into her entrance. Her already drenched flesh yielded easily to his intrusion.'
+-  [hmr_10030100022:――すいません。興奮して我慢できなくて……。<b] line 2 overflows by 11%: 'apologized, but his breathing was still rough, caught between reason and lust.'
+-  [hmr_10030100022:マリナは男のリクエストに応え、腰を動かし始める。] line 2 overflows by 11%: 'each motion, his manhood pressed deeper, the head nudging against her core.'
+-  [hmr_10030100022:マーケットでの商売では、いつも笑顔での接客を心が] line 2 overflows by 4%: "with a smile. To forget such a basic principle as 'A smile costs nothing'—"
+-  [hmr_10040100021:部下に好かれるのはよい指導者の条件……ならば、こ] line 2 overflows by 10%: "this is also an investment. Besides, I can't exactly refuse a little girl like you."
+-  [hmr_10050100012:エレクトラは今、心の底から満たされています……ひ] line 2 overflows by 23%: '*gasp*... mmm... Aah! It is as if Electra were born to do this with Master... *whimper*...'
+-  [hmr_10050100012:さらに、言葉を発しながらも何度か小さな絶頂を繰り] line 2 overflows by 17%: 'several small climaxes. Aroused by her lewd state, my hips accelerated even more.'
+-  [hmr_10050100012:ご主人様の動きが、さらに激しく……はぁぁっ……♡] line 2 overflows by 4%: "turned on by Electra, aren't you...? Ngh... Aah... I'm so happy... Master!♡"
+-  [hmr_10050100022:容赦も慈悲もないエレクトラの言葉に、男は絶望した] line 2 overflows by 10%: 'compassion. But even when he tried to escape, she held him down with force.'
+-  [hmr_10050100031:最近、司令官が無理をしてばっかりで、体調が心配な] line 2 overflows by 11%: "worried about his health! I wish he'd stop being stubborn and get some sleep!"
+-  [hmr_10060100022:余りにも淫らな姿勢に頬が熱くなる。<br>娼館で] line 2 overflows by 5%: 'decided to work at the brothel, she had not imagined it would go this far.'
+-  [hmr_10060100022:聖職者だからダメなのでは――そんな疑問を持つ者は] line 2 overflows by 4%: 'Noemi, though inexperienced, moved her bosom up and down desperately.'
+-  [hmr_10060100022:男の反応に自信をつけたノエミが献身的に胸を動かし] line 2 overflows by 4%: "continuing her earnest service, forgetting the position's embarrassment."
+-  [hmr_10060100022:男が舌を伸ばし、眼前で揺れていた女性器を舐めあげ] line 2 overflows by 12%: 'swayed before his eyes. At the sudden stimulation, Noemi reflexively cried out.'
+-  [hmr_10060100022:荒い吐息と陰部を這う舌の動きで、男の興奮が伝わっ] line 2 overflows by 3%: 'excitement, and Noemi kept moving, healing his manhood with her mouth.'
+-  [hmr_10060100022:ビクビクと震え、耐え続けた絶頂に達するノエミ。<] line 2 overflows by 9%: 'restraint intensified pleasure; her body convulsed and her vision went white.'
+-  [hmr_10070100012:長く生きて初めての行為。守り続けたからこそ、恐怖] line 2 overflows by 9%: 'long. Noir gripped her trembling hand, caught between fear and anticipation.'
+-  [hmr_10070100032:しっかりと濡れたフィルムの膣内へと亀頭を押し込む] line 2 overflows by 3%: 'entrance and being drawn inside, sending a jolt of pleasure through him.'
+-  [hmr_10070100032:温かく柔らかな感触。部屋を包むむせかえるような香] line 2 overflows by 4%: 'voices made me feel like penetrating both, and pleasure washed over me.'
+-  [hmr_10080100011:娼館の部屋を借り、ヴィーラに専用の衣装を着るよう] line 2 overflows by 10%: 'outfit. Just changing turned her face bright red and deeply embarrassed her.'
+-  [hmr_10080100012:勉強のため、姉のため――だけではない。<br>あ] line 2 overflows by 5%: 'wanted me—made my heart pound, and I began to move, pressing into her.'
+-  [hmr_10080100012:ヴィーラも気持ち良くなっていい、そのほうが相手も] line 2 overflows by 2%: 'happier, so her hole clenched and trembled as if holding back until now.'
+-  [hmr_10080100022:慕っている姉になりきるようにして、あえて親しげに] line 2 overflows by 7%: 'familiarly. For the anxious man, her voice was the greatest encouragement.'
+-  [hmr_10080100022:不本意かつ一方的な射精に、男は目に見えて落胆して] line 2 overflows by 4%: 'ejaculation. He muttered weakly that this was always how it went for him.'
+-  [hmr_10080100022:声を上げるたびに膣の中が肉棒を締め付ける。<br] line 2 overflows by 14%: 'manhood. Her full breasts swayed, and her sweet, wanton scent melted his mind.'
+-  [hmr_10080100022:言葉だけではなく、膣内もまた、肉棒を求めるように] line 2 overflows by 7%: 'sensation of his head being enveloped drove him to an even greater climax.'
+-  [hmr_10080100032:滑らかな太ももに肉棒を滑り込ませる。膣口から漏れ] line 2 overflows by 8%: 'seeping from her entrance, I gently rocked my hips, savoring the sensation.'
+-  [hmr_10080100032:見られてしまう不安よりも、情欲の方が勝ったのか、] line 2 overflows by 2%: 'Veera pressed her entrance against the head of my cock, as if pleading.'
+-  [hmr_10080100032:普段のクールなヴィーラならありえない、淫らな言葉] line 2 overflows by 14%: 'utter—revealed that her strong feelings made her unable to contain her arousal.'
+-  [hmr_10090100012:レヴィエーヌは懸命に腰を動かすが、こちらはまだ余] line 2 overflows by 14%: 'Watching her dance-trained body move rhythmically from below was magnificent.'
+-  [hmr_10090100022:肉棒に舌を押し当て、懸命に舌を這わして刺激を与え] line 2 overflows by 3%: 'stimulate it, but her messy licks did nothing—his expression grew colder.'
+-  [hmr_10090100022:夢中で舌を這わせているものの、どう考えても男の反] line 2 overflows by 13%: 'favorable. Levienne became increasingly disheartened by her own inexperience.'
+-  [hmr_10090100022:<user>と共に壁を乗り越え、優勝を掴んだ思い] line 2 overflows by 3%: "Commander and seizing victory, Levienne's eyes regained their strength."
+-  [hmr_10090100022:その思いやりと気遣いのこもった奉仕に、客も大きく] line 2 overflows by 3%: 'ran along his cock, it twitched, and each hand movement made him gasp.'
+-  [hmr_10090100022:客の男の反応は先ほどまでとは全く違い、打てば響く] line 2 overflows by 10%: 'every touch elicited a response. Levienne gradually regained her confidence.'
+-  [hmr_10090100022:それでもいいと、このまま出したいと、必死な様子で] line 2 overflows by 15%: 'satisfaction at his words, Levienne quickened the pace of her hands and tongue.'
+-  [hmr_10090100032:レヴィエーヌの抗議を無視し、執拗に彼女の弱点への] line 2 overflows by 19%: 'Wetness trickled from her pussy entrance, and she was more than ready to take me.'
+-  [hmr_10090100032:戸惑いを見せる彼女を制するように、やや強引に肉棒] line 2 overflows by 49%: 'forcefully. It slid smoothly through her slick inner walls and came to a stop, pressed against her depths.'
+-  [hmr_10090100033:練習相手と言ってしまって、レヴィエーヌはハッとな] line 2 overflows by 6%: 'knew more than anyone about techniques for training sexy hip movements.'
+-  [hmr_10100100012:処女特有の強い締めつけがあるが、それだけではない] line 2 overflows by 3%: 'huntress-trained body wrapped around my shaft with exquisite pressure.'
+-  [hmr_10100100012:痙攣するような刺激が断続的に襲う。<br>肉棒か] line 2 overflows by 5%: 'out of my shaft, the ecstasy of an extended climax made my vision flicker.'
+-  [hmr_10100100022:ふにゃりと潰れた大きな胸、形の良いぷっくりとした] line 2 overflows by 34%: 'shapely. Her body was captivating, but above all, her smile was the most beautiful thing of all.'
+-  [hmr_10100100022:陰茎を握る右手は止まっているにも関わらず、客は射] line 2 overflows by 20%: 'the intense pleasure. The sensation of her rough tongue on his nipple was exquisite.'
+-  [hmr_10100100022:ディアーナは唐突に舌での愛撫を止めた。<br>ゆ] line 2 overflows by 3%: "stroked his cock, staring into the confused guest's eyes, and whispered."
+-  [hmr_10100100022:ディアーナの言葉責めは、まさに客の理想そのものだ] line 2 overflows by 5%: 'nipples, cock, and even his mind stimulated all at once, his cock twitched.'
+-  [hmr_10100100022:焦らせて溜まりに溜まっていた精液の噴射はすさまじ] line 2 overflows by 35%: 'tremendous. From his quivering tip, white fluid burst out like a geyser, pulsing in heavy spurts.'
+-  [hmr_10100100022:客は微かに頷きながら、全身がしびれたようにビクビ] line 2 overflows by 6%: "numb. The orgasmic shock was so great that the tremors wouldn't subside."
+-  [hmr_10100100031:お客様の感じるところをすぐ見つけて攻めるから、皆] line 2 overflows by 9%: "she's quite popular. Especially the M-type gentlemen—they really get into it."
+-  [hmr_10100100032:ぺろりと舌を出した淫靡な表情で肉棒を受け入れるデ] line 2 overflows by 8%: 'out, as it sank deep, she narrowed her eyes and breathed hot with pleasure.'
+-  [hmr_10100100032:膣奥は熱く柔らかく、突くたびに亀頭に吸い付いてく] line 2 overflows by 10%: 'thrust. But despite the pleasure, my cock held out after cumming many times.'
+-  [hmr_10110100012:コトノは情けない声を出してわたわたと悶えている。] line 2 overflows by 10%: 'contrast with her usual demeanor endearing, I gently extended a hand to her.'
+-  [hmr_10110100022:背後で若者がフッと微笑む気配。<br>華奢な若者] line 2 overflows by 9%: "underestimated his slender build; he'd locked her joints and immobilized her."
+-  [hmr_10110100022:絶頂に達した肛門が、強烈に収縮を繰り返す。<br] line 2 overflows by 9%: "rhythmic spasms of her inner depths milked the young man's sperm from him."
+-  [hmr_10110100022:若者もさすがに疲弊した様子だ。<br>射精して少] line 2 overflows by 10%: 'composure after cumming, he apologized to Kotono for his sudden roughness.'
+-  [hmr_10110100023:だが若者はすっかり謙虚になり、柔術の心得はあるも] line 2 overflows by 4%: 'lacked arm strength and was unfamiliar with swordsmanship and weapons.'
+-  [hmr_10110100023:だが若者はとんでもないと、困ったように頭を掻いて] line 2 overflows by 20%: 'could have broken free whenever she wanted, yet she had been holding back on him.'
+-  [hmr_10110100031:ですが、ここ数日は四六時中、頭の中が淫らな妄想で] line 2 overflows by 7%: 'the time... The heat in my body will not subside and I have been so restless.'
+-  [hmr_10110100031:毎晩自分で慰めても、全くおさまらなくて……<br] line 2 overflows by 6%: 'at all... Even now, just seeing you, Milord, my core is already... throbbing...'
+-  [hmr_10110100032:訓練所の窓から注ぐ月明りが、コトノの身体を妖艶に] line 2 overflows by 33%: "her body in an alluring light. I'd heard of her heat cycle, but a sweet scent radiated from her."
+-  [hmr_10110100032:一気に奥まで挿入され、コトノは全身を痙攣させて歓] line 2 overflows by 31%: 'convulse and tremble with pleasure, her tail straight up as she delighted in every sensation.'
+-  [hmr_10140100022:張り詰めた陰茎から、喉奥に向かって放出された熱い] line 2 overflows by 2%: 'into the back of her throat, Pico paused before pulling her mouth away.'
+-  [hmr_10140100032:娼館で鍛えたからだろうか……妙に色気が増し、艶っ] line 2 overflows by 8%: 'unexpectedly sensual and seductive. My heart raced as I drew closer to her.'
+-  [hmr_10140100032:亀頭の先端が触れた瞬間、ピコはピクッと身体を震わ] line 2 overflows by 17%: 'moaned sweetly, love juice spilling from her opening, her lips glistening invitingly.'
+-  [hmr_10160100022:からかうように言って、ウィステリアが男に微笑みか] line 2 overflows by 11%: 'captivated by the pleasant warmth of her womanhood even while she was still.'
+-  [hmr_10160100032:アンダーウェアをまくり上げたウィステリアが呟く。] line 2 overflows by 4%: 'her full breasts, they were so soft they seemed to sink under my fingers.'
+-  [hmr_10160100032:ウィステリアの膣内へと、肉棒を押し込んだ。<br] line 2 overflows by 2%: 'flesh rubbing against my head sent pleasure through my lower abdomen.'
+-  [hmr_10160100032:全身を大きく震わせ、ウィステリアが絶頂に達する。] line 2 overflows by 6%: 'from her core through my length, and in that pleasure, I released my seed.'
+-  [hmr_10180100012:つなぎを脱がしてもまさかの無反応だったため、それ] line 2 overflows by 4%: "unresponsive. So I figured I'd go all the way... and finally got a response."
+-  [hmr_10180100012:初めての絶頂を迎え、全身を激しく震わせるグラディ] line 2 overflows by 16%: 'Spurred on by the sudden tightness around me, I drove deep and came inside her.'
+-  [hmr_10180100012:大量に吐き出した精液は、結合部から漏れ、床に白い] line 2 overflows by 21%: 'joined, creating white spots on the floor. Gladia stared at it with a dazed expression.'
+-  [hmr_10180100032:こんなにも乱れたグラディアを見るのは初めてだった] line 2 overflows by 33%: 'There was no way I could stay calm when that normally quiet Gladia was begging me so lewdly.'
+-  [hmr_10190100023:さっき、アタシが一番興奮する状況を思い浮かべろっ] line 2 overflows by 9%: "a-and I thought of the Commander... You absolutely can't tell anyone, got it?"
+-  [hmr_10190100032:ここ数日……毎晩……司令官に、無理矢理犯されるこ] line 2 overflows by 3%: "me by force... That's why I've been pleasuring myself... mmm... Aaaaah...!"
+-  [hmr_10200100012:本気ならばとっくに振り払って脱出しているはず。<] line 2 overflows by 5%: 'long ago. No doubt some part of Laveria had been hoping for this as well.'
+-  [hmr_10200100012:動揺しながらも、胸を揉まれるとすぐに甘い声を上げ] line 2 overflows by 2%: 'breasts were touched. She seemed even more sensitive than I expected.'
+-  [hmr_10200100012:体をビクビクさせながら叱られるが、止める気は一切] line 2 overflows by 36%: 'stopping. On the contrary, my desire for her grew even stronger, and my lower abdomen ached.'
+-  [hmr_10200100012:１度軽く達したからだろう。膣内は愛液でぐちゅぐち] line 2 overflows by 21%: 'and slick with her love juices. With just a gentle push, my cock slid smoothly into her.'
+-  [hmr_10200100022:波のように押し寄せてくる快感によって、膣内の収縮] line 2 overflows by 3%: 'intermittent but intense clenching made the customer cry out in delight.'
+-  [hmr_10200100023:はっとして体を調べるが、どうやらケガや異常はない] line 2 overflows by 5%: 'abnormalities. As she breathed a sigh of relief, a knock came at the door.'
+-  [hmr_10210100011:だ、だから、ちゃんとした人間の交尾がしてみたいの] line 2 overflows by 6%: "few acquaintances I have who isn't connected to the temple, Commander..."
+-  [hmr_10210100012:揉む度に敏感に反応し、全身をヒクヒクさせながら声] line 2 overflows by 6%: 'twitching as moans escaped her lips. She seemed to be naturally sensitive.'
+-  [hmr_10210100012:必死に抑え込もうとしている彼女に、可愛い声をもっ] line 2 overflows by 2%: "cute voice. I told her she didn't need to suppress any pleasure or moan."
+-  [hmr_10210100013:大丈夫……人間にとって性行為はとても大切なことっ] line 2 overflows by 3%: 'humans. So I want to share with others the peace I felt with Commander.'
+-  [hmr_10210100022:娼館で働いている理由……？　それは、司令官君の、] line 2 overflows by 7%: "Commander taught me, back when I didn't know much about human mating..."
+-  [hmr_10210100022:客もそれが嘘偽りない言葉だというのは、ヒュメナの] line 2 overflows by 4%: 'were sincere. He seemed to have completely opened his heart to her now.'
+-  [hmr_10210100022:少し角度を付けた客の陰茎が、ヒュメナの最奥──子] line 2 overflows by 7%: "part—her cervix. A numbing pleasure surged through Humena's entire body."
+-  [hmr_10210100022:ヒュメナの必死な腰使いが加わったことで、凄まじい] line 2 overflows by 9%: 'pleasure. Her earnest efforts only made him more excited, and he came fast.'
+-  [hmr_10210100032:（な、なんとかしないと……たぶん司令官君が変えら] line 2 overflows by 3%: 'aquatic creature... Only desire remains, and his consciousness is gone...)'
+-  [hmr_10210100032:甲高い声を上げながらも触手の欲望を受け止めてみせ] line 2 overflows by 3%: 'loving devotion made them throb and writhe with even greater intensity.'
+-  [hmr_10210100032:うねりを上げて襲いかかってきた今日一番の絶頂に、] line 2 overflows by 7%: 'waves. The tentacles climaxed too, spewing white cloudy fluid from all tips.'
+-  [hmr_10210100032:全部出し切らないと、司令官君は元に戻れないもんね] line 2 overflows by 3%: "right...? *pant* Ah! Don't worry about me, take me as much as you need?"
+-  [hmr_10220100021:登山についてなら、わたしは詳しいですよ。なにせ、] line 2 overflows by 10%: "mountains, and I've even joined the Millesgard Knights for mountain training!"
+-  [hmr_10220100021:うーん、荷物は詰めかたや背負いかたで、疲労がまっ] line 2 overflows by 13%: "fatigue. With the gear you mentioned, it'd probably weigh about as much as me."
+-  [hmr_10220100033:窓の外から差し込む柔らかな朝の光が、寝室を白く染] line 2 overflows by 14%: "white. The room feels calm and fresh, as if last night's passion never happened."
+-  [hmr_10240100012:１度イッたせいか、マニョリアの反応はさっきより激] line 2 overflows by 14%: 'more intense than before. Her sensitivity might have increased after her climax.'
+-  [hmr_10240100022:要領を掴んだのか、マニョリアの行為はだんだんスム] line 2 overflows by 2%: 'cock deep into her mouth and rubbing it against the back of her throat.'
+-  [hmr_10250100013:さらに、特殊魔導炉を起動させることにより、わたし] line 2 overflows by 6%: 'furnace allows me to provide special pleasure for both me and my partner.'
+-  [hmr_10260100012:腰を打ちつけるたびに小さな乳房が震える。<br>] line 2 overflows by 9%: 'overflowed, and a lewd squelching sound echoed from where we were joined.'
+-  [hmr_10260100013:うふふ、かわいらしくてつい……でも、司令官君なら] line 2 overflows by 3%: "don't you, Commander? That girl has a tremendous talent for this world."
+-  [hmr_10260100022:太ももの間から顔を出した客の陰茎は、<br>浮き] line 2 overflows by 4%: 'thighs, was already fully erect, its prominent veins pulsing and twitching.'
+-  [hmr_10260100022:増大した欲望のために理性は消失し、客はついに自分] line 2 overflows by 5%: 'His manhood scraped her sensitive nub, drawing sweet moans from Sylvia.'
+-  [hmr_10260100022:その罵りで、客はさらに高揚する。張り詰めた肉棒で] line 2 overflows by 17%: 'forth between her thighs, vigorously rubbing her hidden folds and sensitive pearl.'
+-  [hmr_10260100032:激しい腰使いにより、シルヴィアの全身には汗の珠が] line 2 overflows by 3%: 'scattering with each motion and shimmering beautifully in the moonlight.'
+-  [hmr_10280100012:指の何倍かの太さのモノを受け入れ、エミリーが苦し] line 2 overflows by 7%: 'thicker than my fingers. Her thoroughly wet pussy firmly accepted my cock.'
+-  [hmr_10280100032:膣口から溢れた愛液が、尻タブを伝って机の上に垂れ] line 2 overflows by 7%: 'table. I pointed out that she was excited for someone who was complaining.'
+-  [hmr_10280100112:衣装をズラして淫らな部分を見せつける妖艶なサキュ] line 2 overflows by 6%: "parts. Aroused by the sight, the man's cock had already begun to stiffen—"
+-  [hmr_10280100112:エミリーの思わぬ台詞に客の男のほうが戸惑う。<b] line 2 overflows by 7%: 'expression was so provocative it seemed she was possessed by a succubus.'
+-  [hmr_10280100112:エミリーは興奮に頬を染めて、前後に腰を動かす。<] line 2 overflows by 41%: 'Obscene wet sounds echoed from where they were joined, and their mixed fluids soaked them both.'
+-  [hmr_10280100112:もう無理だと涙を浮かべ、訴えてくる男性客。<br] line 2 overflows by 23%: 'out any longer. Emily was also at her limit, overwhelmed by the pleasure from his cock.'
+-  [hmr_10280100112:エミリーが顎を跳ね上げ、背中を大きくしならせる。] line 2 overflows by 13%: 'that moment, his glans erupted, searing her body from within with blazing heat.'
+-  [hmr_10290100012:耐えかねて腰を動かすと、ミルティーユの膣は柔軟に] line 2 overflows by 9%: "accepted my cock. The tightness made my cock's head intensely pleasurable."
+-  [hmr_10290100012:肉棒にも馴染んてきたのか、ミルティーユの淫肉がさ] line 2 overflows by 8%: 'relaxed even more, enveloping it, soft and fluffy, just as she had described.'
+-  [hmr_10290100022:胸での奉仕を続ける内、その声はしっとりとした色気] line 2 overflows by 3%: "moist sensuality. The man's sticky, intense gaze was fixed upon Myrtille."
+-  [hmr_10290100022:ミルティーユは何も拒むことなく、やわらかくすべて] line 2 overflows by 5%: 'desperately servicing with her still-inexperienced breasts, smiling warmly.'
+-  [hmr_10290100032:淫らな声を上げてミルティーユが乱れる姿に息が詰ま] line 2 overflows by 2%: "breathlessly. Overcome by this mysterious arousal, I couldn't hold back."
+-  [hmr_10310100022:ハツネは客に無理を言って楽しんでいた。<br>そ] line 2 overflows by 7%: "he muttered about her heartlessness, he couldn't help moaning in pleasure."
+-  [hmr_10310100031:訓練所を覗くと、コトノが若殿を熱心に剣術を指導し] line 2 overflows by 18%: 'teaching the young lord swordsmanship. Hatsune was watching with rapt attention.'
+-  [hmr_10310100032:発情で理性が薄れていたはずなのに、急に恥じらった] line 2 overflows by 6%: "away in shame. Perhaps that's how self-conscious she was about her body."
+-  [hmr_10310100032:激しい抽送で真空のようになった膣内の刺激に陰茎が] line 2 overflows by 12%: "caused by the rough thrusting. Still, Hatsune's movements remained relentless."
+-  [hmr_10310100032:鍛えられた太ももが躍動するのが下からよく見えた。] line 2 overflows by 22%: 'movement, her pussy clenched, my cock swelled, and the pleasure built toward climax.'
+-  [hmr_10310100032:ハツネがよだれを啜ったとき、訓練所内がにわかに騒] line 2 overflows by 3%: 'Voices asked what that sound was, some wondering if it was a stray cat.'
+-  [hmr_10320100012:蕩けそうな快楽に満たされているのはダリアも同じの] line 2 overflows by 10%: 'shyness had vanished in the bliss, and now she was already begging for more.'
+-  [hmr_10320100022:不愛想で圧のあるダリアが、自分の言う通りに足をＭ] line 2 overflows by 13%: 'and moved her hand on his manhood, striking him deeper than he ever imagined.'
+-  [hmr_10320100022:ダリアが口下手なことを知らない青年は、称賛された] line 2 overflows by 7%: "thought he'd been praised. Propelled by joy, he pressed on to the next act."
+-  [hmr_10320100022:名前を呼びながら、たぎった陰茎を口内へ押し込む青] line 2 overflows by 5%: 'her mouth. His actions were rough, but Daria accepted without complaint.'
+-  [hmr_10330100012:今さらながら強い後悔が襲ってくる。膣内の感覚を確] line 2 overflows by 7%: 'sensation of her cunt, pointed out an undeniable fact to press her further.'
+-  [hmr_10330100012:この基地の近くには、誰かを置き去りにしても見つか] line 2 overflows by 3%: "never be found. At the man's whisper, Emeralda understood immediately."
+-  [hmr_10330100012:男も絶頂に近づいているのか、肉棒がぶるぶると痙攣] line 2 overflows by 8%: 'trembling. Then, as expected, he urged her to beg for his cum one last time.'
+-  [hmr_10330100013:――数時間後、ようやく目隠しと縄を外してもらえた] line 2 overflows by 3%: 'removed and stared blankly at the man who had so thoroughly taken her.'
+-  [hmr_10330100021:前回のお仕置きでＭに目覚めたエメルダは『取材した] line 2 overflows by 6%: "started working at the brothel to 'interview'. Then Ludia called out to her."
+-  [hmr_10330100022:――すごい。大穴のアダルトグッズも高性能で、実に] line 2 overflows by 3%: 'studying. The researcher praised the technology while calmly recording.'
+-  [hmr_10330100022:それは仕事で実験を行っている研究者にも伝わってき] line 2 overflows by 5%: "Seeing Emeralda's lewd state up close made him grit his teeth repeatedly."
+-  [hmr_10360100012:ライムの男っけのなさは騎士団でも心配されていたら] line 2 overflows by 6%: 'the Knight Order. But she seemed to have gotten some biased information.'
+-  [hmr_10360100012:ライムは少しくすぐったそうにしながらも、愛撫を拒] line 2 overflows by 7%: 'stroking, I could feel her smooth skin and softness sinking under my touch.'
+-  [hmr_10360100022:余りに強い快楽にライムの身体は潮を吹き出す準備す] line 2 overflows by 3%: "prepared to squirt. But she herself didn't even understand the concept."
+-  [hmr_10390100011:いや、ちょっと様子を見に来ただけだ。相変わらず訪] line 2 overflows by 5%: 'Seems like most of them come for you rather than to pray to God, though.'
+-  [hmr_10390100022:（は、恥ずかしい……私、い、今、ぜったいに淫らな] line 2 overflows by 4%: 'right now... And Lord Commander has never even seen that expression...)'
+-  [hmr_10400100022:――おっと、随分と敏感だな？　もうイクのか？<b] line 2 overflows by 2%: 'cum. Sensing her climax was close, he gleefully pounded into her faster.'
+-  [hmr_10400100022:射精感の込み上げた男の腰遣いがより激しくなる。<] line 2 overflows by 3%: "rod, unleashed by his trained body, slammed into Luca's womb entrance."
+-  [hmr_10410100012:彼女は感じながらも、指示を守ろうと必死に腰を動か] line 2 overflows by 7%: 'watched her voluptuous hips bob up and down, her breasts swaying heavily.'
+-  [hmr_10410100022:陰茎を挟み込んだ胸が、大きく上下する。とろけるよ] line 2 overflows by 8%: 'melting softness, a gentle suction. A sound involuntarily escaped his mouth.'
+-  [hmr_10410100022:なぜアヤメは自分のしてほしいことをこうも的確に分] line 2 overflows by 5%: 'surfaced but vanished quickly. Now, the man could think only of pleasure.'
+-  [hmr_10410100022:そして、陰茎を両側から包み込む胸は、<br>それ] line 2 overflows by 8%: 'providing such pleasurable stimulation that he could climax from that alone.'
+-  [hmr_10410100022:アヤメが口端から白濁を垂らしながら、男に微笑みか] line 2 overflows by 4%: "erotic expression, the man's excitement didn't wane even after cumming."
+-  [hmr_10420100012:くっ！？　そ、そのような言葉で女王たる我を羞恥で] line 2 overflows by 14%: 'embarrassment... Like in our past life, you are, well—that is, somehow... cunning.'
+-  [hmr_10420100022:青年は素股を開始する。拙い動きだったが、性交を体] line 2 overflows by 9%: 'prior experience made her sensitive, and this motion heightened her arousal.'
+-  [hmr_10420100022:青年が恐れていた不安はすっかり消えてしまっていた] line 2 overflows by 9%: 'was absorbed in making the lovely woman feel good as she moaned adorably.'
+-  [hmr_10430100013:む、ワシの処女をそこらの女と一緒にするでないぞ。] line 2 overflows by 3%: 'seen plenty of good men besides you, boy, but never gave myself to any!'
+-  [hmr_10430100022:立派な拘束具を用意してきた割に、これで終わってよ] line 2 overflows by 3%: "like this? You haven't even gotten your money's worth, have you? Mmm?"
+-  [hmr_10430100022:なのに『J』の膣が、ピンと膨らんだ乳首が、甘い彼] line 2 overflows by 6%: 'assaulted him, trying to overwhelm him with pleasure and make him submit.'
+-  [hmr_10430100022:もう出したい、もうイキたい――この女に、負けたい] line 2 overflows by 14%: 'moment he thought that, his testicles tightened and his cock trembled violently.'
+-  [hmr_10430100022:ワシにも勝ちたい男がおる。だからこそ、いい女にな] line 2 overflows by 3%: "woman. But y'know, if losing makes you sad, I wouldn't even want to win."
+-  [hmr_10440100012:健気に答えられるが、その声色には自信がまったくな] line 2 overflows by 12%: 'confidence. Sensing she had little real knowledge, I vowed to guide her gently.'
+-  [hmr_10440100012:膣内の律動もうねるような収縮に変わっていた。肉棒] line 2 overflows by 2%: "base to tip, urging release—a woman's unique pleasure unlike a handjob."
+-  [hmr_10440100012:膣内がぶるぶると震える。絶頂の兆しだった。亀頭か] line 2 overflows by 4%: 'shaft, I was gripped completely, contractions pulsing in rapid succession.'
+-  [hmr_10440100022:言われた通りの動きに、客の腰使いが変わった瞬間、] line 2 overflows by 2%: 'exactly, Yachiyo writhed from the pleasure that coursed down her back.'
+-  [hmr_10440100022:きゅっ、きゅっ、と膣内に力を込めると肉棒も反応し] line 2 overflows by 4%: "expelled more semen. Then, spent, the customer's strength drained away."
+-  [hmr_10450100012:子宮を刺激されたことで子宮奥が熱くなり、濃厚な愛] line 2 overflows by 5%: 'released thick love juice. Gradually, the pain and discomfort melted away.'
+-  [hmr_10450100012:亀頭先が子宮口を押し上げる度に、脳内に快楽信号が] line 2 overflows by 10%: 'pleasure crashed through her mind, numbing thoughts and stealing all reason.'
+-  [hmr_10450100022:イオラに自覚はないだろうが、その言葉に演技の色は] line 2 overflows by 3%: 'voice. The man grew even more excited, his breathing becoming harsher.'
+-  [hmr_10460100022:男が不意に乳首を摘み、こねくり始めたのである。<] line 2 overflows by 4%: "was a rough caress, but the tingling sensation shook Elmia's entire body."
+-  [hmr_10470100011:はい……実は最近、寝る前になると昔のことを思い出] line 2 overflows by 6%: 'remembering things from my past... and sometimes it keeps me up at night.'
+-  [hmr_10470100012:快感におぼれながらも、強い想いで求めてくるメレム] line 2 overflows by 7%: 'respond to her feelings, I continued kissing her more deeply, more fiercely.'
+-  [hmr_10470100012:彼女の膣奥は、吐き出された精液と、彼女の愛蜜で満] line 2 overflows by 4%: 'Just as I shifted my hips to withdraw, she made a surprising suggestion—'
+-  [hmr_10480100012:普段の態度からは想像できないほど乱れ咲くセレスト] line 2 overflows by 19%: 'attitude—aroused me further, stirring a possessive urge to conquer her completely.'
+-  [hmr_10480100022:興奮した娼館客がセレストの太ももを掴み、強引な挿] line 2 overflows by 3%: 'scraping her inner walls and striking her core. Her chin snapped upward.'
+-  [hmr_10480100022:熱い愛蜜が潤滑油となったのか、男のピストン運動が] line 2 overflows by 3%: 'grew even more intense. Celeste could only moan and writhe in pleasure.'
+-  [hmr_10480100022:セレストの訴えもむなしく、男は夢中で腰を振る。<] line 2 overflows by 2%: "relentless pounding at her core stripped away all of Celeste's thoughts."
+-  [hmr_10490100012:恥じらいながらも期待に満ちた様子でこちらを見つめ] line 2 overflows by 7%: "embarrassment. Unable to hold back any longer, I said, 'I'm going to move.'"
+-  [hmr_10490100022:初めての味に耐えつつ、クロエは必死に口での奉仕を] line 2 overflows by 36%: 'service. Though her movements were clumsy and hesitant, she served with unwavering devotion.'
+-  [hmr_10490100022:そんな仕草に興奮したのか、クロエの頭上で男たちが] line 2 overflows by 54%: 'excited at the fact that Chloe was servicing them and that the princess was being defiled before their eyes.'
+-  [hmr_10490100022:困惑しながらもおずおずと舌を動かすクロエに耐えか] line 2 overflows by 17%: 'the man not receiving oral attention asked her to stroke his length with her hand.'
+-  [hmr_10490100022:男性へ奉仕すること自体に不慣れだというのに、 <] line 2 overflows by 5%: 'asked to use both hand and mouth simultaneously sent Chloe into a panic.'
+-  [hmr_10490100022:彼女は推しへの想いを胸に、手と口での同時奉仕とい] line 2 overflows by 33%: 'continued the incredibly lewd act of servicing with both her mouth and hands simultaneously.'
+-  [hmr_10490100022:美しい相貌をゆがめながら、舌で亀頭を舐め上げるク] line 2 overflows by 76%: 'The sight of her slender fingers stroking the manhood and her full bosom swaying made the men grow increasingly aroused.'
+-  [hmr_10490100022:許可もなく喉まで突き込まれた陰茎に驚くクロエ。 ] line 2 overflows by 17%: 'without permission. Yet, without pulling away, she desperately moved to take it in.'
+-  [hmr_10490100022:相棒だけが口での奉仕を受けているのに耐えかねたの] line 2 overflows by 4%: 'man who had been getting a handjob soon asked Chloe to lick him as well.'
+-  [hmr_10490100022:クロエは喉奥まで突っ込まれていた陰茎から口を離し] line 2 overflows by 69%: 'deep into her throat, and after a moment to catch her breath, she immediately took the other manhood into her mouth.'
+-  [hmr_10490100022:口内で柔らかく肉棒を包みながら、同時に亀頭を舌で] line 2 overflows by 99%: "tip with her tongue. Using the experience she'd just gained, she traced the ridge and sensitive underside, and ran her tongue along the slit."
+-  [hmr_10490100022:口で奉仕されながら、姫からの視線――すなわちファ] line 2 overflows by 50%: "gaze—fan service in the truest sense. He was so thrilled that he couldn't suppress his overflowing desire."
+-  [hmr_10490100022:苦しいはずの強引なプレイだったが、 <br>客の] line 2 overflows by 39%: "meet the customers' demands, Chloe desperately continued her service with her mouth and hands."
+-  [hmr_10490100022:喉奥を突かれるとえずいてしまうが、<br>それで] line 2 overflows by 21%: 'desperately continued her oral and manual service, licking and jerking without pause.'
+-  [hmr_10490100022:その熱のこもった奉仕に興奮しきった男たちは、<b] line 2 overflows by 16%: 'muffled groan, signaling that they were about to cum and had reached their limit.'
+-  [hmr_10490100022:クロエの口内と手の中で２本の肉棒が一際強く脈打っ] line 2 overflows by 7%: 'a thick white cum was mercilessly shot into her throat and across her face.'
+-  [hmr_10490100022:どうやら無意識で呑み込んでしまったらしい。<br] line 2 overflows by 6%: 'with agitation as she stared at the two manhoods that had just ejaculated.'
+-  [hmr_10490100022:そんなクロエに、客の男たちは興奮冷めやらぬ様子で] line 2 overflows by 30%: 'clamor—that the Princess had swallowed their sperm, that her face was soiled with sperm...'
+-  [hmr_10500100021:この扉の向こうが、イベント会場よ。ここからは１人] line 2 overflows by 37%: "own, but do your best!♪ But if you think it's too much, don't push yourself and come out, okay?"
+-  [hmr_10500100021:ベティは気合を入れると、扉を開く。<br>直後―] line 2 overflows by 13%: 'over Betty was a suffocating wave of hot air and the moans of men and women.'
+-  [hmr_10500100022:ベティの言葉を遮るようにローターのスイッチを入れ] line 2 overflows by 3%: 'stimulation on her nipples and inside her womanhood left Betty moaning.'
+-  [hmr_10500100022:絶頂の余韻で夢心地だったベティが、不意に思い出す] line 2 overflows by 5%: 'around her were many men and women, and their gazes were fixed on her.'
+-  [hmr_10500100023:大丈夫よ。あなた、司令官さんのお気に入りなんでし] line 2 overflows by 10%: 'courtesans he takes under his wing become top-earners. Hold your head high.'
+-  [hmr_10510100012:フェイリンの体温が低いため、相対的に温かく感じて] line 2 overflows by 6%: 'Conversely, the inside of her vagina was cool, offering a unique sensation.'
+-  [hmr_10510100012:亡くなってすぐにキョンシー化したためか、<br>] line 2 overflows by 4%: 'internal organs still retained some function, allowing her to eat normally.'
+-  [hmr_10510100022:男の動きに合わせ、フェイリンも腰を動かす。<br] line 2 overflows by 5%: 'inner walls trembled in waves of pleasure, tightening around his manhood.'
+-  [hmr_10520100012:膣肉は、こちらの肉棒を奥へ奥へと誘うかのように蠢] line 2 overflows by 6%: "deeper. When I teased, 'Were you that desperate for it?' she looked away."
+-  [hmr_10520100012:自分の身体のことを報告するという状況が恥ずかしい] line 2 overflows by 5%: 'walls undulated and tightened around my cock with every word she spoke.'
+-  [hmr_10520100012:痙攣しながら乱れるシェリルに、いよいよこちらにも] line 2 overflows by 9%: 'approaching. The hot mass swelling deep in my loins burst forth all at once—'
+-  [hmr_10520100012:膣内が、精液を最後の１滴まで絞りつくそうと蠕動し] line 2 overflows by 11%: 'incredible amount of cum was pumped into her, and it was already leaking out.'
+-  [hmr_10530100012:腰と尻肉がぶつかり合う卑猥な音が部屋中に鳴り響く] line 2 overflows by 3%: 'room, stirring them further and making him unconsciously thrust harder.'
+-  [hmr_10540100022:フレイヤは陰茎を丁寧に手で握りながら、舌での奉仕] line 2 overflows by 14%: "Her technique was copied from what she'd seen, but the man seemed to enjoy it."
+-  [hmr_10540100022:尻穴の快感は止まらない。全身に鳥肌が立つ。<br] line 2 overflows by 41%: "her entire body. The man's merciless tongue overwhelmed her, leaving her completely at his mercy."
+-  [hmr_10540100022:フレイヤは尻を少し持ち上げ、男に膣口を舐めやすい] line 2 overflows by 31%: 'easier for the man to lick, then took his penis back into her mouth and resumed sucking him.'
+-  [hmr_10550100013:そんなに暗い顔をしないでください。ムラムラ草の効] line 2 overflows by 17%: "Bloom had started to appear, you worried about me and did your best, didn't you?"
+-  [hmr_10550100022:ふと思い当たることがあり、リタは腰の動きを速めた] line 2 overflows by 7%: 'imagining the pace from when she made love with her beloved in the forest.'
+-  [hmr_10550100022:リタは上下運動に没頭する。<br>頭の中では、森] line 2 overflows by 3%: 'recalled the intense rhythm of their bodies becoming one in the forest—'
+-  [hmr_10550100022:リタは覚悟を決めてラストスパートに入る。１秒ごと] line 2 overflows by 7%: 'second, she tightened her womanhood and rhythmically milked his manhood.'
+-  [hmr_10560100012:何を勘違いしたのか、フィオナが心配そうに訊ねてき] line 2 overflows by 5%: "immediately denied it, saying I couldn't stop staring—it was too beautiful."
+-  [hmr_10560100012:桜色の突起を触ると、彼女の華奢な身体が跳ねた。<] line 2 overflows by 3%: 'She looked up at me with a hint of bewilderment, so I paused the caress.'
+-  [hmr_10560100012:膣内の収縮がさらに激しくなった。降りてきた子宮口] line 2 overflows by 2%: 'Biting my lip against pleasure, I thrust with my last strength, and then—'
+-  [hmr_10560100022:フィオナのような子にそんなふうに言われては、客も] line 2 overflows by 14%: 'Rather, he started to feel a sense of responsibility, as if he had to protect her.'
+-  [hmr_10560100022:その小さな手の意外な気持ち良さと、純真なフィオナ] line 2 overflows by 17%: 'sight of innocent Fiona serving him gradually sank the guest deeper into pleasure.'
+-  [hmr_10560100022:まだ刺激はそれほどではないが、小さな舌のあたたか] line 2 overflows by 4%: 'made him acutely aware of how small she was, arousing him considerably.'
+-  [hmr_10560100022:陰茎の愛撫を続けながらフィオナなりに考える。<b] line 2 overflows by 7%: 'could think of to lick the base was to take his entire length into her mouth.'
+-  [hmr_10560100022:客は熱くやわらかな口内を感じながらどんどん興奮し] line 2 overflows by 13%: 'adorable face looking up at him, the guest was already on the verge of release.'
+-  [hmr_10560100022:大量に吐き出された白濁液が、フィオナの顔を汚して] line 2 overflows by 4%: 'sight, the guest was struck with such intense excitement that he gasped.'
+-  [hmr_10560100022:それより、こんなにいっぱい出してあげられて良かっ] line 2 overflows by 7%: "energy. With all this bad energy released, I'm sure you'll feel better soon.♪"
+-  [hmr_10560100032:熱く勃起した陰茎を、フィオナはうっとりとした表情] line 2 overflows by 4%: 'She must have been turned on―she seemed to feel it from being touched.'
+-  [hmr_10560100032:悩ましげにおねだりをしながら濡れた割れ目をこすり] line 2 overflows by 12%: "even though it was only outercourse, I couldn't help but feel intense pleasure."
+-  [hmr_10560100032:いやらしく揺れる瞳での問いかけに、すぐさま頷いて] line 2 overflows by 22%: 'trembling eyes. My cock, burning with the urge to sink into her pussy, kept twitching.'
+-  [hmr_10560100032:ぐちゅぐちゅにぬかるんでいた膣内に、男根が呑み込] line 2 overflows by 5%: 'honeyed folds coiled around it, sending exquisite pleasure down my spine.'
+-  [hmr_10560100032:さらに高く上げた腰を落としながら、フィオナは激し] line 2 overflows by 13%: 'wildly. Her face was completely lost in pleasure, and her moans had grown loud.'
+-  [hmr_10580100012:膣内をかき混ぜる肉棒の動きに合わせ、クレハが甲高] line 2 overflows by 3%: 'thrust drew gasps; I could tell she felt it intensely despite her virginity.'
+-  [hmr_10580100012:熱くほぐれた、しかし処女の硬さを残した膣は素晴ら] line 2 overflows by 10%: 'wonderfully. Overwhelmed by pleasure, I felt climax nearing with each thrust.'
+-  [hmr_10580100012:深い愛情のこもった声で言うクレハに、こちらも頷く] line 2 overflows by 6%: 'all, we were here to check our compatibility—taking things slowly was fine.'
+-  [hmr_10580100022:陰茎が深く突きこまれるたび、クレハは嬌声を上げる] line 2 overflows by 4%: "sight of her shapely buttocks rippling delighted the man's eyes and ears."
+-  [hmr_10580100023:厄介な客の相手をつとめたクレハのおねだりを受けて] line 2 overflows by 16%: 'troublesome customer, the Commander decided to thoroughly pamper her tonight.'
+-  [hmr_10580100032:だがいやらしい言葉に合わせてぐにゅりと胎動する膣] line 2 overflows by 12%: 'depths quivered, and the sensation of her walls coiling and squeezing my cock.'
+-  [hmr_10580100032:元より巧みだった腰使いがこちらの反応にあわせてさ] line 2 overflows by 9%: "tightest parts stimulated my tip's ridge, and the pleasure weakened my hips."
+-  [hmr_10580100032:きゅっと膣内で締めつけ、最後まで精液を搾り取るク] line 2 overflows by 8%: "pleasant sensation right after I came made my hips feel like they'd give out."
+-  [hmr_10580100032:体液にまみれた身体も、汚れたベッドも、クレハの言] line 2 overflows by 12%: 'entrusted everything to her and closed my eyes, feeling the ultimate pleasure.'
+-  [hmr_10590100022:肉棒をうまくこすれるように、角度を微調整しながら] line 2 overflows by 7%: 'movements were slow, her inner walls clung tight, heightening his pleasure.'
+-  [hmr_10590100023:司令官様デス。推測デスガ、ランプノ効果ニ差異ヲ感] line 2 overflows by 8%: "THE LAMP'S EFFECT IS DUE TO STEELA'S AFFECTION FOR THE COMMANDER."
+-  [hmr_10600100021:『ここで頑張れば、司令官のためになる――』と聞か] line 2 overflows by 6%: 'to work at the brothel. She changed into her costume and got psyched up.'
+-  [hmr_10610100012:バランスを崩し、窓にもたれかかるような姿勢になっ] line 2 overflows by 4%: 'tore open her blouse, bared her breasts, and pulled down her underwear.'
+-  [hmr_10610100012:勢いよくニナを貫く肉棒の先端は、彼女の子宮口を何] line 2 overflows by 2%: 'impact sent waves of intense pleasure through Nina, drawing loud cries.'
+-  [hmr_10610100013:ハーブティーの葉の入った缶をゴミ箱に入れようとし] line 2 overflows by 3%: 'herbal tea leaves into the trash. She seemed to have noticed something.'
+-  [hmr_10610100021:男はかつてハーブを育てる農夫だったという。<br] line 2 overflows by 3%: 'hometown was destroyed by the Calamity, and he lost his beloved family.'
+-  [hmr_10610100022:男の鼻息が、彼女の股間をくすぐり、ニナもピクッと] line 2 overflows by 7%: 'seemed highly aroused at the sight of her womanhood laid bare before him.'
+-  [hmr_10610100022:男自身、射精の快感に全身を支配され、何も考えられ] line 2 overflows by 3%: 'climax, unable to think of anything. Catching her breath, Nina asked him.'
+-  [hmr_10610100032:ニナは、ぐったりと肩を落として荒れた息を整える。] line 2 overflows by 27%: "breath. The cum she couldn't contain overflowed from the gap where their bodies joined."
+-  [hmr_10620100011:呪いの原因を究明するのは後回しにしましょう。<b] line 2 overflows by 6%: 'Curse is quite troublesome; left unattended, it could be life-threatening...'
+-  [hmr_10620100012:ヒナギはベッドに座らせた<user>に覆い被さっ] line 2 overflows by 6%: 'His manhood stood fully erect, the tip brushing against her slick entrance.'
+-  [hmr_10620100012:ヒナギは慣れない腰つきでゆっくりと動き始める。<] line 2 overflows by 7%: 'desperately suppressing moans as she felt the first pleasure of a manhood.'
+-  [hmr_10620100012:（くっ……このままじゃ、司令官様だけでなく私の身] line 2 overflows by 3%: 'invaded by the curse! Lord Commander... I will not let you die... never...)'
+-  [hmr_10620100012:ヒナギの喘ぎ声が一段と多くなる。気の巡りを吸い取] line 2 overflows by 5%: "draw ki, his manhood's tip pressed insistently against her womb entrance."
+-  [hmr_10620100012:１度絶頂を体験し、男根の悦びを知ってしまったせい] line 2 overflows by 5%: 'womanhood reacted sensitively, flooding her mind with waves of pleasure.'
+-  [hmr_10620100021:人間が持つ邪気を感じるには、その身体に触れるだけ] line 2 overflows by 2%: 'However, only one way existed to perceive the specific ki type in detail.'
+-  [hmr_10620100022:――動揺を悟られてはいけない。冷静に儀式を進めな] line 2 overflows by 13%: 'ceremony calmly. Resolved, Hinagi opened her mouth and began to chant softly.'
+-  [hmr_10620100022:詠唱を中断されては術式を続けられない。<br>こ] line 2 overflows by 38%: 'technique. If the man kept pouring his malign energy directly into her, Hinagi would be in danger.'
+-  [hmr_10620100022:脚に力を込め、ヒナギは腰を上下させていく。<br] line 2 overflows by 3%: "thrust but his manhood was held captive by her walls and couldn't move."
+-  [hmr_10620100022:ヒナギは懸命に腰を動かす。彼女の蜜壺は火傷するか] line 2 overflows by 4%: 'love nectar clung to his manhood as her womanhood squeezed his length.'
+-  [hmr_10620100022:今は術式の最中なのである。気の巡らせ方を一歩間違] line 2 overflows by 2%: 'would make the malign energy run wild, endangering Hinagi and the man.'
+-  [hmr_10620100022:ヒナギは、視線を男の方に向けてその様子を確認する] line 2 overflows by 10%: 'expression had become more peaceful than it had been at their first meeting.'
+-  [hmr_10620100032:ヒナギはそう小さく呟くと、疲労が一気に襲ってきた] line 2 overflows by 3%: 'suddenly struck her, she closed her eyes and drifted into a deep sleep—'
+-  [hmr_10630100011:異性に対して無暗に身体を押し付けるもんじゃない。] line 2 overflows by 9%: 'recklessly, because when you do that, men start to... have naughty thoughts.'
+-  [hmr_10630100012:激しい抽送に、あっというまに上体を反らして達する] line 2 overflows by 4%: 'thrusting. I immediately stopped moving my hips and watched her closely.'
+-  [hmr_10630100012:射精するのと同時に、ホノカも再び絶頂した。先ほど] line 2 overflows by 5%: 'into her pussy, which was milking me with even more intricate movements.'
+-  [hmr_10630100022:無事兵士を捕まえて娼館の個室に引っ張っていったホ] line 2 overflows by 10%: 'room in the brothel, Honoka immediately stared intently at his exposed penis.'
+-  [hmr_10630100022:それだけで、兵士は快感に腰を震わせた。亀頭全体が] line 2 overflows by 8%: 'mouth, combined with the slick, smooth texture of her mouth, was heavenly.'
+-  [hmr_10630100022:すっかり要領を掴んだホノカの手コキフェラに、<b] line 2 overflows by 4%: 'gotten the hang of, the soldier rapidly climbed toward climax. And then—'
+-  [hmr_10630100032:んっ、はぁ……えへへ、司令官に気持ち良くなっても] line 2 overflows by 2%: 'good at, all so I could make the Commander feel good... Mmph... *huff*...'
+-  [hmr_10630100032:上下に身体を揺らしながらも、腰と膣内の微妙な動き] line 2 overflows by 8%: 'movements stimulated my cock, and the unexpected pleasure made me moan.'
+-  [hmr_10630100032:途端、膣内のうねりが最高潮に達する。こちらも堪え] line 2 overflows by 2%: 'unstoppable urge to cum, I thrust upward, aiming for her deepest place.'
+-  [hmr_10630100112:背後から強く腰を突き出し、膣内に陰茎をねじこむ。] line 2 overflows by 6%: 'her pussy. Instantly, her body stiffened and her walls clenched around me.'
+-  [hmr_10640100012:はい、司令官さまがいやではないとおっしゃってくだ] line 2 overflows by 3%: 'inexperienced woman who has never known a man, so I may trouble you...'
+-  [hmr_10640100032:今お前はあの木の実に支配されてるんだと冷静さを取] line 2 overflows by 6%: 'fruit, but Ramona ignores me and presses her pussy against me even more.'
+-  [hmr_10640100032:自分から腰を落としてきたラモーナの中に、陰茎がす] line 2 overflows by 3%: 'swallowed inside her. Her pussy was hotter than usual and much tighter.'
+-  [hmr_10650100011:大穴なんていう常識の通じない場所で、教科書通りの] line 2 overflows by 42%: "Abyss where common sense doesn't apply? A Commander's job isn't to increase needless casualties!"
+-  [hmr_10650100012:膣内を緩やかにこすり、負担のないように快感を送り] line 2 overflows by 4%: 'carefully stimulated sensitive spots—behind clit, lower belly, deep inside.'
+-  [hmr_10650100012:ソフィアの身体が跳ねると共に、熱い蜜でぐちゃぐち] line 2 overflows by 6%: 'Surrendering to that ultimate pleasure, I released my cum deep inside her.'
+-  [hmr_10650100032:ソフィアは煽るように声音と共に、きゅっと膣内を締] line 2 overflows by 3%: "Her words weren't empty; her walls clung snugly around my entire shaft."
+-  [hmr_10650100032:しかし、最も驚いたのは技術の向上ではない、と言い] line 2 overflows by 14%: 'technique, but that the serious Sophia was so boldly taking the lead against me.'
+-  [hmr_10650100032:息が合わさった動きに、膨らんでいく快感。<br>] line 2 overflows by 5%: "ecstasy I'd been holding back finally overflowed from the tip of my cock—"
+-  [hmr_10660100012:もっともっとヒマリを気持ち良くさせたい、可愛い姿] line 2 overflows by 3%: 'expression. With that single thought, I kept thrusting into her very core.'
+-  [hmr_10660100022:羞恥心とは裏腹に、ヒマリの身体は性的な行為に反応] line 2 overflows by 4%: 'whole body was damp with sweat, and her nipples were swollen and erect.'
+-  [hmr_10660100022:肉棒と擦れ合っている胸を中心に、じんわりと身体が] line 2 overflows by 8%: 'rubbed against his length. Her breath grew hot, and beads of sweat formed.'
+-  [hmr_10660100022:胸に密着している肉棒の熱を感じて、乳首がじんじん] line 2 overflows by 7%: 'nipples throbbed. Before she knew it, she was rubbing her thighs together.'
+-  [hmr_10660100022:羞恥心で身を焼きながら、密かに悶えるヒマリ。胸へ] line 2 overflows by 2%: 'and the musky pre-cum smell intensified the pleasure numbing her body.'
+-  [hmr_10660100032:花弁を肉棒に押し当てるヒマリ。そのまま腰を巧みに] line 2 overflows by 3%: 'skillfully, making a *slide*, *slide* sound as her slit teased whole length.'
+-  [hmr_10660100032:やはり今日のヒマリは一味違った。健気なのはいつも] line 2 overflows by 10%: 'expression held a bewitching allure. I was captivated as she wiggled her hips.'
+-  [hmr_10670100012:膣奥から愛蜜が滲み出し陰茎を包み込む。待機し続け] line 2 overflows by 6%: "couldn't wait any longer; I told her I'd move and put strength into my hips."
+-  [hmr_10670100012:１度絶頂を迎えたクルルの身体は敏感で、反応しやす] line 2 overflows by 7%: 'With each thrust, her whole body trembled and she released sweet breaths.'
+-  [hmr_10670100012:ひときわ強く腰を突き入れ、クルルの膣奥へと熱い精] line 2 overflows by 4%: 'deep inside Kururu, she threw her head back and collapsed onto the bed.'
+-  [hmr_10670100021:男性は『せーし』を出すと、幸せになる。<br>ク] line 2 overflows by 10%: 'happy. She wanted to make more happy people at Forward Base, even a little.'
+-  [hmr_10670100032:そもそも身体が小さいクルルの膣内は狭く、膣道も浅] line 2 overflows by 4%: 'shallow. The tip quickly reached deep, pressing firmly against her cervix.'
+-  [hmr_10680100012:甘美な刺激に身体が震える。シラエスも感じているの] line 2 overflows by 10%: 'Juices overflowed from her womanhood, and a lewd squelching sound echoed.'
+-  [hmr_10680100012:シラエスはどこか感慨深げだ。彼女がずっと守ってき] line 2 overflows by 4%: 'had guarded all these years. My cock trembled with impatient excitement.'
+-  [hmr_10680100012:いつもクールなシラエスの、欲情しきった表情。膣肉] line 2 overflows by 42%: 'her inner walls squeezing me tightly as she made that face, it was only natural for my heart to race.'
+-  [hmr_10680100012:腰を上下に大きく動かし、膣全体を使って肉棒をしご] line 2 overflows by 50%: 'with her entire womanhood. Her skill was surprising for someone who had been a virgin just moments ago.'
+-  [hmr_10680100012:私のおまんこを、おちんぽがぐちゃぐちゃにかき回し] line 2 overflows by 26%: "It feels so good that my womanhood's walls move on their own... Aaaah!... I can't help it!"
+-  [hmr_10680100022:硬く持ち上がった男根を、シラエスは愛でるように手] line 2 overflows by 13%: 'touch of her hand was incredibly pleasurable, and the man let out a hot breath.'
+-  [hmr_10680100022:ただ感じていることすらも褒められる。何をしても肯] line 2 overflows by 15%: 'approval. Enveloped in her warmth and devotion, the man was healed in moments.'
+-  [hmr_10680100031:知ってるならもっと早く――って、エルフに言っても] line 2 overflows by 41%: "an elf for that. You tried to stop me right before I stepped on it — that's Shiraes for you. Damn it."
+-  [hmr_10680100032:誘惑されると同時に、膣内の感触を想像してしまう。] line 2 overflows by 13%: 'womanhood. In this aroused state from the venom, I could no longer hold back—'
+-  [hmr_10680100032:ゆっくり腰を動かし、愛液と精液でぐちゅぐちゅの隘] line 2 overflows by 6%: "love juices and semen, then carefully sought out Shiraes's sensitive spots."
+-  [hmr_10690100011:真剣な表情で彼女の手を取ると、リエラは笑顔を弾け] line 2 overflows by 12%: 'blossomed. She must have realized that her feelings had gotten through to me.'
+-  [hmr_10690100012:ん、ふあ……しーちゃん、あんまり露骨におっぱい見] line 2 overflows by 6%: "at my boobs, but... could it be you've been checking out my butt all along?"
+-  [hmr_10690100012:これを柔らかな尻肉の間に擦りつければ、どれほど心] line 2 overflows by 7%: "I couldn't resist that urge and found myself pressing my cock against her—"
+-  [hmr_10690100012:甘い声交じりの可愛らしい言葉。<br>尻肉に包ま] line 2 overflows by 5%: 'of my cock enveloped by her soft cheeks, sent arousal deep into my loins.'
+-  [hmr_10690100012:じっくりと肉棒で膣肉を味わうように律動する。<b] line 2 overflows by 14%: 'sweet moans and the sensation of her clinging folds gave me a melting pleasure.'
+-  [hmr_10690100012:まだまだこれからだ――と意地を見せる。それに、こ] line 2 overflows by 18%: 'Besides, it would be a waste to end with just this. I want to savor Liera completely.'
+-  [hmr_10690100012:ふと、目の前で揺れるリエラの尻尾が目についた。魔] line 2 overflows by 29%: 'have. A tail that can be moved dexterously should also be highly sensitive. In that case...—'
+-  [hmr_10690100012:膣壁が激しく収縮していたことも相まって、彼女の膣] line 2 overflows by 24%: 'veritable crucible of bliss. I was struck with a pleasure that made even my spine shiver.'
+-  [hmr_10690100012:そして腰を打ち付ける度に、大きく波打つ尻肉。ぱち] line 2 overflows by 11%: '*squelch squelch* sound heightened the eroticism. Soon I was nearing release.'
+-  [hmr_10690100013:（懲りてないどころか、前にも増して距離感が近くな] line 2 overflows by 3%: 'got the chance, maybe I should push forward instead of backing away...)'
+-  [hmr_10690100022:優しい愛撫と晴れやかな笑顔で、男は心を満たされて] line 2 overflows by 16%: 'Perhaps because he had regained some composure, his desires began to overflow.'
+-  [hmr_10690100022:亀頭をぱくりと咥えられた瞬間、男の腰に痺れが走っ] line 2 overflows by 4%: "shot through the man's hips. That's how good her warm, slick mouth felt."
+-  [hmr_10690100022:頭を前後し続けながら、舌をカリ首に這わせるリエラ] line 2 overflows by 29%: 'of his cock head. She also occasionally traced the sensitive underside with her tongue tip.'
+-  [hmr_10690100022:男は何度も首を縦に振って応えた。素直な反応に、リ] line 2 overflows by 8%: 'honest reaction. A desire to make him feel even better welled up inside her.'
+-  [hmr_10690100022:水音が部屋に響き渡るほどに、口淫が激しさを増す。] line 2 overflows by 5%: "quickened. Liera was finding it hard to breathe, but she didn't slow down."
+-  [hmr_10690100022:眩しい笑顔を見て、男も安堵する。リエラに悲しんで] line 2 overflows by 34%: 'to be sad. He had become so attached to her that the thought of her sadness was unbearable.'
+-  [hmr_10690100022:最後のひと押しとばかり、リエラは男の亀頭を強く吸] line 2 overflows by 5%: 'suction triggered a wave of intense pleasure that shot through his cock―'
+-  [hmr_10690100032:上下の動きに加え、身体を前後にスライドさせ始める] line 2 overflows by 9%: 'up-and-down motion, using her slick, fragrant body to stroke my whole body.'
+-  [hmr_10690100032:こんなことしてあげるのはぁ、しーちゃんだけなんだ] line 2 overflows by 3%: "else told me they wanted it, I'd be like 'nope, nope, nope' and refuse...♪"
+-  [hmr_10690100032:これほどまでに極上な奉仕をリエラが施すのは、彼女] line 2 overflows by 14%: 'me. No other man could ever taste this pleasure, no matter how much he wished.'
+-  [hmr_10690100032:気づけば腰を突き上げていた。自分だけのリエラを貪] line 2 overflows by 7%: 'Liera made me pound my swollen cock into her deepest reaches repeatedly.'
+-  [hmr_10690100032:舌を垂らした、だらしのない表情でこちらの律動に合] line 2 overflows by 6%: 'moved her hips in time with my rhythm. Clearly, she too wanted to be bred.'
+-  [hmr_10690100032:びゅっ、びゅ――して♡　赤ちゃんのお部屋――しー] line 2 overflows by 18%: 'Commie... Spurt!♡ Release your seed, mark me with your seed, make me pregnant!♡'
+-  [hmr_10690100112:蕩けた表情で、ウサギのように身体を揺らしている―] line 2 overflows by 16%: "sight, a mixture of seductiveness and cuteness, I couldn't help my hips trembling."
+-  [hmr_10690100112:リズミカルな声に合わせて、彼女が大きく腰を上下さ] line 2 overflows by 13%: 'widely. With each intense motion, a squeezing sensation shot through my penis.'
+-  [hmr_10690100112:こちらの情欲をさらに焚き付けようと、可愛らしい口] line 2 overflows by 23%: 'Her sweet voice and her earnestness made pleasure and happiness overflow within me.'
+-  [hmr_10690100112:膣内も肉棒を喜ばせようと、ぎゅっぎゅっと収縮を繰] line 2 overflows by 41%: 'please my penis. The dry slap of skin and the wet sounds of arousal fluid echoed through the room.'
+-  [hmr_10690100112:あは♪　なんで分かったのかって顔、うける～♪　そ] line 2 overflows by 9%: "course I know... Like I said before, we've been going at it like crazy, right.♪'"
+-  [hmr_10690100112:確かにと頷いた。仕事終わりにリエラが部屋を訪ねて] line 2 overflows by 81%: "we'd press our bodies together until we melted into a messy fusion – it was no longer an exaggeration to call it a daily routine."
+-  [hmr_10690100112:快感で体を強張らせながらも、彼女は甘い台詞を紡ぎ] line 2 overflows by 27%: 'words. Her expression was that of a rabbit in heat, and my forbidden excitement swelled.'
+-  [hmr_10690100112:愛らしいおねだりに応えるべく、彼女の膣内へ幾度も] line 2 overflows by 7%: 'Then, summoning my last strength, I pressed my glans against her cervix——'
+-  [hmr_10690100112:その淫靡な問いかけに、力を失っていた男性器が再び] line 2 overflows by 11%: 'heat up again. Even after orgasm, Liera the bunny girl was simply too alluring.'
+-  [hmr_10710100022:膣内がキュッと締まり、肉棒を強く抱き締めてしまう] line 2 overflows by 4%: 'thrusts hitting her cervix grew sharper, and Aisha quickly neared climax.'
+-  [hmr_10710100022:突然、男がアイシャの足を掴み、下から突き上げ始め] line 2 overflows by 2%: 'below. Caught off guard by the unexpected attack, Aisha was flustered.'
+-  [hmr_10710100022:容赦なく襲い掛かって来る強い快楽に、アイシャは翻] line 2 overflows by 4%: 'All she could do was take the rhythm pounding into her womb and writhe.'
+-  [hmr_10710100022:アイシャがビクンと背中を反らし２度目の絶頂を迎え] line 2 overflows by 7%: 'cockhead exploded, spewing cum that seemed impossible for a second shot.'
+-  [hmr_10710100022:吐き出された白濁液はアイシャの膣内では受け止めき] line 2 overflows by 8%: 'spilling from the gap where they were joined and dripping obscene droplets.'
+-  [hmr_10720100011:見つめ合う２人の距離が引き合うように近づいていく] line 2 overflows by 14%: 'together... And then, in the silence, only the sound of their lips meeting echoed.'
+-  [hmr_10720100012:照れながらも、しっかりと自分の気持ちを伝えてくれ] line 2 overflows by 28%: 'sense that our hearts as well as our bodies were connected, my affection for her swelled.'
+-  [hmr_10720100012:必死に反応を抑えようとする彼女に、じわりと嗜虐心] line 2 overflows by 50%: "welled up within me. I wanted her to honestly admit how good it felt, and I couldn't hold back that desire."
+-  [hmr_10720100012:控えめなクリスティが初めて見せた、激しい懇願。<] line 2 overflows by 8%: 'body were ablaze with excitement, and my thrusts grew harder and harder—'
+-  [hmr_10720100021:そんな思いから娼館で働くことにしたクリスティだっ] line 2 overflows by 18%: 'brothel. But when she saw herself in the brothel attire, her face turned bright red.'
+-  [hmr_10720100022:そのせいで愛液が滲み始めたのを、クリスティは感じ] line 2 overflows by 10%: 'honey-like fluid trickled from her entrance, the man gulped at the lewd sight.'
+-  [hmr_10720100032:いつも伏し目がちな彼女が真っ直ぐこちらを見つめて] line 2 overflows by 7%: 'alone made me happy, and hearing her earnest words fueled my excitement.'
+-  [hmr_10720100032:気持ちが抑えきれず、亀頭で膣口を擦っていく。穏や] line 2 overflows by 4%: 'the gentle caress, her voice instantly sweetened and her pussy grew wet.'
+-  [hmr_10720100032:クリスティの表情は恥じらいを感じさせながらも、<] line 2 overflows by 9%: 'completely melted with happiness at being connected with the one she loves.'
+-  [hmr_10720100032:重なる視線と快感。星空の下、互いの身体に溺れてい] line 2 overflows by 6%: "drowned in each other's bodies. And then we thrust onward toward climax."
+-  [hmr_10720100032:快楽の波に背筋を震わせながら、大量の精液を放出す] line 2 overflows by 18%: 'amount of cum. Christie too had reached a powerful climax, her whole body jerking.'
+-  [hmr_10720100032:子宮が受け止められなかった精液が結合部からどろり] line 2 overflows by 40%: 'were joined. The sensation of it trickling down her thigh caused her cheeks to soften into a smile.'
+-  [hmr_10760100021:よぅしっ、復習も完璧です！　１週間も徹夜で勉強し] line 2 overflows by 4%: 'so now I can definitely make the customer feel really good and heal him♪'
+-  [hmr_10770100012:メリッサの瞳には、初体験の不安と、快感への期待が] line 2 overflows by 8%: 'anticipation of pleasure. I gently pressed my cock against her wet entrance.'
+-  [hmr_10770100012:最後の一突きでメリッサは身体をのけぞらせてピクピ] line 2 overflows by 4%: 'shuddering. As she climaxed, I released a torrent of cum deep inside her.'
+-  [hmr_10770100022:弾力のあるメリッサの胸が両側から手で押し付けられ] line 2 overflows by 3%: "hands, molding them to envelop the customer's manhood in their warmth."
+-  [hmr_10770100022:湯に浸かったメリッサの体温と胸肉の弾力が肉棒に伝] line 2 overflows by 18%: "breasts transferred to his manhood, and the customer's face showed pure ecstasy."
+-  [hmr_10770100022:メリッサの動きが大きくなったことで湯船に波紋が広] line 2 overflows by 9%: 'Water sounds mingled with his pleased moans, weaving an erotic atmosphere.'
+-  [hmr_10770100022:豊かな胸によるパイズリと、舌先での懸命な愛撫。<] line 2 overflows by 15%: "tongue were clumsy, but her earnestness only stoked the customer's excitement."
+-  [hmr_10770100022:舐めるのを中断して、客の希望をうかがう。<br>] line 2 overflows by 8%: 'that he wanted her to keep licking the tip. That seemed to be the best spot.'
+-  [hmr_10770100032:快感を引き出そうとするように、先ほどより速いテン] line 2 overflows by 25%: 'hot-spring-heated skin rubbed together, sending pleasure crashing from inside and out.'
+-  [hmr_10770100032:すごく気持ちいい――と、素直な感想を忖度なく伝え] line 2 overflows by 4%: 'Wrapped in a wave of heat, I felt my sanity consumed along with my body.'
+-  [hmr_10770100032:快楽に突き動かされるようにメリッサの腰の動きが速] line 2 overflows by 7%: 'hot-spring-wet skin rubbing fiercely together, setting a passionate rhythm.'
+-  [hmr_10920100033:巨大な白炎の火球が放たれ、轟音と共に前方の岩山へ] line 2 overflows by 4%: 'ahead with a roar, causing a dazzling explosion that rewrites the terrain.'
+-  [hmr_11000100022:柔らかく、それでありながらしっかりと締まる太腿の] line 2 overflows by 9%: 'intense,\nsending a powerful wave of pleasure through the man. As a result—'
+-  [hmr_11090100022:ローションを塗ってテカテカにして擦りつけると<b] line 2 overflows by 3%: "everyone says they're fluffier and feel better than expected, you know?"
+-  [hmr_11090100022:ニナの甘い囁きが男の鼓膜を刺激する。<br>その] line 2 overflows by 5%: 'through his very brain—the finishing stroke for a man already at his limit.'
+-  [hmr_11090100032:『好き』と口にする度に快感が増していく。<br>] line 2 overflows by 3%: 'sweeter it felt, the more tenderness flooded her chest like a tidal wave.'
+-  [hmr_11200100012:甘くねだられて、挿入したままの陰茎が再びピクリと] line 2 overflows by 5%: 'sensation of her inner walls—slick from her climax—was all the more vivid.'
+-  [hmr_11200100022:その声音は、全身を巡っていた快感までもを柔らかく] line 2 overflows by 3%: "melted completely, and the words slipped out naturally: 'Mama Kururu...'"
+-  [hmr_11200100022:男は応える余裕などなく、快感に心も身体も預けてい] line 2 overflows by 18%: 'pleasure—and Kururu, brimming with motherly love, accepted even his raw honesty.'
+-  [hmr_11200100022:尿道に溜まってきた精液でパンパンに張り詰めた肉竿] line 2 overflows by 9%: 'Then, as if to deliver the finishing blow, Kururu sucked with fierce intensity.'
+-  [mas_1001000202:大穴の調査、部隊編成の最適化、兵站の安定、そして] line 2 overflows by 12%: "strengthening the Frontline Base—a mountain of work—I'm counting on you all!"
+-  [mas_1001000202:みなさん聞いてくださいっ！　司令官は実はすごい人] line 2 overflows by 8%: "military strategist recognized by the Three Great Nations' top brass! Hmph!"
+-  [mas_1001000501:しかも、魔力使い果たして、フラフラで倒れそうだっ] line 2 overflows by 5%: 'collapse, you gently carried me back to base. That big heart of yours...!♡'
+-  [mas_1001000602:さぁさぁ、ベリサちゃん特製『ドラゴンスピリッツ』] line 2 overflows by 17%: "Dragon Spirits? Finish a whole glass and tonight's tab is free—can you believe it?!"
+-  [mas_1001000602:ここは、世界の最前線。『厄災』への恐怖、『大穴』] line 2 overflows by 3%: 'Abyss, and the desperate hope of people who still believe in tomorrow...'
+-  [mas_1001010102:岩場の陰から砂塵を切り裂いて大量の矢が放たれたの] line 2 overflows by 10%: "to Sophia's split-second order, everyone dropped flat and dodged the volley."
+-  [mas_1001010301:ふふーん、すごいでしょ！　ベリサちゃんは、ママの] line 2 overflows by 24%: 'second-strongest, after Mom! A weak little monster like that is no sweat, even alone!♡'
+-  [mas_1001010502:あいつらの拠点はこの階層の近くにあるんじゃないか] line 2 overflows by 5%: "think? They must've been tailing us ever since we stepped into their turf."
+-  [mas_1001010702:（おそらく転移してきた異物――<br>それを自由] line 2 overflows by 10%: 'these people wield them as weapons with complete ease... just who are they?)'
+-  [mas_1001010801:その線が濃厚だな。砂嵐の厄災の核が放つ光を浴びた] line 2 overflows by 8%: "anyone bathed in the light of Sandstorm Calamity's core would be petrified."
+-  [mas_1001010801:はい、必要な素材を提供してもらえれば可能でしょう] line 2 overflows by 7%: 'possible. As luck would have it, we also have the sample Marina brought us.'
+-  [mas_1001010801:しかし、司令官。1つだけ心に留めておいてください] line 2 overflows by 10%: "technology—depending on how it is used—could lead to Humanity's extinction."
+-  [mas_1001010801:ええ、科学者ですから。そんな強力な盾を持つこの前] line 2 overflows by 11%: 'powerful shield. What might happen if we also gave it an even stronger spear?'
+-  [mas_1001011002:それは何千年以上も前から歴史が証明している。俺た] line 2 overflows by 7%: 'keep crossing swords over our own egos and staining the earth with blood.'
+-  [mas_1001011002:辺境の地での隠居生活に飽き飽きしてたからなぁ～。] line 2 overflows by 4%: "figured this was better than that. That's the whole reason I took the job."
+-  [mas_1001011002:そもそも、断れる状況じゃなかったしな。<br>一] line 2 overflows by 16%: 'job, going through the motions, and slipping away at the first good opportunity...'
+-  [mas_1001020101:総員傾聴！！　前線基地の周辺住民に避難勧告を！！] line 2 overflows by 7%: "the Frontline Base! We're taking in everyone from the surrounding villages!"
+-  [mas_1001020201:し、司令官！　ど、どどどどどどうしましょう！？<] line 2 overflows by 9%: 'finally over, thank goodness, but... the entire Frontline Base is frozen solid!'
+-  [mas_1001020201:そうなんです。信号の発見後、大雪のせいでレーダー] line 2 overflows by 23%: "radar to malfunction, so it took time to match it against the Calamity's signal pattern."
+-  [mas_1001020201:既に大雪のせいで進軍が難航し、先が思いやられる気] line 2 overflows by 57%: 'uneasy about the road ahead; the blizzard surging from the depths at the entrance only deepened their dread.'
+-  [mas_1001020301:雪庇だ。一見、地面に見えてもその下は奈落だぞ。<] line 2 overflows by 21%: "underneath. In a snowfield no one's ever set foot in, always watch your step. Got it?"
+-  [mas_1001020401:女どもは生け捕りにして、お頭のトコに連れて行こう] line 2 overflows by 7%: "'course, we'll have ourselves a little taste of 'em before we hand 'em over!"
+-  [mas_1001020501:その通りです。２つ目は大穴の時空の歪みの調査。<] line 2 overflows by 10%: 'distortions. That is because many of us wish to return to our original worlds.'
+-  [mas_1001020602:分からん……何者かが、下の層でモンスターと戦って] line 2 overflows by 3%: "Wait—more importantly, is everyone here? If anyone's missing, speak up!"
+-  [mas_1001020701:<user>が指示するまでもなく、<br>全員が] line 2 overflows by 48%: 'was already digging where Kururu had pointed. They dug and dug, going deeper and deeper... and then—'
+-  [mas_1001020801:マリナの体力が回復したら移動再開だ。<br>雪崩] line 2 overflows by 18%: "avalanche, we've actually ended up pretty close to the Calamity observation point."
+-  [mas_1001020901:私たちは、目的の転移者の捜索の為に下層へ向かって] line 2 overflows by 9%: "Transferee. Unfortunately, the Calamity's reach made it impossible to go on."
+-  [mas_1001020901:氷河の厄災は、確実に前線基地に向かっている。<b] line 2 overflows by 10%: 'this rate, the lives of the nearby residents we evacuated there are in danger.'
+-  [mas_1001020901:やはり、今回も、司令官たちを無視して穴の外へ出て] line 2 overflows by 71%: 'disregarding the Commander and the others... At this point, I believe we should treat this as their established behavior.'
+-  [mas_1001021001:ああ。司令官からの救援要請を受けてな。<br>ミ] line 2 overflows by 3%: 'some units from the Milesgard Royal Knight Order, along with engineers.'
+-  [mas_1001030101:（大きな大きな穴の中に、もう何日も閉じ込められて] line 2 overflows by 3%: 'magma and monsters block the way—too hot and terrifying to climb out.)'
+-  [mas_1001030101:（どこまで届くのかなんて分からない。だけど――諦] line 2 overflows by 11%: 'up—because I know that girl would never lose hope, not even at the very end.)'
+-  [mas_1001030201:復興が終わるや、毎日のように酒盛りに参加させられ] line 2 overflows by 6%: 'once the reconstruction was done. How starved for booze are those guys?'
+-  [mas_1001030301:空中じゃ身動きの自由は利きませんから。<br>断] line 2 overflows by 4%: 'roasted by the intermittently erupting magma, I could lend you one, but...'
+-  [mas_1001030501:いえ、壁からのマグマは大丈夫そうですが、<br>] line 2 overflows by 5%: 'seems to have collapsed the path ahead. At this rate, we will be stranded.'
+-  [mas_1001030601:催眠石が見せる幻覚に惑わされた獲物をエサにする習] line 2 overflows by 4%: 'hallucinations—monsters adapt to their environment with surprising ease.'
+-  [mas_1001030701:ヒマリは昔から、学校の隅っこにある防災備蓄倉庫の] line 2 overflows by 7%: "the corner of the school. She'd read books there and feed the stray cats..."
+-  [mas_1001030702:大穴を流れる特殊な気流に声が乗ったのではないでし] line 2 overflows by 4%: 'through the Abyss. That girl, Himari, seems to have been quite fortunate.'
+-  [mas_1001040502:以前、飢餓の厄災が前線基地まで来た時、私たちもか] line 2 overflows by 4%: "dealt it considerable damage. That damage might linger, don't you think?"
+-  [mas_1001040801:そうか！　厄災があの邪魔な連中の爆薬で目覚めた時] line 2 overflows by 3%: "didn't head upward—it reacted to the sound and moved sideways, right?!"
+-  [mas_1001040801:ルクスノヴァの飛行ユニットを俺が使いこなし、<b] line 2 overflows by 14%: 'remaining explosives and the megaphone, I can drive that thing off—temporarily.'
+-  [mas_1001050201:大きな地震がきても崩れないように建物を設計してる] line 2 overflows by 4%: "earthquake. Papa said this country's technology in that area is amazing..."
+-  [mas_1001050302:その名も、汎用作業探査用・知的ニューラルユニット] line 2 overflows by 3%: 'Unit! My greatest masterpiece, packed with my cutting-edge technology!'
+-  [mas_1001050501:っていうかね～、文句言いたいのはこっちだからね～] line 2 overflows by 6%: "Thanks to you guys, we're being chased around by those so-called robots!"
+-  [mas_1001050602:駅のホームに、オブジェのように輝く鉱石が出迎えて] line 2 overflows by 11%: 'immense magic power, it glowed even more bewitchingly as Himari approached.'
+-  [mas_1001050702:『マザー』は、私たちの未来を憂いて、１つの答えを] line 2 overflows by 7%: 'greatest one of all, for our most serious problem: the declining birthrate...'
+-  [mas_1001050801:途中で警備ロボットに出くわしても強行突破だ！<b] line 2 overflows by 38%: "through! If our destination is a sanctuary as we suspect, they won't be able to chase us that far!"
+-  [mas_1001051001:周りは鉄くず同然ですが、記憶回路だけは奇跡的に無] line 2 overflows by 10%: "intact. Rest assured—replace the damaged parts and he'll be as good as new."
+-  [mas_1001060101:机には、先日探索した『滅んだ街』の調査資料が乱雑] line 2 overflows by 7%: 'across the desk. The dim lamplight casts shadows over the stacks of paper.'
+-  [mas_1001060402:言っとくけど、ゴレイヌのパンチは鉄板もブチ抜いち] line 2 overflows by 4%: 'plates. Take one square in the head, and who knows what might happen...'
+-  [mas_1001060601:もしさ、あの青黒い人魂みたいなのに捕まってたら、] line 2 overflows by 3%: "would've happened...? Would we have ended up all weird, like that thief?"
+-  [mas_1001060601:あいつ、黒いタワーの上にいたわよね？　黒いフード] line 2 overflows by 3%: 'having his face crushed scrambled his brain—he was saying weird stuff...'
+-  [mas_1001060601:わたし……さっき、あの人魂が語り掛けてきた時に気] line 2 overflows by 3%: 'voice was the same one I heard from the stone on the subway platform...'
+-  [mas_1001060701:一行が、その光景に言葉を失っている、まさにその時] line 2 overflows by 2%: "Goleinu's head sensor began flashing violently and a shrill alarm blared."
+-  [mas_1001060901:ああ。人の『嘆き』を喰らい、人の『祈り』を絶望へ] line 2 overflows by 10%: 'turns human prayer into despair. A new Calamity: the Seraph of Lamentation.'
+-  [mas_1001060903:奇妙なことに、司令官たちの反応も、<br>その２] line 2 overflows by 2%: 'heading this way at precisely the same velocity as those two Calamities.'
+-  [mas_1001070101:人型厄災と融合した天使の厄災を撃破してから、<b] line 2 overflows by 4%: 'Calamity—was defeated, a fleeting peace settled over the Frontline Base.'
+-  [mas_1001070101:ここ司令本部にものどかな陽光が差し込んでいる。前] line 2 overflows by 3%: 'heart of the Frontline Base, was filled with a completely lax atmosphere.'
+-  [mas_1001070101:皆さん！　いくら最近は厄災の出現がないからといっ] line 2 overflows by 15%: 'appearances lately does NOT mean you can treat the command room as a lounge!'
+-  [mas_1001070101:現時点で目立った暴動などは起きていないが、その教] line 2 overflows by 7%: "dangerous undercurrent—one that seemed to prey on people's weaknesses."
+-  [mas_1001070101:だからこそよ。司令官君、その街に調査に行くんでし] line 2 overflows by 9%: 'Commander? A soldier like you wandering alone would be spotted in no time.'
+-  [mas_1001070101:<user>たち４人を乗せた馬車が、前線基地の門] line 2 overflows by 7%: "through the Frontline Base's gate, bound for Emporia in southern Perdion—"
+-  [mas_1001070301:その通りだ。彼らの事情を聞き出しつつ、<br>大] line 2 overflows by 4%: "dangers, get them to leave on their own... but I doubt it'll be that simple."
+-  [mas_1001070402:上空からのモンスターの奇襲攻撃。鋭利な鉤爪が迫る] line 2 overflows by 13%: "Commander under the arms, flapped her wings, and dodged by a hair's breadth."
+-  [mas_1001070501:アイシャが再び駆け出すが、<br>やはり同じ場所] line 2 overflows by 2%: 'around at the exact same spot, ending up facing the opposite direction.'
+-  [mas_1001070501:長い廊下を歩き、重厚な鉄の扉を開くと、冷え切った] line 2 overflows by 7%: 'them—inside, an armory of unimaginable vastness, weapons in orderly rows.'
+-  [mas_1001070501:そして、魔族返しのトラップ。ここで気が付いた。<] line 2 overflows by 7%: "clicked—maybe what the castle's owners were fighting was the demon race."
+-  [mas_1001070502:はぁっ！？　人間なんてみんな同じだろ！<br>自] line 2 overflows by 6%: 'self-serving justice or religion suits them, and then just keep waging wars!'
+-  [mas_1001070601:でも、おかしいわね。この城を作った人間たちは、<] line 2 overflows by 3%: "loathed demons so much they sought to exterminate them, weren't they?"
+-  [mas_1001070601:あぁ。これは魔族だけが持つ独特の魔力を『鍵』とし] line 2 overflows by 20%: 'only demons have as its key. Demons put doors like this in front of important rooms.'
+-  [mas_1001070601:いや……仕組みはもう見抜いている。1つ目の扉は魔] line 2 overflows by 3%: "with the demons' magic power. And the key to opening this iron door is—"
+-  [mas_1001070701:踵を返した一行は、布越しに禍々しい白光を漏らすラ] line 2 overflows by 6%: 'white glow bleeding through the cloth—and tore down the spiral staircase.'
+-  [mas_1001070901:ロジーを肩に乗せたゴレイヌは、信者を次々と蹴散ら] line 2 overflows by 12%: 'charged straight for the stone pillar where the Commander and the others hid.'
+-  [mas_1001070901:信者と<user>たちの間へ<br>流れ込んだモ] line 2 overflows by 7%: "Commander's party began attacking everyone around them indiscriminately."
+-  [mas_1001070901:しかし、奥にいた教団幹部と複数の信者は、襲われた] line 2 overflows by 8%: 'being attacked, then clutched the glowing magic stones and headed deeper.'
+-  [mas_1001071001:さっすがアイシャちん！ 　アタシの『ズッ友』だね] line 2 overflows by 7%: "If we can change how demons and humans relate, that'd be awesome, right!"
+-  [mas_1001071001:去っていった者、残った者、そして新しく加わった者] line 2 overflows by 11%: 'bearing their feelings swept the Frontline Base, heralding the next upheaval—'
+-  [mas_1001090101:この中和する魔力を送り込むには直接歌を届ける方が] line 2 overflows by 5%: 'directly. If we could hold a live performance for the whole town to hear...'
+-  [mas_1001090101:街の人々を可能な限り外に引っ張り出して、直接歌を] line 2 overflows by 13%: 'directly. Set up a stage, put out stalls, and hold a large outdoor music festival.'
+-  [mas_1001090401:うむ。扱えた者など歴史を遡っても極わずかの秘術じ] line 2 overflows by 3%: "few. Yet someone at the base seems to have recreated it as a 'system'..."
+-  [mas_1001090401:お嬢様は幼い頃から、こうして、床に臥せっていた。] line 2 overflows by 10%: 'to bed. Doctors examined her, but the cause of the illness was never found...'
+-  [mas_1001090601:溢れ出る魔力に行き場がなく、体内で荒れ狂っている] line 2 overflows by 3%: "Symptom treatment can prolong life, but... it won't solve the root cause."
+-  [mas_1001090601:仮に魔力を奪うような、禁忌の術を使ったところで、] line 2 overflows by 8%: 'temporary. I will search for a treatment, but... with the time you have left...'
+-  [mas_1001090601:……わたしの域ですら、まだ魔術の理の一部でしかな] line 2 overflows by 9%: 'a technique to change the magic structure from within... no, that is a dream.'
+-  [mas_1001090601:その声が聞こえた瞬間、部屋中が光に包まれる。<b] line 2 overflows by 13%: 'light. A distorted angelic laugh rang out, and after a few moments silence fell...'
+-  [mas_1001090801:ワシも長きに渡り人の生を見届けてきたが……悲しみ] line 2 overflows by 4%: 'despair nearly broke them, they desperately lived believing in the future.'
+-  [mas_1001090801:はい、大穴の外にも洗脳の歌が届き始めていて危険な] line 2 overflows by 7%: "dangerous. I will transfer to the coordinates of Flare and Aqua's terminals."
+-  [mas_1001090801:まるで世界中から魔力が集まっておるようじゃな。<] line 2 overflows by 13%: "this is the power of idols... Yet the Calamity's power is swelling further as well."
+-  [mas_1001090801:支配の綻びなのか、フィリアの叫びと共に、<br>] line 2 overflows by 4%: 'dazzling light and powerful shockwave were unleashed toward the stage—'
+-  [mas_1001090803:やっと本音が出たな……残念ながらお前は永久出禁だ] line 2 overflows by 11%: 'banned. Burn the image of our coolest members into your eyes as you leave—!'
+-  [mas_1001090902:それより、あなたが一番気になっているのは彼女の処] line 2 overflows by 8%: 'Unfortunately, under normal circumstances it would be capital punishment—'
+-  [mas_1001090902:それに、あの子の体には大厄災の因子と呼べるような] line 2 overflows by 3%: 'material for my research, so forced labor at the forward base, perhaps?'
+-  [mas_1001090902:小娘は、ちょっと走っただけでひぃひぃしておったろ] line 2 overflows by 12%: 'Powerful magic dwells in a healthy body! Think of this as training and carry it!'
+-  [men_10010100001:店主殿！　もしやこれは、つぶあんとこしあんを混ぜ] line 2 overflows by 7%: "paste? Just as I thought! Fufu, I'm good at identifying sweets' ingredients!"
+-  [men_10050100001:ご安心ください。以前アーデルハイトさんに行い大変] line 2 overflows by 4%: 'previously, and it was well-received. Now then, I shall begin. 3, 2, 1. Fire.'
+-  [men_10070100003:マジ卍で、ガチ恋！　アゲアゲで、ギガントかわちい] line 2 overflows by 7%: "Honestly, it's super good—we're more than friends—I feel a trendy destiny!"
+-  [men_10090100002:今度のダンス大会に向けて、もう少しだけ身体を軽く] line 2 overflows by 18%: "absolutely need to in order to pull off the new choreography I've been working on."
+-  [men_10090100003:安心して！　ダンス初心者でも初心者に見えない振り] line 2 overflows by 26%: "danced before! Come on, let's aim for the best performance!♪ We're the strongest pair!"
+-  [men_10100100001:自然と一体になって周りを見てみると、これまで見え] line 2 overflows by 34%: "couldn't see before come into view. Then you realize the prey is somewhere you didn't expect."
+-  [men_10100100002:あはは、釣りも狩猟の一種だから好きだけどさすがに] line 2 overflows by 21%: "to fish here—they're not wild, you know? When I fish, I go to a bigger pond or river..."
+-  [men_10110100002:つまり……みんな、私の胸元から視線を逸らしてただ] line 2 overflows by 9%: "embarrassing...! T-Today's training's cancelled! Solo practice, solo practice!"
+-  [men_10110100003:御守りの中身はお米。『一粒万倍』と言いまして、<] line 2 overflows by 4%: 'auspicious expression meaning a single grain multiplies ten thousandfold.'
+-  [men_10110100003:私のそんな願掛けを込めた御守りです。<br>旦那] line 2 overflows by 6%: 'master. This time I will protect you to the end, even at the cost of my life.'
+-  [men_10120100003:大きな力は、時に大切なものまで全て壊してしまいま] line 2 overflows by 3%: 'Hunting Brigade is to precisely hunt the unnecessary without harming it.'
+-  [men_10140100002:この世界に元々あった技術と、ぼく達転移者の持ち込] line 2 overflows by 11%: 'brought—their fusion lets us face huge enemies every day! Pretty cool, right?'
+-  [men_10240100002:助かったぜ……さすがのオレも、葉っぱを食っちまう] line 2 overflows by 6%: "leaf-eaters—they're my natural enemy. Anyway, big bro, you saved my life!"
+-  [men_10260100002:この氷の薔薇は、美しい花が儚く散るからこそ価値が] line 2 overflows by 31%: 'vanishes so fleetingly... It is a work of art meant to be savored for that momentary sparkle.'
+-  [men_10290100003:大穴で見つけた木の実の“ほろ苦さ”とマーケットで] line 2 overflows by 18%: "the Market... It was hard to balance them, but Mil's happy with how it turned out!♪"
+-  [men_10360100001:戦場では、些細な連携ミスが命取りになるわ。そうな] line 2 overflows by 5%: 'Everyone, thoroughly drill these formations into your heads. Understood?'
+-  [men_10390100001:教会では聞けない、皆さんの本当の声が、ここでは聞] line 2 overflows by 4%: 'church. Their worries and complaints are also important heartfelt voices.'
+-  [men_10390100001:いつでも神は、頑張る方のお味方です。神の導きに従] line 2 overflows by 8%: 'guidance, my humble duty is to give everyone a nudge in the right direction.'
+-  [men_10500100002:いやはや、わたし、司令官殿と出会ってから何もかも] line 2 overflows by 6%: "happy! So for the next reward, I'd like to be with you... that would be nice."
+-  [men_10510100002:迷子になりそうってのもあるんですが……。実は最近] line 2 overflows by 7%: 'something—just holding your hand, Master, brings a gentle warmth into me.'
+-  [men_10680100003:まったく。君たち人間は頑張りすぎだ。そんなところ] line 2 overflows by 11%: "respect it, but there's a limit. Come now, I'll let you rest your head on my lap."
+-  [men_10680100003:ふふ……よしよし。素直でいい子だ。このまま３日く] line 2 overflows by 24%: "three days, just relax. It's a special service only for you, because you're special to me."
+-  [men_10700100001:あとは……護身用かしら？　この傘は武器としても使] line 2 overflows by 14%: 'weapon. If some scoundrel tries to lay a hand on me, I can jab right with the tip.'
+-  [men_10700100002:いま丁度、あなたを癒すグッズを開発している最中な] line 2 overflows by 6%: 'now.  Portable hot springs, slime beds... and all sorts of other things, too.'
+-  [men_10700100002:やっぱり大穴から発見された技術は革新的ね。莫大な] line 2 overflows by 7%: "They cost a lot, but for the Commander, I won't hold back on the spending."
+-  [men_10700100002:なぜって……だってあなた、ただお金を渡しても受け] line 2 overflows by 10%: 'Even though I’d \u200b\u200bgladly give any amount to a commander worth investing in.'
+-  [men_11080100003:これだけの最新技術と未知の素材に触れ放題だなんて] line 2 overflows by 10%: "materials is a researcher's dream. I'm truly glad I came to the forward base..."
+-  [men_11360100002:わ、我が左目の封印を解きし時……鏡を見て我は言葉] line 2 overflows by 13%: 'speechless... An evil god’s curse has etched a white brand on my browned skin!'
+-  [men_11360100002:ぐぬぬぬ！　こ、これも闇に染まった我に課せられた] line 2 overflows by 16%: 'darkness...?! To suffer the humiliation of never removing the eyepatch in public...'
+-  [men_11360100003:えっ！？　これもいい夏の思い出！？　全然いい思い] line 2 overflows by 2%: 'all... This summer I’ve been tangled in kelp, gotten sunburned... Haaa~...'
