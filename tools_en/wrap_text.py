@@ -20,8 +20,7 @@ MESSAGE_WIDTH_BUDGET = 1530
 
 # The game only draws two rows; the third one is added by BrombeisAbyssMod
 # (DialogueThirdLinePatch). Without it, the third line lands on top of the second.
-# TODO: set to 3 once the AbyssMod release with that patch is out to players.
-MAX_LINES = 2
+MAX_LINES = 3
 
 # Overflow up to this much is within measurement/rounding slack.
 OVERFLOW_TOLERANCE_PCT = 2
