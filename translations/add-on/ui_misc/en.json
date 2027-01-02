@@ -6047,5 +6047,20 @@
     "千年後の今を生きていく": "<size=80%><line-height=60%>Living in Present, Thousand Years Later",
     "【6話】希望を胸に、前へ進む時をクリア": "<size=80%><line-height=60%>Clear [Ep6] Time to Move Forward with Hope in My Heart",
     "【8話】千年後の今を生きていく": "<size=80%><line-height=60%>[Ep8] Living in Present, Thousand Years Later",
-    "【7話】千年の悔恨の解放者をクリア": "Clear [Ep7] Liberator of a Millennium's Regret"
+    "【7話】千年の悔恨の解放者をクリア": "Clear [Ep7] Liberator of a Millennium's Regret",
+    "光・闇属性のキャラを各3～4人編成": "3~4 Light and/or Dark element character in party",
+    "光・闇属性のキャラを各5人編成": "5 or more Light and/or Dark element character in party",
+    "初級【光・闇】バフ": "<line-height=60%>Normal Dark/Light Buff",
+    "中級【光・闇】バフ": "<line-height=60%>Mid Dark/Light Buff",
+    "上級【光・闇】バフ": "<line-height=60%>High Dark/Light Buff",
+    "光・闇属性キャラの攻撃力、防御力、最大HPが【<color=#4CF37B>{0}%</color>】上昇": "Increases ATK, DEF, and Max HP for Dark and Light element characters for 【<color=#4CF37B>{0}%</color>】",
+    "光属性【{0}人】、闇属性【{1}人】を編成中": "<cspace=-0.1em>{0} Light and {1} Dark member(s) in party",
+    "この依頼では以下の属性を持つキャラを編成することで<br>より強力なサポートを受けることができます。": "This quest requires you to run party with specific elements to receive buffs.",
+    "属性：光・闇": "Element: Light, Dark",
+    "この依頼では光・闇属性のキャラクターを多く編成することでより強力なサポートを受け取ることができます。": "This quest requires you to run party with Dark or Light element to receive buffs.",
+    "光・闇属性": "Light / Dark",
+    "光・闇属性のキャラを各1～2人編成": "1~2 Light and/or Dark element character in party",
+    "正直、ここまで前線を\n維持してくれるとは……\nまったく大した男だよ、君は": "Honestly, to think you'd\nhold the front line this long...\nYou really are quite a man,\naren't you?",
+    "頼りにしているぞ、司令官\n次の一手も楽しみにしている\nこの先も、私と共に戦ってくれ": "I'm counting on you, Commander.\nI'm looking forward to your\nnext move. Fight alongside me\nfrom here on out.",
+    "いつも無理な依頼ばかりで\n申し訳ない……\n今回も見事な成果を期待している": "I'm sorry I always make\nsuch unreasonable requests...\nI'm expecting outstanding\nresults this time as well."
 }
